@@ -1,0 +1,40 @@
+# Site at https://b-thaibao.github.io/theory/, built by .github/workflows/deploy.yml.
+# Only the changes from Quartz's defaults are listed here.
+extends: default
+configuration:
+  pageTitle: Theory
+  locale: vi-VN
+  baseUrl: b-thaibao.github.io/theory
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - "site/**"
+    - "**/code/**"
+  links:
+    markdownLinkResolution: relative
+  theme:
+    typography:
+      header: Be Vietnam Pro
+      body: Be Vietnam Pro
+plugins:
+  # Notes are written for GitHub: keep "--" and quotes as typed.
+  - source: "@quartz-community/github-flavored-markdown"
+    options:
+      enableSmartyPants: false
+  # Notes use no Obsidian syntax: keep only mermaid diagrams.
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    options:
+      comments: false
+      highlight: false
+      parseTags: false
+      wikilinks: false
+      callouts: false
+      mermaid: true
+      enableCheckbox: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/B-ThaiBao/theory
+        Discord Community: null
