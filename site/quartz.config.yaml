@@ -55,12 +55,14 @@ plugins:
       callouts: false
       mermaid: true
       enableCheckbox: false
-  # The explorer lists paths, not page titles: lsm/lsm.md for a folder with its own note, tool.md
-  # for a note, linux for a folder without one. A string, not a function: the explorer runs it in
+  # The explorer is a file tree: folders by name, and a folder's own note (lsm/lsm.md, which
+  # Quartz folds into the folder) comes back as a child file lsm.md that opens the note. A click
+  # on a folder opens and closes it. mapFn is a string, not a function: the explorer runs it in
   # the browser (new Function), and YAML has no functions.
   - source: "@quartz-community/explorer"
     options:
-      mapFn: "(node) => { const f = node.data && node.data.filePath ? node.data.filePath.split('/').pop() : ''; node.displayName = node.isFolder ? (f && f !== 'index.md' ? node.slugSegment + '/' + f : node.slugSegment) : (f || node.slugSegment); return node }"
+      folderClickBehavior: collapse
+      mapFn: "(node) => { if (node.isFolder) { node.displayName = node.slugSegment; const f = node.data && node.data.filePath ? node.data.filePath.split('/').pop() : ''; if (f && f !== 'index.md' && !node.children.some((c) => c.noteFile)) { const c = new node.constructor([...node.slugSegments, 'index'], node.data); c.noteFile = true; c.displayName = f; node.children.push(c); } } else if (!node.noteFile) { node.displayName = node.data && node.data.filePath ? node.data.filePath.split('/').pop() : node.slugSegment; } return node }"
   - source: "@quartz-community/footer"
     options:
       links:
