@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Turn the notes into Quartz input, in place: run it on a fresh checkout (CI does), never on a working copy.
+"""Turn the notes into Quartz input, in place. It rewrites and deletes files, so it only runs on a CI checkout.
 
 - Each note's first "# Title" line becomes its frontmatter title, so the page does not show the title twice.
-- Links to files that are not pages (code, scripts, example data) point to GitHub at the built commit,
-  so line anchors such as #L42 keep working. Files of a submodule link to its own repository.
+- Each text file a note links to (code, scripts, example data) becomes a page at its own address
+  (foo.cpp -> foo.cpp/index.md, served at foo.cpp/): highlighted, with line numbers, and the lines a link
+  points at (#L42, #L42-L50) highlighted. Folders, binary files and files of a submodule link to GitHub,
+  at the built commit.
 - index.md (the home page) is built from site/index.md: a hero with counts taken from the notes,
   one card per topic folder, and the notes changed most recently in git.
 
-Usage: python3 site/prepare.py <repo root>
+Usage: CI=1 python3 site/prepare.py <repo root>   (needs pygments)
 """
 import html
 import json
@@ -17,15 +19,30 @@ import subprocess
 import sys
 from urllib.parse import quote, unquote
 
+from pygments import highlight
+from pygments.formatters import HtmlFormatter
+from pygments.lexers import TextLexer, get_lexer_for_filename
+from pygments.util import ClassNotFound
+
+if not os.environ.get('CI'):
+    sys.exit('prepare.py rewrites and deletes files in place: run it on a CI checkout (CI=1 for a throwaway copy)')
+
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
-SKIP_DIRS = {'.git', '.github', '.drafts', 'site', 'quartz', 'node_modules', 'code'}
+SKIP_DIRS = {'.git', '.github', '.drafts', 'site', 'node_modules', 'code'}
 PAGE_EXT = {'.md', '.svg', '.png', '.jpg', '.jpeg', '.gif', '.webp'}
 HUES = [222, 262, 160, 28, 340, 192, 46, 292, 130, 6, 238, 80]  # one accent per topic card
 LINK = re.compile(r'(\]\()([^)\s]+)(\))')
+LINE_FRAG = re.compile(r'^L(\d+)(?:-L?(\d+))?$', re.I)
+CODE_PAGES = {}  # repo path of a linked text file -> the fragments links use
 
 
 def git(*args):
     return subprocess.run(['git', '-C', ROOT, *args], capture_output=True, text=True, check=True).stdout.strip()
+
+
+def read(path):
+    with open(path, encoding='utf-8') as f:
+        return f.read()
 
 
 SHA = os.environ.get('GITHUB_SHA') or git('rev-parse', 'HEAD')
@@ -42,6 +59,12 @@ if os.path.exists(os.path.join(ROOT, '.gitmodules')):
             SUBMODULES[path] = f'{url}/blob/{commit}/'
 
 
+def is_text(path):
+    with open(path, 'rb') as f:
+        data = f.read(2_000_001)
+    return len(data) <= 2_000_000 and b'\x00' not in data
+
+
 def rewrite_link(m, note_dir):
     target = m.group(2)
     if re.match(r'[a-z][a-z0-9+.-]*:', target, re.I) or target.startswith(('#', '/')):
@@ -52,22 +75,29 @@ def rewrite_link(m, note_dir):
     rel = os.path.normpath(os.path.join(note_dir, unquote(path)))
     if rel.startswith('..'):
         return m.group(0)
-    url = next((base + rel[len(sub) + 1:] for sub, base in SUBMODULES.items() if rel.startswith(sub + '/')), None)
-    if url is None:
+    sub = next((s for s in SUBMODULES if rel.startswith(s + '/')), None)
+    if sub:
+        url = SUBMODULES[sub] + rel[len(sub) + 1:]
+    else:
         full = os.path.join(ROOT, rel)
         if not os.path.exists(full):
             return m.group(0)
-        if os.path.isdir(full) and any(f.endswith('.md') for f in os.listdir(full)):
-            return m.group(0)  # a folder of notes: Quartz shows it as a folder page
-        kind = 'tree' if os.path.isdir(full) else 'blob'
-        url = f'https://github.com/{REPO}/{kind}/{SHA}/{quote(rel)}'
+        if os.path.isdir(full):
+            if any(f.endswith('.md') for f in os.listdir(full)):
+                return m.group(0)  # a folder of notes: Quartz shows it as a folder page
+            url = f'https://github.com/{REPO}/tree/{SHA}/{quote(rel)}'
+        elif is_text(full):
+            frag = frag.lower()  # ids on the code page are lower case: l42, l42-l50
+            CODE_PAGES.setdefault(rel, set()).add(frag)
+            url = path + '/index.md'
+        else:
+            url = f'https://github.com/{REPO}/blob/{SHA}/{quote(rel)}'
     return m.group(1) + url + ('#' + frag if frag else '') + m.group(3)
 
 
 def prepare_note(path):
     note_dir = os.path.relpath(os.path.dirname(path), ROOT)
-    with open(path, encoding='utf-8') as f:
-        lines = f.read().split('\n')
+    lines = read(path).split('\n')
     has_frontmatter = lines[0].strip() == '---'
     title, out, in_code = None, [], False
     for line in lines:
@@ -86,16 +116,55 @@ def prepare_note(path):
         f.write(body)
 
 
+def write_code_page(rel, frags):
+    """foo.cpp -> foo.cpp/index.md: line spans l1..lN and one anchor per linked range.
+
+    The page takes the file's place, so the address stays the file's path. A folder with an
+    index.html is the one form GitHub Pages serves without an extension in the link.
+    """
+    full = os.path.join(ROOT, rel)
+    try:
+        lexer = get_lexer_for_filename(full, stripnl=False, ensurenl=True)
+    except ClassNotFound:
+        lexer = TextLexer(stripnl=False, ensurenl=True)
+    lines = highlight(read(full), lexer, HtmlFormatter(nowrap=True)).split('\n')
+    if lines and lines[-1] == '':
+        lines.pop()
+    anchors, rules = [], []
+    for frag in sorted(f for f in frags if f):
+        m = LINE_FRAG.match(frag)
+        if not m or not m.group(2):
+            continue  # a single line is targeted directly
+        first, last = sorted((int(m.group(1)), min(int(m.group(2)), len(lines))))
+        anchors.append(f'<span class="cv-range" id="{frag}" style="--n: {first - 1}"></span>')
+        ids = ','.join(f'#l{i}' for i in range(first, last + 1))
+        rules.append(f'#{frag}:target~:is({ids}){{background:var(--cv-hl)}}')
+    code = ''.join(f'<span class="cv-line" id="l{i}">{line}</span>' for i, line in enumerate(lines, 1))
+    github = f'https://github.com/{REPO}/blob/{SHA}/{quote(rel)}'
+    page = (
+        f'---\ntitle: {json.dumps(os.path.basename(rel))}\nunlisted: true\n---\n\n'
+        f'<div class="codeview-head"><span class="codeview-path">{html.escape(rel)}</span>'
+        f'<span class="codeview-meta">{len(lines)} dòng</span>'
+        f'<a class="codeview-github" href="{github}">Xem trên GitHub</a></div>\n\n'
+        + (f'<style>{"".join(rules)}</style>\n\n' if rules else '')
+        + f'<div class="codeview"><div class="cv-lines">{"".join(anchors)}{code}</div></div>\n'
+    )
+    os.remove(full)
+    os.makedirs(full)
+    with open(os.path.join(full, 'index.md'), 'w', encoding='utf-8') as f:
+        f.write(page)
+
+
 notes = []
 for dirpath, dirnames, filenames in os.walk(ROOT):
     dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS and not d.startswith('.')]
     notes += [os.path.join(dirpath, f) for f in filenames if f.endswith('.md')]
+texts = {}
 for note in notes:
+    texts[os.path.relpath(note, ROOT)] = read(note)  # before prepare_note, for the counts below
     prepare_note(note)
-
-def read(path):
-    with open(path, encoding='utf-8') as f:
-        return f.read()
+for rel, frags in CODE_PAGES.items():
+    write_code_page(rel, frags)
 
 
 def title_of(path):
@@ -112,7 +181,6 @@ def href_of(path):
 
 rel_notes = {os.path.relpath(n, ROOT): n for n in notes}
 topics = sorted({r.split('/')[0] for r in rel_notes if '/' in r})
-texts = {r: read(n) for r, n in rel_notes.items()}
 stats = [
     (len(notes), 'note'),
     (len(topics), 'chủ đề'),
@@ -169,4 +237,4 @@ home = (
 )
 with open(os.path.join(ROOT, 'index.md'), 'w', encoding='utf-8') as f:
     f.write(home)
-print(f'prepared {len(notes)} notes and {len(topics)} topics')
+print(f'prepared {len(notes)} notes, {len(topics)} topics and {len(CODE_PAGES)} code pages')

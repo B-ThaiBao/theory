@@ -1,5 +1,6 @@
 # Site at https://b-thaibao.github.io/theory/, built by .github/workflows/deploy.yml.
-# Only the changes from Quartz's defaults are listed here. Styles: quartz/styles/custom.scss.
+# Only the changes from Quartz's defaults are listed here. The action takes quartz/static/ and
+# quartz/styles/custom.scss from this file's folder: site/quartz/.
 extends: default
 configuration:
   pageTitle: Theory
@@ -11,8 +12,6 @@ configuration:
     - templates
     - .obsidian
     - "site/**"
-    - "quartz/**"
-    - "**/code/**"
   links:
     markdownLinkResolution: relative
   theme:
@@ -56,6 +55,11 @@ plugins:
       callouts: false
       mermaid: true
       enableCheckbox: false
+  # The explorer lists file and folder names, not page titles. A string, not a function: the
+  # explorer runs it in the browser (new Function), and YAML has no functions.
+  - source: "@quartz-community/explorer"
+    options:
+      mapFn: "(node) => { node.displayName = node.slugSegment; return node }"
   - source: "@quartz-community/footer"
     options:
       links:

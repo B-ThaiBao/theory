@@ -21,8 +21,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # the full history, for created and modified dates
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Prepare notes for Quartz
-        run: python3 site/prepare.py .
+        run: |
+          pip install pygments==2.18.0
+          python3 site/prepare.py .
       - uses: quartz-community/action@v1
         with:
           quartz-version: 5.6.0
