@@ -6,6 +6,8 @@
   (foo.cpp -> foo.cpp/index.md, served at foo.cpp/): highlighted, with line numbers, and the lines a link
   points at (#L42, #L42-L50) highlighted. Folders, binary files and files of a submodule link to GitHub,
   at the built commit.
+- Each folder of notes lists what it holds as cards labelled with paths (lsm/lsm.md, tool.md, linux/):
+  at the end of its own note (storage/storage.md), or on a new unlisted index.md when it has none.
 - index.md (the home page) is built from site/index.md: a hero with counts taken from the notes,
   one card per topic folder, and the notes changed most recently in git.
 
@@ -178,6 +180,48 @@ def href_of(path):
     stem = os.path.splitext(name)[0]
     return f'{folder}/' if os.path.basename(folder) == stem else f'{folder}/{stem}'
 
+
+def folder_cards(entries, head, index=False):
+    cards = ''.join(
+        f'<a class="folder-card{" is-folder" if is_dir else ""}" href="{html.escape(href)}" data-no-popover="true">'
+        f'<span class="folder-card-path">{html.escape(label)}</span>'
+        f'<span class="folder-card-title">{html.escape(sub)}</span></a>'
+        for is_dir, label, sub, href in entries
+    )
+    return f'<div class="folder-cards{" is-index" if index else ""}"><p class="folder-cards-head">{head}</p><div class="folder-cards-grid">{cards}</div></div>'
+
+
+note_set = set(notes)
+note_dirs = set()
+for note in notes:
+    d = os.path.dirname(note)
+    while d != ROOT:
+        note_dirs.add(d)
+        d = os.path.dirname(d)
+for d in sorted(note_dirs):
+    name = os.path.basename(d)
+    own = os.path.join(d, name + '.md')
+    entries = []
+    for child in sorted(os.listdir(d)):
+        p = os.path.join(d, child)
+        if p in note_dirs:
+            child_note = os.path.join(p, child + '.md')
+            if child_note in note_set:
+                entries.append((True, f'{child}/{child}.md', title_of(child_note), f'{child}/'))
+            else:
+                count = sum(1 for n in notes if n.startswith(p + os.sep))
+                entries.append((True, f'{child}/', f'{count} note', f'{child}/'))
+        elif p in note_set and p != own:
+            entries.append((False, child, title_of(p), child[:-len('.md')]))
+    if not entries:
+        continue
+    if own in note_set:
+        with open(own, 'a', encoding='utf-8') as f:
+            f.write('\n\n' + folder_cards(entries, f'Trong thư mục <code>{html.escape(name)}/</code>') + '\n')
+    else:
+        with open(os.path.join(d, 'index.md'), 'w', encoding='utf-8') as f:
+            f.write(f'---\ntitle: {json.dumps(name)}\nunlisted: true\n---\n\n'
+                    + folder_cards(entries, f'{len(entries)} mục', index=True) + '\n')
 
 rel_notes = {os.path.relpath(n, ROOT): n for n in notes}
 topics = sorted({r.split('/')[0] for r in rel_notes if '/' in r})

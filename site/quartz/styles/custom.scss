@@ -646,84 +646,81 @@ article .recent-list {
   margin-left: 17px;
 }
 
-// Folder pages: one card per page in the folder
+// Quartz's own folder listing is replaced by the cards site/prepare.py writes, labelled with paths
+// (lsm/lsm.md, tool.md, linux/). Hiding it also drops the "0 pages" line under every note.
 .page-listing {
-  & > p {
-    color: var(--gray);
+  display: none;
+}
+
+.folder-cards {
+  margin: 3rem 0 1rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--lightgray);
+
+  .folder-cards-head {
+    margin: 0 0 1rem;
     font-size: 0.92rem;
-  }
-
-  & .section-ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 1rem;
-    margin: 1.2rem 0 0;
-    padding: 0;
-  }
-
-  & .section-li {
-    margin: 0;
-  }
-
-  & .section-li > .section {
-    position: relative;
-    display: flex;
-    flex-direction: column-reverse;
-    justify-content: flex-end;
-    gap: 0.35rem;
-    height: 100%;
-    box-sizing: border-box;
-    padding: 1rem 1.15rem;
-    border: 1px solid var(--lightgray);
-    border-radius: var(--card-radius);
-    background: var(--light);
-    box-shadow: var(--shadow-sm);
-    transition:
-      transform 0.18s ease,
-      box-shadow 0.18s ease,
-      border-color 0.18s ease;
-
-    &:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-      border-color: color-mix(in srgb, var(--secondary) 40%, var(--lightgray));
-    }
-
-    & > .meta {
-      margin: 0;
-      font-size: 0.8rem;
-      color: var(--gray);
-      white-space: nowrap;
-    }
-
-    & > .tags {
-      display: none;
-    }
-
-    & .desc h3 {
-      margin: 0;
-      font-size: 1.02rem;
-      line-height: 1.45;
-    }
-
-    & .desc h3 a {
-      color: var(--dark);
-      text-decoration: none;
-
-      &::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-      }
-    }
-
-    &:hover .desc h3 a {
-      color: var(--secondary);
-    }
+    color: var(--gray);
   }
 }
 
-// Code pages (foo.cpp.md, made by site/prepare.py): line numbers, and the linked lines highlighted
+// On a folder page the cards are the whole content: no rule above them
+.folder-cards.is-index {
+  margin-top: 1rem;
+  padding-top: 0;
+  border-top: none;
+}
+
+.folder-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+article a.folder-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--lightgray);
+  border-radius: var(--card-radius);
+  background: var(--light);
+  box-shadow: var(--shadow-sm);
+  color: var(--darkgray);
+  font-weight: 400;
+  text-decoration: none;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    border-color 0.18s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: color-mix(in srgb, var(--secondary) 40%, var(--lightgray));
+    color: var(--darkgray);
+  }
+
+  .folder-card-path {
+    font-family: var(--codeFont);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--secondary);
+    overflow-wrap: anywhere;
+  }
+
+  &.is-folder .folder-card-path {
+    color: var(--tertiary);
+  }
+
+  .folder-card-title {
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: var(--dark);
+  }
+}
+
+// Code pages (foo.cpp/index.md, made by site/prepare.py): line numbers, and the linked lines highlighted
 .codeview-head {
   display: flex;
   flex-wrap: wrap;

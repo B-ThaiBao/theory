@@ -55,11 +55,12 @@ plugins:
       callouts: false
       mermaid: true
       enableCheckbox: false
-  # The explorer lists file and folder names, not page titles. A string, not a function: the
-  # explorer runs it in the browser (new Function), and YAML has no functions.
+  # The explorer lists paths, not page titles: lsm/lsm.md for a folder with its own note, tool.md
+  # for a note, linux for a folder without one. A string, not a function: the explorer runs it in
+  # the browser (new Function), and YAML has no functions.
   - source: "@quartz-community/explorer"
     options:
-      mapFn: "(node) => { node.displayName = node.slugSegment; return node }"
+      mapFn: "(node) => { const f = node.data && node.data.filePath ? node.data.filePath.split('/').pop() : ''; node.displayName = node.isFolder ? (f && f !== 'index.md' ? node.slugSegment + '/' + f : node.slugSegment) : (f || node.slugSegment); return node }"
   - source: "@quartz-community/footer"
     options:
       links:
