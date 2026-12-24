@@ -4,10 +4,12 @@
 - Each note's first "# Title" line becomes its frontmatter title, so the page does not show the title twice.
 - Links to files that are not pages (code, scripts, example data) point to GitHub at the built commit,
   so line anchors such as #L42 keep working. Files of a submodule link to its own repository.
-- site/index.md becomes the home page, followed by a list of the topic folders.
+- index.md (the home page) is built from site/index.md: a hero with counts taken from the notes,
+  one card per topic folder, and the notes changed most recently in git.
 
 Usage: python3 site/prepare.py <repo root>
 """
+import html
 import json
 import os
 import re
@@ -16,14 +18,9 @@ import sys
 from urllib.parse import quote, unquote
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
-SKIP_DIRS = {'.git', '.github', '.drafts', 'site', 'node_modules', 'code'}
+SKIP_DIRS = {'.git', '.github', '.drafts', 'site', 'quartz', 'node_modules', 'code'}
 PAGE_EXT = {'.md', '.svg', '.png', '.jpg', '.jpeg', '.gif', '.webp'}
-LABELS = {
-    'database': 'Cơ sở dữ liệu', 'devops': 'DevOps', 'ds': 'Cấu trúc dữ liệu', 'feature': 'Tính năng',
-    'filesystem': 'Hệ thống file', 'fsm': 'Máy trạng thái (FSM)', 'languages': 'Ngôn ngữ lập trình',
-    'memory': 'Bộ nhớ', 'multithread': 'Đa luồng', 'network': 'Mạng', 'os': 'Hệ điều hành',
-    'security': 'Bảo mật',
-}
+HUES = [222, 262, 160, 28, 340, 192, 46, 292, 130, 6, 238, 80]  # one accent per topic card
 LINK = re.compile(r'(\]\()([^)\s]+)(\))')
 
 
@@ -96,14 +93,80 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
 for note in notes:
     prepare_note(note)
 
-topics = sorted(
-    d for d in os.listdir(ROOT)
-    if os.path.isdir(os.path.join(ROOT, d)) and not d.startswith('.') and d not in SKIP_DIRS
-    and any(f.endswith('.md') for _, _, files in os.walk(os.path.join(ROOT, d)) for f in files)
+def read(path):
+    with open(path, encoding='utf-8') as f:
+        return f.read()
+
+
+def title_of(path):
+    m = re.search(r'^title: (".*")$', read(path)[:800], re.M)
+    return json.loads(m.group(1)) if m else os.path.splitext(os.path.basename(path))[0]
+
+
+def href_of(path):
+    """Site address of a note: a/b/b.md is the page of folder a/b/, a/b/c.md is a/b/c."""
+    folder, name = os.path.split(os.path.relpath(path, ROOT))
+    stem = os.path.splitext(name)[0]
+    return f'{folder}/' if os.path.basename(folder) == stem else f'{folder}/{stem}'
+
+
+rel_notes = {os.path.relpath(n, ROOT): n for n in notes}
+topics = sorted({r.split('/')[0] for r in rel_notes if '/' in r})
+texts = {r: read(n) for r, n in rel_notes.items()}
+stats = [
+    (len(notes), 'note'),
+    (len(topics), 'chủ đề'),
+    (sum(t.count('<summary>Code') for t in texts.values()), 'chương trình đo'),
+    (sum(len(re.findall(r'<img [^>]*src="[^"]+\.svg"', t)) for t in texts.values()), 'hình vẽ'),
+]
+
+lead = re.sub(r'^---\n.*?\n---\n', '', read(os.path.join(ROOT, 'site', 'index.md')), flags=re.S).strip()
+hero = (
+    '<div class="home-hero"><p class="home-kicker">Ghi chú kỹ thuật</p><h1 class="home-title">Theory</h1>'
+    + ''.join(f'<p class="home-lead">{html.escape(p.strip())}</p>' for p in lead.split('\n\n') if p.strip())
+    + '<div class="home-actions"><a class="home-button" href="#chu-de" data-no-popover="true">Khám phá chủ đề</a>'
+    + f'<a class="home-button ghost" href="https://github.com/{REPO}">GitHub</a></div>'
+    + '<div class="home-stats">'
+    + ''.join(f'<div class="home-stat"><span class="num">{n}</span><span class="label">{label}</span></div>'
+              for n, label in stats)
+    + '</div></div>'
 )
-with open(os.path.join(ROOT, 'site', 'index.md'), encoding='utf-8') as f:
-    home = f.read().rstrip('\n')
-home += '\n\n## Chủ đề\n\n' + '\n'.join(f'- [{LABELS.get(t, t)}]({t}/)' for t in topics) + '\n'
+
+cards = []
+for i, topic in enumerate(topics):
+    members = sorted((r for r in rel_notes if r.startswith(topic + '/')),
+                     key=lambda r: (r.count('/'), title_of(rel_notes[r]).lower()))
+    samples = ''.join(f'<li>{html.escape(title_of(rel_notes[r]))}</li>' for r in members[:3])
+    cards.append(
+        f'<a class="topic-card" href="{topic}/" style="--hue: {HUES[i % len(HUES)]}" data-no-popover="true">'
+        f'<span class="topic-head"><span class="topic-name">{html.escape(topic)}</span>'
+        f'<span class="topic-count">{len(members)} note</span></span>'
+        f'<ul class="topic-notes">{samples}</ul></a>'
+    )
+
+recent, seen, date = [], set(), ''
+for line in git('log', '--format=%x00%cs', '--name-only', '--', '*.md').splitlines():
+    if line.startswith('\x00'):
+        date = line[1:]
+    elif line in rel_notes and line not in seen:
+        seen.add(line)
+        recent.append((line, date))
+        if len(recent) == 8:
+            break
+recent_items = ''.join(
+    f'<li><a href="{href_of(rel_notes[r])}"><span class="recent-title">{html.escape(title_of(rel_notes[r]))}</span>'
+    f'<span class="recent-path">{html.escape(os.path.dirname(r))}</span>'
+    f'<time datetime="{d}">{d[8:10]}/{d[5:7]}/{d[:4]}</time></a></li>'
+    for r, d in recent
+)
+
+home = (
+    '---\ntitle: Theory\n---\n\n' + hero + '\n\n'
+    + '<h2 class="home-section" id="chu-de">Chủ đề</h2>\n\n'
+    + f'<div class="topic-grid">{"".join(cards)}</div>\n\n'
+    + '<h2 class="home-section" id="moi-cap-nhat">Mới cập nhật</h2>\n\n'
+    + f'<ul class="recent-list">{recent_items}</ul>\n'
+)
 with open(os.path.join(ROOT, 'index.md'), 'w', encoding='utf-8') as f:
     f.write(home)
 print(f'prepared {len(notes)} notes and {len(topics)} topics')

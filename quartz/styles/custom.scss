@@ -1,0 +1,579 @@
+@use "./variables.scss" as *;
+
+// Site styles on top of Quartz's defaults. The GitHub Action copies this file into its Quartz
+// checkout (quartz/styles/custom.scss). Colours come from site/quartz.config.yaml.
+
+:root {
+  --code-radius: 10px;
+  --code-size: 0.84rem;
+  --card-radius: 16px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 28px rgba(15, 23, 42, 0.08);
+  --code-background: #f6f7f9;
+  --code-border-color: var(--lightgray);
+  --code-border-width: 1px;
+}
+
+:root[saved-theme="dark"] {
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
+  --code-background: #161a22;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+// Reading column
+article {
+  font-size: 1.04rem;
+
+  p,
+  li {
+    line-height: 1.8;
+  }
+
+  li {
+    margin: 0.2rem 0;
+  }
+}
+
+.article-title {
+  font-size: 2.4rem;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  margin: 0.5rem 0 0.4rem;
+  background: linear-gradient(120deg, var(--dark) 30%, var(--secondary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.content-meta {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+article h2 {
+  font-size: 1.55rem;
+  letter-spacing: -0.015em;
+  margin-top: 3rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--lightgray);
+}
+
+article h3 {
+  font-size: 1.2rem;
+  margin-top: 2rem;
+}
+
+article :is(h2, h3, h4) {
+  scroll-margin-top: 1.5rem;
+}
+
+// Links inside the text: a quiet underline that fills in on hover
+article a.external,
+article a.internal {
+  background: none;
+  padding: 0;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--secondary) 35%, transparent);
+  transition:
+    color 0.15s ease,
+    text-decoration-color 0.15s ease;
+
+  &:hover {
+    color: var(--secondary);
+    text-decoration-color: var(--secondary);
+  }
+}
+
+// Blockquotes carry a note's key points and warnings: show them as cards
+article blockquote {
+  margin: 1.6rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--secondary);
+  border-radius: 0 14px 14px 0;
+  background: color-mix(in srgb, var(--secondary) 6%, transparent);
+
+  > p:first-child {
+    margin-top: 0;
+  }
+
+  > p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Inline code
+:not(pre) > code {
+  padding: 0.12rem 0.4rem;
+  border-radius: 6px;
+  font-size: 0.86em;
+  background: color-mix(in srgb, var(--secondary) 8%, var(--lightgray) 40%);
+  border: none;
+}
+
+// Code blocks
+pre {
+  border-radius: var(--code-radius);
+  box-shadow: var(--shadow-sm);
+
+  & > code {
+    padding: 0.75rem 0;
+  }
+}
+
+// Tables: rounded frame, soft header, zebra rows
+.table-container {
+  margin: 1.6rem auto;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid var(--lightgray);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+
+  & > table {
+    margin: 0;
+    padding: 0;
+    font-size: 0.95rem;
+
+    & > * {
+      line-height: 1.55;
+    }
+  }
+
+  th {
+    padding: 0.7rem 1rem;
+    font-weight: 600;
+    color: var(--dark);
+    background: color-mix(in srgb, var(--secondary) 7%, transparent);
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  td {
+    padding: 0.6rem 1rem;
+  }
+
+  tbody tr:nth-child(even) {
+    background: color-mix(in srgb, var(--lightgray) 28%, transparent);
+  }
+
+  tbody tr:hover {
+    background: var(--highlight);
+  }
+}
+
+// Code / Output blocks of a note's programs: expandable cards
+article details {
+  margin: 0.9rem 0;
+  border: 1px solid var(--lightgray);
+  border-radius: 14px;
+  background: var(--light);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: var(--shadow-md);
+  }
+
+  > summary {
+    --accent: var(--secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.65rem 1rem;
+    cursor: pointer;
+    list-style: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 6%, transparent);
+    user-select: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      content: "";
+      width: 0.45rem;
+      height: 0.45rem;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(-45deg);
+      transition: transform 0.2s ease;
+    }
+  }
+
+  &[open] > summary {
+    border-bottom: 1px solid var(--lightgray);
+
+    &::before {
+      transform: rotate(45deg);
+    }
+  }
+
+  figure[data-rehype-pretty-code-figure] {
+    margin: 0;
+  }
+
+  pre {
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+// The block right after a Code block is its Output
+.el-details + .el-details details > summary {
+  --accent: var(--tertiary);
+}
+
+// Figures
+article img {
+  border-radius: 14px;
+  box-shadow: var(--shadow-md);
+  margin: 1.4rem auto;
+}
+
+:root[saved-theme="dark"] article img {
+  border: 1px solid var(--lightgray);
+}
+
+// Wide formulas scroll on their own instead of widening the page
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.3rem 0;
+}
+
+// Sidebars: folder names in the text colour, the accent only on hover and for the open page
+.explorer .folder-container {
+  color: var(--darkgray);
+  font-weight: 600;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: var(--secondary);
+  }
+}
+
+.explorer .explorer-content ul li > a {
+  transition:
+    color 0.15s ease,
+    opacity 0.15s ease;
+
+  &:hover {
+    opacity: 1;
+    color: var(--secondary);
+  }
+
+  &.active {
+    color: var(--secondary);
+    font-weight: 600;
+  }
+}
+
+.toc .toc-content a {
+  transition: color 0.15s ease;
+}
+
+.page-title a {
+  letter-spacing: -0.02em;
+}
+
+// Home page
+body[data-slug="index"] {
+  .article-title,
+  .content-meta {
+    display: none;
+  }
+}
+
+.home-hero {
+  position: relative;
+  margin: 0.5rem 0 2.5rem;
+  padding: 2.4rem 2.2rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 24px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      120% 140% at 100% 0%,
+      color-mix(in srgb, var(--secondary) 16%, transparent) 0%,
+      transparent 55%
+    ),
+    radial-gradient(
+      90% 120% at 0% 100%,
+      color-mix(in srgb, var(--tertiary) 14%, transparent) 0%,
+      transparent 55%
+    ),
+    var(--light);
+  box-shadow: var(--shadow-md);
+
+  @media all and ($mobile) {
+    padding: 1.6rem 1.3rem;
+  }
+}
+
+.home-kicker {
+  margin: 0 0 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tertiary);
+}
+
+.home-title {
+  margin: 0;
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  background: linear-gradient(120deg, var(--dark) 20%, var(--secondary) 75%, var(--tertiary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.home-lead {
+  max-width: 40rem;
+  margin: 1rem 0 0;
+  font-size: 1.12rem;
+  line-height: 1.75;
+  color: var(--darkgray);
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.5rem;
+}
+
+article a.home-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.6rem 1.15rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(120deg, var(--secondary), var(--tertiary));
+  box-shadow: var(--shadow-md);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+
+  &:hover {
+    color: #fff;
+    transform: translateY(-1px);
+  }
+
+  &.ghost {
+    color: var(--dark);
+    background: var(--light);
+    border: 1px solid var(--lightgray);
+    box-shadow: var(--shadow-sm);
+
+    &:hover {
+      color: var(--secondary);
+    }
+  }
+}
+
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 2rem;
+
+  @media all and ($mobile) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.home-stat {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--light) 70%, transparent);
+  backdrop-filter: blur(6px);
+
+  .num {
+    display: block;
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--dark);
+  }
+
+  .label {
+    font-size: 0.85rem;
+    color: var(--gray);
+  }
+}
+
+article h2.home-section {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 2.6rem;
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 2rem;
+}
+
+article a.topic-card {
+  --hue: 220;
+  --topic: hsl(var(--hue) 62% 48%);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1.15rem 1.2rem 1.1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: var(--card-radius);
+  background: var(--light);
+  color: var(--darkgray);
+  font-weight: 400;
+  text-decoration: none;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    border-color 0.18s ease;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--topic), color-mix(in srgb, var(--topic) 40%, transparent));
+  }
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+    border-color: color-mix(in srgb, var(--topic) 45%, var(--lightgray));
+    color: var(--darkgray);
+  }
+
+  .topic-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .topic-name {
+    font-family: var(--headerFont);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  .topic-count {
+    flex-shrink: 0;
+    padding: 0.1rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--topic);
+    background: color-mix(in srgb, var(--topic) 12%, transparent);
+  }
+
+  .topic-notes {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: var(--gray);
+
+    li {
+      margin: 0.15rem 0;
+      line-height: 1.5;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+}
+
+:root[saved-theme="dark"] article a.topic-card {
+  --topic: hsl(var(--hue) 75% 68%);
+}
+
+article .recent-list {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--lightgray);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+
+  li {
+    margin: 0;
+    border-bottom: 1px solid var(--lightgray);
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1.1rem;
+    font-weight: 400;
+    text-decoration: none;
+    color: var(--darkgray);
+    transition: background 0.15s ease;
+
+    &:hover {
+      background: var(--highlight);
+      color: var(--darkgray);
+    }
+  }
+
+  .recent-title {
+    flex: 1;
+    min-width: 0;
+    font-weight: 600;
+    color: var(--dark);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .recent-path {
+    font-family: var(--codeFont);
+    font-size: 0.78rem;
+    color: var(--gray);
+
+    @media all and ($mobile) {
+      display: none;
+    }
+  }
+
+  time {
+    flex-shrink: 0;
+    font-size: 0.82rem;
+    color: var(--gray);
+  }
+}

@@ -1,5 +1,5 @@
 # Site at https://b-thaibao.github.io/theory/, built by .github/workflows/deploy.yml.
-# Only the changes from Quartz's defaults are listed here.
+# Only the changes from Quartz's defaults are listed here. Styles: quartz/styles/custom.scss.
 extends: default
 configuration:
   pageTitle: Theory
@@ -11,6 +11,7 @@ configuration:
     - templates
     - .obsidian
     - "site/**"
+    - "quartz/**"
     - "**/code/**"
   links:
     markdownLinkResolution: relative
@@ -18,6 +19,28 @@ configuration:
     typography:
       header: Be Vietnam Pro
       body: Be Vietnam Pro
+      code: JetBrains Mono
+    colors:
+      lightMode:
+        light: "#fcfbf8"
+        lightgray: "#e8e6e1"
+        gray: "#85827b"
+        darkgray: "#34332f"
+        dark: "#16151a"
+        secondary: "#3557c9"
+        tertiary: "#0f9488"
+        highlight: rgba(53, 87, 201, 0.08)
+        textHighlight: "#ffe58a99"
+      darkMode:
+        light: "#0f1218"
+        lightgray: "#252a35"
+        gray: "#8a91a0"
+        darkgray: "#d3d8e0"
+        dark: "#f3f5f9"
+        secondary: "#8ea9ff"
+        tertiary: "#4fd1c1"
+        highlight: rgba(142, 169, 255, 0.1)
+        textHighlight: "#b3aa0288"
 plugins:
   # Notes are written for GitHub: keep "--" and quotes as typed.
   - source: "@quartz-community/github-flavored-markdown"
