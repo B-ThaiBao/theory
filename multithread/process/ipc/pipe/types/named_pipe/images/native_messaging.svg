@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Native Messaging trên Windows">
+<title>Native Messaging trên Windows</title>
+<defs>
+<marker id="head_312e81" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#312e81"/></marker><marker id="head_78350f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#78350f"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Native Messaging trên Windows</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chrome tạo hai named pipe tên ngẫu nhiên. Host .exe nhận handle qua thừa hưởng, host chạy qua cmd.exe thì mở pipe theo tên.</text>
+<rect x="40" y="90" width="270" height="300" rx="14" fill="#f8fafc" stroke="#a5b4fc" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="175.0" y="110" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Chrome (browser)</text>
+<rect x="60" y="130" width="230" height="62" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="175.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Gửi message</text>
+<text x="175.0" y="170.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đầu server của pipe .in</text>
+<rect x="60" y="222" width="230" height="62" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="175.0" y="243.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Nhận message</text>
+<text x="175.0" y="262.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đầu server của pipe .out</text>
+<text x="175" y="318" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">FILE_FLAG_OVERLAPPED,</text>
+<text x="175" y="337" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đọc ghi bất đồng bộ</text>
+<text x="175" y="362" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Message: 4 byte độ dài + JSON</text>
+<text x="500" y="116" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">\\.\pipe\chrome.nativeMessaging...</text>
+<rect x="360" y="141" width="280" height="40" rx="20.0" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500.0" y="162.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">.in.&lt;token 64 bit&gt;</text>
+<rect x="360" y="233" width="280" height="40" rx="20.0" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500.0" y="254.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">.out.&lt;token 64 bit&gt;</text>
+<path d="M290,161 H358" fill="none" stroke="#312e81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_312e81)"/>
+<path d="M640,161 H688" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<path d="M688,253 H642" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<path d="M358,253 H292" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<rect x="690" y="90" width="270" height="300" rx="14" fill="#f8fafc" stroke="#6ee7b7" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="825.0" y="110" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Native messaging host</text>
+<rect x="710" y="126" width="230" height="92" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="825.0" y="143.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">host.exe</text>
+<text x="825.0" y="162.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chrome mở sẵn đầu client,</text>
+<text x="825.0" y="181.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trao làm stdin, stdout</text>
+<text x="825.0" y="200.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">qua thừa hưởng</text>
+<rect x="710" y="236" width="230" height="132" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="825.0" y="264.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">host.bat</text>
+<text x="825.0" y="283.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cmd.exe mở hai pipe theo tên:</text>
+<text x="825.0" y="302.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cmd /d /s /c host.bat</text>
+<text x="825.0" y="321.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">&lt; \\.\pipe\...in</text>
+<text x="825.0" y="340.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">&gt; \\.\pipe\...out</text>
+<rect x="150" y="410" width="700" height="36" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500" y="429" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Trên Linux: hai lần pipe(), nối vào fd 0 và 1 của host qua fork(). Không cần tên.</text>
+<rect x="258.1" y="465" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="292.1" y="474" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Chrome</text>
+<rect x="372.5" y="465" width="22" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="406.5" y="474" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Named pipe</text>
+<rect x="516.5" y="465" width="22" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="550.5" y="474" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Host do extension gọi</text>
+</svg>

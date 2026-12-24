@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="1" y="1" width="998" height="588" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="500.0" y="40" font-size="21" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Hai cách dùng named mutex</tspan></text>
+<text x="500.0" y="64" font-size="13" font-weight="normal" fill="#64748b" text-anchor="middle"><tspan>Khóa: các process lần lượt giữ cùng một tên. Cờ: chỉ hỏi tên đã có người giữ chưa</tspan></text>
+<text x="250" y="104" font-size="17" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Khóa</tspan></text>
+<rect x="70" y="120" width="360" height="64" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="250.0" y="145.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Mở hay tạo tên</tspan></text>
+<text x="250.0" y="167.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">CreateMutexW(name)</tspan><tspan>  hay  </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">open(path)</tspan></text>
+<rect x="70" y="214" width="360" height="64" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="250.0" y="239.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Chờ tới khi lấy được</tspan></text>
+<text x="250.0" y="261.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">WaitForSingleObject</tspan><tspan>  hay  </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">flock(LOCK_EX)</tspan></text>
+<rect x="70" y="308" width="360" height="64" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="250.0" y="333.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Sửa tài nguyên chung</tspan></text>
+<text x="250.0" y="355.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan>file trạng thái, </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">settings.json</tspan></text>
+<rect x="70" y="402" width="360" height="64" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="250.0" y="427.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Release</tspan></text>
+<text x="250.0" y="449.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">ReleaseMutex</tspan><tspan>  hay  </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">flock(LOCK_UN)</tspan></text>
+<line x1="250" y1="184" x2="250" y2="212" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="250" y1="278" x2="250" y2="306" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="250" y1="372" x2="250" y2="400" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 70 434 L 40 434 L 40 246 L 68 246" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="250" y="500" font-size="13" font-weight="normal" fill="#64748b" text-anchor="middle"><tspan>Process khác chờ ở bước 2 tới khi bước 4 xong</tspan></text>
+<text x="750" y="104" font-size="17" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Cờ</tspan></text>
+<rect x="570" y="120" width="360" height="64" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="750.0" y="145.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Mở hay tạo tên</tspan></text>
+<text x="750.0" y="167.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">CreateMutexW(name)</tspan><tspan>  hay  </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">open(path)</tspan></text>
+<rect x="570" y="214" width="360" height="84" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="2"/>
+<text x="750.0" y="238.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Tên đã có người giữ?</tspan></text>
+<text x="750.0" y="260.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">ERROR_ALREADY_EXISTS</tspan></text>
+<text x="750.0" y="282.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan>hay </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">flock(LOCK_EX | LOCK_NB)</tspan><tspan> trả </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">EWOULDBLOCK</tspan></text>
+<rect x="570" y="340" width="170" height="84" rx="10" fill="#fee2e2" stroke="#fca5a5" stroke-width="2"/>
+<text x="655.0" y="364.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Có</tspan></text>
+<text x="655.0" y="386.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan>Đóng handle</tspan></text>
+<text x="655.0" y="408.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan>rồi thoát</tspan></text>
+<rect x="760" y="340" width="170" height="84" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="845.0" y="364.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Không</tspan></text>
+<text x="845.0" y="386.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan>Giữ handle hay fd</tspan></text>
+<text x="845.0" y="408.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan>tới khi thoát</tspan></text>
+<line x1="750" y1="184" x2="750" y2="212" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="680" y1="298" x2="655" y2="338" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="820" y1="298" x2="845" y2="338" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="750" y="470" font-size="13" font-weight="normal" fill="#64748b" text-anchor="middle"><tspan>Không ai wait hay release. Process chết thì kernel</tspan></text>
+<text x="750" y="490" font-size="13" font-weight="normal" fill="#64748b" text-anchor="middle"><tspan>đóng handle và fd của nó, nên cờ tự mất</tspan></text>
+<rect x="192.0" y="536" width="18" height="18" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="218.0" y="550" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>bước của khóa</tspan></text>
+<rect x="354.0" y="536" width="18" height="18" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="380.0" y="550" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>bước của cờ</tspan></text>
+<rect x="500.0" y="536" width="18" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="2"/>
+<text x="526.0" y="550" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>câu hỏi</tspan></text>
+<rect x="614.0" y="536" width="18" height="18" rx="4" fill="#fee2e2" stroke="#fca5a5" stroke-width="2"/>
+<text x="640.0" y="550" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>bản thứ hai thoát</tspan></text>
+</svg>

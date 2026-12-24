@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-label="File 6000 byte trong mapping 3 page">
+<title>File 6000 byte trong mapping 3 page</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="headm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="headr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="349" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">File 6000 byte trong mapping 3 page</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">st_size = 6000, page 4096 byte, filemap_fault() so chỉ số page với max_idx = DIV_ROUND_UP(6000, 4096) = 2</text>
+<text x="204.7" y="108.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">page 0</text>
+<text x="500.0" y="108.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">page 1</text>
+<text x="795.3" y="108.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">page 2</text>
+<rect x="60.0" y="126.0" width="289.3" height="84.0" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="204.7" y="158.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">byte 0-4095</text>
+<text x="204.7" y="180.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle">dữ liệu của file</text>
+<rect x="355.3" y="126.0" width="289.3" height="84.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M363.3,126 H489.8 V210 H363.3 A8,8 0 0 1 355.3,202 V134 A8,8 0 0 1 363.3,126 Z" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="422.6" y="158.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">byte 4096-5999</text>
+<text x="422.6" y="180.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">1904 byte dữ liệu</text>
+<text x="567.2" y="150.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">byte 6000-8191</text>
+<text x="567.2" y="172.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">đọc ra 0</text>
+<text x="567.2" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">ghi không tới file</text>
+<rect x="650.7" y="126.0" width="289.3" height="84.0" rx="8" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="795.3" y="158.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">byte 8192-12287</text>
+<text x="795.3" y="180.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle">sau EOF, không có trong file</text>
+<line x1="489.8" y1="120.0" x2="489.8" y2="220.0" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="60.0" y="232.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="start" dominant-baseline="middle">0</text>
+<text x="355.3" y="232.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">4096</text>
+<text x="489.8" y="232.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b91c1c" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">6000</tspan><tspan> = st_size (EOF)</tspan></text>
+<text x="650.7" y="232.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">8192</text>
+<text x="940.0" y="232.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="end" dominant-baseline="middle">12288</text>
+<text x="204.7" y="268.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">index 0 &lt; 2</tspan><tspan>: đọc được</tspan></text>
+<text x="500.0" y="268.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">index 1 &lt; 2</tspan><tspan>: đọc được</tspan></text>
+<text x="795.3" y="268.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b91c1c" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">index 2 ≥ 2</tspan><tspan>: SIGBUS, </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">BUS_ADRERR</tspan></text>
+<rect x="235.4" y="310.0" width="20.0" height="16.0" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="263.4" y="318.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">dữ liệu của file</text>
+<rect x="404.6" y="310.0" width="20.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="432.6" y="318.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">đuôi page cuối, sau EOF</text>
+<rect x="624.2" y="310.0" width="20.0" height="16.0" rx="4" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="652.2" y="318.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">page sau EOF</text>
+</svg>

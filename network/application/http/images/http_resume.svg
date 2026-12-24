@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="506" viewBox="0 0 1000 506" role="img" aria-label="Tải tiếp sau khi file trên server đổi">
+<defs><title>Tải tiếp sau khi file trên server đổi</title></defs>
+<rect x="0.5" y="0.5" width="999" height="505" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Tải tiếp sau khi file trên server đổi</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lab ở mục 8.4: lần tải đầu giữ 4000 byte đầu của bản 1. Trước khi curl -C - tải tiếp, server thay bằng bản 2 cùng 10000 byte. Xanh dương là byte của bản 1, xanh</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">lá là byte của bản 2.</text>
+<text x="40.0" y="135.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Bản 1 trên server</text>
+<text x="40.0" y="152.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">ETag "6b0e7e80-2710"</text>
+<rect x="300.0" y="122.0" width="168.0" height="40.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="384.0" y="142.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0-3999</text>
+<rect x="468.0" y="122.0" width="252.0" height="40.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="594.0" y="142.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4000-9999</text>
+<text x="742.0" y="142.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="bold" dominant-baseline="middle">sha256 92f98c45f5f98b9d</text>
+<text x="40.0" y="197.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Bản 2 trên server</text>
+<text x="40.0" y="214.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">ETag "6b0e8c90-2710"</text>
+<rect x="300.0" y="184.0" width="168.0" height="40.0" rx="4" fill="#dcfce7" stroke="#047857" stroke-width="1.5"/>
+<text x="384.0" y="204.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0-3999</text>
+<rect x="468.0" y="184.0" width="252.0" height="40.0" rx="4" fill="#dcfce7" stroke="#047857" stroke-width="1.5"/>
+<text x="594.0" y="204.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4000-9999</text>
+<text x="742.0" y="204.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="bold" dominant-baseline="middle">sha256 1846c21572595f0f</text>
+<text x="40.0" y="259.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Lần tải đầu</text>
+<text x="40.0" y="276.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">Range: bytes=0-3999</text>
+<rect x="300.0" y="246.0" width="168.0" height="40.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="384.0" y="266.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0-3999</text>
+<text x="742.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="bold" dominant-baseline="middle">206, giữ 4000 byte của bản 1</text>
+<line x1="40.0" y1="297.0" x2="960.0" y2="297.0" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="40.0" y="321.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Phần 2: chỉ -C -</text>
+<text x="40.0" y="338.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">Range: bytes=4000-</text>
+<rect x="300.0" y="308.0" width="168.0" height="40.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="384.0" y="328.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bản 1</text>
+<rect x="468.0" y="308.0" width="252.0" height="40.0" rx="4" fill="#dcfce7" stroke="#047857" stroke-width="1.5"/>
+<text x="594.0" y="328.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bản 2</text>
+<rect x="297.0" y="305.0" width="426.0" height="46.0" rx="6" fill="none" stroke="#be123c" stroke-width="2"/>
+<text x="742.0" y="320.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">206, file trộn, exit 0</text>
+<text x="742.0" y="337.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">sha256 e9df4cf24950e4e5</text>
+<text x="40.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Phần 3: thêm If-Range</text>
+<text x="40.0" y="400.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">If-Range: ETag của bản 1</text>
+<rect x="300.0" y="370.0" width="168.0" height="40.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="384.0" y="390.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bản 1</text>
+<text x="742.0" y="382.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b45309" text-anchor="start" font-weight="bold" dominant-baseline="middle">200 cả file, curl exit 33</text>
+<text x="742.0" y="399.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">file giữ nguyên 4000 byte</text>
+<text x="40.0" y="445.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Phần 4: bản 2 mang mtime cũ</text>
+<text x="40.0" y="462.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">ETag vẫn là "6b0e7e80-2710"</text>
+<rect x="300.0" y="432.0" width="168.0" height="40.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="384.0" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bản 1</text>
+<rect x="468.0" y="432.0" width="252.0" height="40.0" rx="4" fill="#dcfce7" stroke="#047857" stroke-width="1.5"/>
+<text x="594.0" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bản 2</text>
+<rect x="297.0" y="429.0" width="426.0" height="46.0" rx="6" fill="none" stroke="#be123c" stroke-width="2"/>
+<text x="742.0" y="444.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">If-Range qua, 206, file trộn</text>
+<text x="742.0" y="461.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">sha256 e9df4cf24950e4e5</text>
+</svg>

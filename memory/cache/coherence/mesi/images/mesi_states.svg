@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="790" viewBox="0 0 1000 790" role="img" aria-label="Bốn trạng thái MESI">
+<title>Bốn trạng thái MESI</title>
+<defs>
+<marker id="head_0c4a6e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="head_312e81" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#312e81"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="789" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Bốn trạng thái MESI</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Trạng thái của một cache line đổi khi chính core đó đọc ghi (trên), hay khi core khác đọc ghi cùng line (dưới).</text>
+<rect x="30" y="86" width="940" height="300" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="500" y="106" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core này đọc, ghi</text>
+<rect x="95" y="150" width="150" height="58" rx="12" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="170" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">S</text>
+<text x="170" y="192" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Shared</text>
+<rect x="425" y="150" width="150" height="58" rx="12" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="500" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">M</text>
+<text x="500" y="192" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Modified</text>
+<rect x="755" y="150" width="150" height="58" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="830" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">E</text>
+<text x="830" y="192" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Exclusive</text>
+<rect x="425" y="300" width="150" height="58" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500" y="320" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">I</text>
+<text x="500" y="342" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Invalid</text>
+<path d="M245,179 L423,179" fill="none" stroke="#312e81" stroke-width="2" marker-end="url(#head_312e81)"/>
+<text x="334" y="162" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ghi: hủy bản ở core khác</text>
+<path d="M755,179 L577,179" fill="none" stroke="#312e81" stroke-width="2" marker-end="url(#head_312e81)"/>
+<text x="666" y="162" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ghi: không báo ai</text>
+<path d="M440,300 L205,210" fill="none" stroke="#312e81" stroke-width="2" marker-end="url(#head_312e81)"/>
+<text x="300" y="292" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="end" font-weight="normal" dominant-baseline="middle">đọc: core khác đang có</text>
+<path d="M500,300 L500,210" fill="none" stroke="#312e81" stroke-width="2" marker-end="url(#head_312e81)"/>
+<text x="512" y="254" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="start" font-weight="normal" dominant-baseline="middle">ghi: RFO</text>
+<path d="M560,300 L795,210" fill="none" stroke="#312e81" stroke-width="2" marker-end="url(#head_312e81)"/>
+<text x="700" y="292" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="start" font-weight="normal" dominant-baseline="middle">đọc: chưa core nào có</text>
+<rect x="30" y="406" width="940" height="330" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="500" y="426" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core khác đọc, ghi line này</text>
+<rect x="95" y="500" width="150" height="58" rx="12" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="170" y="520" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">S</text>
+<text x="170" y="542" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Shared</text>
+<rect x="425" y="500" width="150" height="58" rx="12" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="500" y="520" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">M</text>
+<text x="500" y="542" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Modified</text>
+<rect x="755" y="500" width="150" height="58" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="830" y="520" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">E</text>
+<text x="830" y="542" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Exclusive</text>
+<rect x="425" y="650" width="150" height="58" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500" y="670" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">I</text>
+<text x="500" y="692" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Invalid</text>
+<path d="M425,529 L247,529" fill="none" stroke="#0c4a6e" stroke-width="2" marker-end="url(#head_0c4a6e)"/>
+<text x="336" y="512" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">core khác đọc</text>
+<path d="M830,498 Q500,424 172,498" fill="none" stroke="#0c4a6e" stroke-width="2" marker-end="url(#head_0c4a6e)"/>
+<rect x="453.4" y="453.0" width="93.2" height="20.0" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="500" y="463" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">core khác đọc</text>
+<path d="M500,558 L500,648" fill="none" stroke="#0c4a6e" stroke-width="2" marker-end="url(#head_0c4a6e)"/>
+<text x="512" y="604" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="start" font-weight="normal" dominant-baseline="middle">core khác ghi</text>
+<path d="M205,558 L440,648" fill="none" stroke="#0c4a6e" stroke-width="2" marker-end="url(#head_0c4a6e)"/>
+<text x="300" y="642" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="end" font-weight="normal" dominant-baseline="middle">core khác ghi</text>
+<path d="M795,558 L560,648" fill="none" stroke="#0c4a6e" stroke-width="2" marker-end="url(#head_0c4a6e)"/>
+<text x="700" y="642" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="start" font-weight="normal" dominant-baseline="middle">core khác ghi</text>
+<rect x="69.60000000000002" y="754" width="22" height="16" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="99.60000000000002" y="762" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">M: đã ghi, chỉ một bản</text>
+<rect x="274.0" y="754" width="22" height="16" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="304.0" y="762" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">E: chưa ghi, chỉ một bản</text>
+<rect x="492.8" y="754" width="22" height="16" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="522.8" y="762" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">S: chưa ghi, có thể nhiều bản</text>
+<rect x="747.6" y="754" width="22" height="16" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="777.6" y="762" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">I: không có dữ liệu</text>
+</svg>

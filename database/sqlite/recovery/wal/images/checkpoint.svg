@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-label="Checkpoint PASSIVE khi hai reader còn đọc">
+<title>Checkpoint PASSIVE khi hai reader còn đọc</title>
+<defs>
+<marker id="head_064e3b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#064e3b"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="589" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Checkpoint PASSIVE khi hai reader còn đọc</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Lần PASSIVE đầu tiên của lab mục 4: log có 3 frame, R1 giữ mark 2, R2 giữ mark 3</text>
+<text x="40" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">reader</text>
+<rect x="170" y="92" width="460" height="28" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="400" y="106" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#4c1d95" font-weight="700">R1: mark 2, thấy frame 1-2</tspan></text>
+<rect x="170" y="128" width="700" height="28" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="520" y="142" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#4c1d95" font-weight="700">R2: mark 3, thấy frame 1-3</tspan></text>
+<text x="40" y="217" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">-wal</text>
+<rect x="170" y="186" width="220" height="62" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="280" y="208" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 1</text>
+<text x="280" y="227" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 2: t-v1</text>
+<rect x="410" y="186" width="220" height="62" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="520" y="208" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 2</text>
+<text x="520" y="227" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 3: u-v1</text>
+<rect x="650" y="186" width="220" height="62" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="760" y="208" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 3</text>
+<text x="760" y="227" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 2: t-v2</text>
+<text x="880" y="217" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a" font-weight="400">mxFrame</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#0f172a" font-weight="400"> = 3</tspan></text>
+<path d="M640,86 L640,374" fill="none" stroke="#be123c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="650" y="364" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#be123c" font-weight="700">mxSafeFrame</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#be123c" font-weight="400"> = 2: slot 1 có mark 2, R1 đang giữ</tspan></text>
+<text x="280" y="270" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">bản cũ của page 2:</text>
+<text x="280" y="288" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">checkpoint không lùi về</text>
+<text x="760" y="270" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">bản mới nhất của page 2,</text>
+<text x="760" y="288" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">nằm sau mxSafeFrame: bỏ qua</text>
+<path d="M520,248 L520,403" fill="none" stroke="#064e3b" stroke-width="2.2" marker-end="url(#head_064e3b)"/>
+<text x="530" y="278" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">chép</text>
+<text x="40" y="437" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">database</text>
+<rect x="410" y="404" width="220" height="66" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="520" y="428" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 3</text>
+<text x="520" y="447" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">u-v0 thành u-v1</text>
+<rect x="650" y="404" width="220" height="66" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="760" y="428" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 2</text>
+<text x="760" y="447" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">giữ t-v0</text>
+<text x="500" y="500" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#0f172a" font-weight="700">Sau checkpoint: </tspan><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a" font-weight="400">nBackfill</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400"> = 2. Reader mới có </tspan><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">minFrame</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400"> = 3 và đọc page 2 ở frame 3,</tspan></text>
+<text x="500" y="520" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">R1 vẫn đọc page 2 ở frame 1</text>
+<circle cx="188.832" cy="566" r="5.5" fill="#c4b5fd"/>
+<text x="202.832" y="566" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">snapshot của reader</text>
+<circle cx="365.223" cy="566" r="5.5" fill="#6ee7b7"/>
+<text x="379.223" y="566" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">frame trong -wal</text>
+<circle cx="517.375" cy="566" r="5.5" fill="#93c5fd"/>
+<text x="531.375" y="566" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">page trong file database</text>
+<circle cx="718.773" cy="566" r="5.5" fill="#be123c"/>
+<text x="732.773" y="566" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">giới hạn chép</text>
+</svg>

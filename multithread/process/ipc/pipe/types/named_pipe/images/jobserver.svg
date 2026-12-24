@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Jobserver của GNU make">
+<title>Jobserver của GNU make</title>
+<defs>
+<marker id="head_312e81" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#312e81"/></marker><marker id="head_064e3b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#064e3b"/></marker><marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="head_9f1239" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Jobserver của GNU make</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mỗi byte trong FIFO là một slot trống. Job lấy một byte mới được chạy, chạy xong thì ghi trả lại.</text>
+<rect x="40" y="160" width="230" height="110" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="155.0" y="186.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">make -j4</text>
+<text x="155.0" y="205.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mkfifo(), ghi 3 token</text>
+<text x="155.0" y="224.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">slot thứ tư là của chính make</text>
+<text x="155.0" y="243.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">--jobserver-auth=fifo:PATH</text>
+<rect x="330" y="180" width="280" height="70" rx="35" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="470" y="200" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">FIFO</text>
+<circle cx="430" cy="228" r="10" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="430" y="229" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">+</text>
+<circle cx="470" cy="228" r="10" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="470" y="229" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">+</text>
+<circle cx="510" cy="228" r="10" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="510" y="229" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">+</text>
+<path d="M270,215 H328" fill="none" stroke="#312e81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_312e81)"/>
+<text x="299" y="204" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">write()</text>
+<rect x="700" y="96" width="260" height="70" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="830.0" y="121.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Job 1</text>
+<text x="830.0" y="140.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">read() 1 token, chạy, write() trả lại</text>
+<rect x="700" y="196" width="260" height="70" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="830.0" y="221.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Job 2</text>
+<text x="830.0" y="240.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">FIFO rỗng: chờ trong read()</text>
+<rect x="700" y="296" width="260" height="70" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="830.0" y="321.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">Job 3 bị SIGKILL</text>
+<text x="830.0" y="340.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đang giữ 1 token, token không quay lại</text>
+<path d="M612,198 C650,198 655,124 698,124" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_064e3b)"/>
+<text x="642" y="150" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">lấy</text>
+<path d="M698,140 C665,140 660,208 614,208" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#head_064e3b)"/>
+<text x="676" y="185" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trả</text>
+<path d="M612,226 H698" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4" marker-end="url(#head_334155)"/>
+<path d="M612,240 C650,240 655,318 698,318" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_9f1239)"/>
+<path d="M698,350 H652" fill="none" stroke="#9f1239" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="642" y="350" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">×</text>
+<text x="668" y="366" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không trả</text>
+<text x="500" y="398" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Byte đã đọc ra khỏi pipe thuộc về process đã đọc nó. Process chết thì kernel không trả lại byte đó,</text>
+<text x="500" y="418" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">và make chạy ít job hơn cho tới hết lần build.</text>
+<rect x="152.8" y="439" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="186.8" y="448" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">make cha</text>
+<rect x="282.0" y="439" width="22" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="316.0" y="448" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">FIFO và token</text>
+<rect x="448.2" y="439" width="22" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="482.2" y="448" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Job đang chạy</text>
+<rect x="614.4" y="439" width="22" height="18" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.2"/>
+<text x="648.4" y="448" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Job chết khi giữ token</text>
+</svg>

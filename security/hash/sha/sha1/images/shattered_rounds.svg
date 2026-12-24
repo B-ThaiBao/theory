@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Số bit khác nhau theo từng vòng ở block 4 và block 5 của SHAttered">
+<defs></defs>
+<rect x="0.5" y="0.5" width="999.0" height="519.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Bên trong hai near-collision block của SHAttered</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Số bit khác nhau giữa hai file sau mỗi vòng: biến làm việc a..e (đường) và word W(t) của message (cột). Trục đứng cắt ở 20 bit</text>
+<rect x="742.5" y="130.0" width="76.0" height="280.0" rx="0" fill="#ecfdf5" stroke="#ecfdf5" stroke-width="0"/>
+<text x="780.6" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#047857" text-anchor="middle" font-weight="bold" dominant-baseline="middle">vòng 60-66</text>
+<text x="780.6" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#047857" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0 bit</text>
+<line x1="90.0" y1="410.0" x2="960.0" y2="410.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">0</text>
+<line x1="90.0" y1="340.0" x2="960.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">5</text>
+<line x1="90.0" y1="270.0" x2="960.0" y2="270.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="270.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">10</text>
+<line x1="90.0" y1="200.0" x2="960.0" y2="200.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">15</text>
+<line x1="90.0" y1="130.0" x2="960.0" y2="130.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">20</text>
+<text x="95.4" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<text x="204.2" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+<text x="312.9" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">20</text>
+<text x="421.7" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">30</text>
+<text x="530.4" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">40</text>
+<text x="639.2" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">50</text>
+<text x="747.9" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">60</text>
+<text x="856.7" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">70</text>
+<text x="954.6" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">79</text>
+<line x1="90.0" y1="410.0" x2="960.0" y2="410.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="90.0" y1="124.0" x2="90.0" y2="410.0" stroke="#334155" stroke-width="1.2"/>
+<text x="525.0" y="448.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">vòng t</text>
+<text x="40" y="270.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle" transform="rotate(-90 40 270.0)">số bit khác nhau</text>
+<rect x="92.2" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="103.0" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="113.9" y="312.0" width="6.5" height="98.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="124.8" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="135.7" y="298.0" width="6.5" height="112.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="146.6" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="157.4" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="168.3" y="312.0" width="6.5" height="98.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="179.2" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="190.1" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="200.9" y="312.0" width="6.5" height="98.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="211.8" y="354.0" width="6.5" height="56.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="222.7" y="312.0" width="6.5" height="98.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="233.6" y="354.0" width="6.5" height="56.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="244.4" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="255.3" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="266.2" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="277.1" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="287.9" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="298.8" y="354.0" width="6.5" height="56.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="309.7" y="312.0" width="6.5" height="98.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="320.6" y="354.0" width="6.5" height="56.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="331.4" y="354.0" width="6.5" height="56.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="342.3" y="354.0" width="6.5" height="56.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="353.2" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="364.1" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="374.9" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="385.8" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="396.7" y="354.0" width="6.5" height="56.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="407.6" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="440.2" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="451.1" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="461.9" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="483.7" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="494.6" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="505.4" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="516.3" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="527.2" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="538.0" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="548.9" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="559.8" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="570.7" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="581.5" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="592.4" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="603.3" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="614.2" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="625.0" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="635.9" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="646.8" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="657.7" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="668.5" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="679.4" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="701.2" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="712.0" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="733.8" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="744.7" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="820.8" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="831.7" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="842.5" y="396.0" width="6.5" height="14.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="853.4" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="864.3" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="875.2" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="886.0" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="896.9" y="354.0" width="6.5" height="56.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="907.8" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="918.7" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="929.5" y="340.0" width="6.5" height="70.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="940.4" y="368.0" width="6.5" height="42.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<rect x="951.3" y="382.0" width="6.5" height="28.0" rx="1" fill="#fde68a" stroke="#f59e0b" stroke-width="0.8"/>
+<polyline points="95.4,368.0 106.3,130.0 117.2,130.0 128.1,130.0 138.9,130.0 149.8,130.0 160.7,130.0 171.6,158.0 182.4,256.0 193.3,312.0 204.2,354.0 215.1,354.0 225.9,354.0 236.8,354.0 247.7,340.0 258.6,326.0 269.4,326.0 280.3,312.0 291.2,312.0 302.1,312.0 312.9,340.0 323.8,340.0 334.7,354.0 345.6,340.0 356.4,354.0 367.3,354.0 378.2,354.0 389.1,354.0 399.9,382.0 410.8,382.0 421.7,382.0 432.6,396.0 443.4,410.0 454.3,396.0 465.2,396.0 476.1,382.0 486.9,382.0 497.8,368.0 508.7,382.0 519.6,368.0 530.4,382.0 541.3,382.0 552.2,382.0 563.1,382.0 573.9,396.0 584.8,396.0 595.7,396.0 606.6,396.0 617.4,396.0 628.3,396.0 639.2,396.0 650.1,396.0 660.9,410.0 671.8,396.0 682.7,396.0 693.6,382.0 704.4,382.0 715.3,382.0 726.2,396.0 737.1,396.0 747.9,410.0 758.8,410.0 769.7,410.0 780.6,410.0 791.4,410.0 802.3,410.0 813.2,410.0 824.1,382.0 834.9,382.0 845.8,382.0 856.7,368.0 867.6,354.0 878.4,382.0 889.3,368.0 900.2,354.0 911.1,354.0 921.9,354.0 932.8,354.0 943.7,326.0 954.6,256.0" fill="none" stroke="#e11d48" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="106.3" cy="130.0" r="2.6" fill="#e11d48" stroke="#e11d48" stroke-width="1"/>
+<circle cx="117.2" cy="130.0" r="2.6" fill="#e11d48" stroke="#e11d48" stroke-width="1"/>
+<circle cx="128.1" cy="130.0" r="2.6" fill="#e11d48" stroke="#e11d48" stroke-width="1"/>
+<circle cx="138.9" cy="130.0" r="2.6" fill="#e11d48" stroke="#e11d48" stroke-width="1"/>
+<circle cx="149.8" cy="130.0" r="2.6" fill="#e11d48" stroke="#e11d48" stroke-width="1"/>
+<circle cx="160.7" cy="130.0" r="2.6" fill="#e11d48" stroke="#e11d48" stroke-width="1"/>
+<polyline points="95.4,130.0 106.3,130.0 117.2,130.0 128.1,130.0 138.9,130.0 149.8,130.0 160.7,130.0 171.6,130.0 182.4,172.0 193.3,228.0 204.2,270.0 215.1,326.0 225.9,354.0 236.8,368.0 247.7,354.0 258.6,340.0 269.4,326.0 280.3,312.0 291.2,312.0 302.1,298.0 312.9,326.0 323.8,326.0 334.7,340.0 345.6,326.0 356.4,354.0 367.3,354.0 378.2,354.0 389.1,354.0 399.9,382.0 410.8,382.0 421.7,382.0 432.6,396.0 443.4,410.0 454.3,396.0 465.2,396.0 476.1,382.0 486.9,382.0 497.8,368.0 508.7,382.0 519.6,368.0 530.4,382.0 541.3,382.0 552.2,382.0 563.1,382.0 573.9,396.0 584.8,396.0 595.7,396.0 606.6,396.0 617.4,396.0 628.3,396.0 639.2,396.0 650.1,396.0 660.9,410.0 671.8,396.0 682.7,396.0 693.6,382.0 704.4,382.0 715.3,382.0 726.2,396.0 737.1,396.0 747.9,410.0 758.8,410.0 769.7,410.0 780.6,410.0 791.4,410.0 802.3,410.0 813.2,410.0 824.1,396.0 834.9,396.0 845.8,396.0 856.7,382.0 867.6,368.0 878.4,382.0 889.3,354.0 900.2,340.0 911.1,340.0 921.9,340.0 932.8,340.0 943.7,312.0 954.6,200.0" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="95.4" cy="130.0" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="106.3" cy="130.0" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="117.2" cy="130.0" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="128.1" cy="130.0" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="138.9" cy="130.0" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="149.8" cy="130.0" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="160.7" cy="130.0" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="171.6" cy="130.0" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="225.9" y="108.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">vượt trục: block 4 tới 48 bit ở vòng 5, block 5 tới 58 bit ở vòng 3</text>
+<text x="961.6" y="198.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#2563eb" text-anchor="start" font-weight="bold" dominant-baseline="middle">15</text>
+<text x="961.6" y="264.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#e11d48" text-anchor="start" font-weight="bold" dominant-baseline="middle">11</text>
+<rect x="150.7" y="484.0" width="14.0" height="16.0" rx="2" fill="#fde68a" stroke="#fde68a" stroke-width="1"/>
+<text x="176.7" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">W(t): bit khác nhau, như nhau ở hai block</text>
+<line x1="451.9" y1="492.0" x2="473.9" y2="492.0" stroke="#e11d48" stroke-width="2.4"/>
+<text x="481.9" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">block 4: biến làm việc a..e</text>
+<line x1="665.6" y1="492.0" x2="687.6" y2="492.0" stroke="#2563eb" stroke-width="2.4"/>
+<text x="695.6" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">block 5: biến làm việc a..e</text>
+</svg>

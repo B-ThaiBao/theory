@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="PTE của process A và process B trỏ vào cùng page trong page cache của object shared memory">
+<title>PTE của process A và process B trỏ vào cùng page trong page cache của object shared memory</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="539" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Hai page table, cùng một page RAM</text>
+<text x="500.0" y="60.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">A và B map object /dev/shm/mapping_demo ở hai địa chỉ ảo khác nhau. PTE của cả hai trỏ vào cùng page của object.</text>
+<text x="505.0" y="96.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Page table của A</text>
+<text x="505.0" y="306.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Page table của B</text>
+<text x="815.0" y="96.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Page cache của object</text>
+<rect x="40.0" y="110.0" width="300.0" height="140.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="56.0" y="132.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Process A</text>
+<rect x="54.0" y="145.0" width="272.0" height="34.0" rx="5" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="66.0" y="162.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">0x78a3f27d0000</text>
+<text x="316.0" y="162.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">page 0</text>
+<rect x="54.0" y="195.0" width="272.0" height="34.0" rx="5" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="66.0" y="212.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">0x78a3f27d5000</text>
+<text x="316.0" y="212.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">page 5</text>
+<rect x="40.0" y="320.0" width="300.0" height="140.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="56.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Process B</text>
+<rect x="54.0" y="355.0" width="272.0" height="34.0" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.4"/>
+<text x="66.0" y="372.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">0x7123bea30000</text>
+<text x="316.0" y="372.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">page 0</text>
+<rect x="54.0" y="405.0" width="272.0" height="34.0" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.4"/>
+<text x="66.0" y="422.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">0x7123bea35000</text>
+<text x="316.0" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">page 5</text>
+<rect x="420.0" y="110.0" width="170.0" height="140.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<rect x="432.0" y="147.0" width="146.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="505.0" y="162.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PTE → page 0</text>
+<rect x="432.0" y="197.0" width="146.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="505.0" y="212.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PTE → page 5</text>
+<rect x="420.0" y="320.0" width="170.0" height="140.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<rect x="432.0" y="357.0" width="146.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="505.0" y="372.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PTE → page 0</text>
+<rect x="432.0" y="407.0" width="146.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="505.0" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PTE → page 5</text>
+<line x1="326.0" y1="162.0" x2="430.0" y2="162.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="326.0" y1="212.0" x2="430.0" y2="212.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="326.0" y1="372.0" x2="430.0" y2="372.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="326.0" y1="422.0" x2="430.0" y2="422.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="670.0" y="110.0" width="290.0" height="254.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<rect x="682.0" y="130.0" width="266.0" height="36.0" rx="5" fill="#fde68a" stroke="#d97706" stroke-width="1.4"/>
+<text x="696.0" y="148.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">page 0: giá trị 4242</text>
+<rect x="682.0" y="186.0" width="266.0" height="36.0" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="696.0" y="204.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">page 1 … page 4</text>
+<rect x="682.0" y="242.0" width="266.0" height="36.0" rx="5" fill="#fde68a" stroke="#d97706" stroke-width="1.4"/>
+<text x="696.0" y="260.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">page 5: giá trị 5</text>
+<rect x="682.0" y="298.0" width="266.0" height="36.0" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="696.0" y="316.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">page 6 … page 255</text>
+<text x="815.0" y="386.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">inode 4624 trên tmpfs /dev/shm</text>
+<text x="815.0" y="406.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">A ghi 4242 vào page 0, B đọc thấy ngay</text>
+<text x="815.0" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bằng lệnh load thường, không qua kernel</text>
+<line x1="578.0" y1="162.0" x2="680.0" y2="141.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="578.0" y1="212.0" x2="680.0" y2="253.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="578.0" y1="372.0" x2="680.0" y2="156.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="578.0" y1="422.0" x2="680.0" y2="268.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="133.7" y="496.0" width="22" height="18" rx="4" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.3"/>
+<text x="163.7" y="505.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Địa chỉ ảo của A</text>
+<rect x="301.0" y="496.0" width="22" height="18" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.3"/>
+<text x="331.0" y="505.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Địa chỉ ảo của B</text>
+<rect x="468.3" y="496.0" width="22" height="18" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.3"/>
+<text x="498.3" y="505.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Page cả A và B cùng trỏ tới</text>
+<rect x="703.5" y="496.0" width="22" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="733.5" y="505.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Page khác của object</text>
+</svg>

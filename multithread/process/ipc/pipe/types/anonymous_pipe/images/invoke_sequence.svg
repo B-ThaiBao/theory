@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Trình tự một request bất đồng bộ giữa mdd và mdproxy">
+<title>Trình tự một request bất đồng bộ giữa mdd và mdproxy</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_prod" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#312e81"/></marker>
+<marker id="head_cons" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#064e3b"/></marker>
+<marker id="head_rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker>
+<marker id="head_fix" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#065f46"/></marker>
+<marker id="head_soft" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="599" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Một request bất đồng bộ</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Response "đã nhận" về ngay qua stdout. Kết quả đến sau qua stderr, mang cùng async_job_id để mdd ghép lại.</text>
+<path d="M150,138 L150,552" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="50.0" y="88.0" width="200.0" height="50.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="150.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">mdd</text>
+<text x="150.0" y="123.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">thread gọi invoke()</text>
+<path d="M410,138 L410,552" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="310.0" y="88.0" width="200.0" height="50.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="410.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">mdproxy</text>
+<text x="410.0" y="123.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">vòng lặp chính</text>
+<path d="M650,138 L650,552" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="550.0" y="88.0" width="200.0" height="50.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="650.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">mdproxy</text>
+<text x="650.0" y="123.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">thread quét</text>
+<path d="M870,138 L870,552" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="770.0" y="88.0" width="200.0" height="50.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="870.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">mdd</text>
+<text x="870.0" y="123.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">thread đọc sự kiện</text>
+<rect x="70.5" y="155.8" width="159.1" height="24.5" rx="12.25" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="150.0" y="168.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">khóa _invokeMutex</text>
+<path d="M150,212 L407,212" fill="none" stroke="#312e81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_prod)"/>
+<rect x="190.8" y="188.8" width="178.5" height="20.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="280.0" y="199.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="600" dominant-baseline="middle">stdin: request + \t\n\t\n</text>
+<rect x="300.0" y="241.0" width="220.0" height="30.0" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="410.0" y="256.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đọc tới \t\n\t\n rồi parse</text>
+<path d="M410,300 L647,300" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#head_cons)"/>
+<rect x="468.6" y="277.8" width="122.9" height="20.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="288.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">tạo thread quét</text>
+<path d="M410,344 L153,344" fill="none" stroke="#064e3b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_cons)"/>
+<rect x="177.1" y="320.8" width="205.9" height="20.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="280.0" y="331.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">stdout: "đã nhận" + async_job_id</text>
+<rect x="76.8" y="375.8" width="146.4" height="24.5" rx="12.25" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="150.0" y="388.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">mở _invokeMutex</text>
+<rect x="540.0" y="417.0" width="220.0" height="30.0" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="650.0" y="432.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gửi file cho MD Core quét</text>
+<path d="M650,480 L867,480" fill="none" stroke="#064e3b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_cons)"/>
+<rect x="673.5" y="456.8" width="172.9" height="20.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="467.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">stderr: kết quả + async_job_id</text>
+<text x="760.0" y="494.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">giữ _asyncMutex khi ghi</text>
+<rect x="750.0" y="515.0" width="240.0" height="30.0" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="870.0" y="530.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">giao cho EventHandlerThread()</text>
+<rect x="185.5" y="569.0" width="22.0" height="18.0" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="217.5" y="578.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Thread của mdd</text>
+<rect x="347.8" y="569.0" width="22.0" height="18.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="379.8" y="578.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Thread của mdproxy</text>
+<path d="M538.02734375,578 L560.02734375,578" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head)"/>
+<text x="570.0" y="578.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Message qua pipe</text>
+<path d="M711.8515625,578 L733.8515625,578" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#head)"/>
+<text x="743.9" y="578.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Tạo thread</text>
+</svg>

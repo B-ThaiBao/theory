@@ -1,0 +1,198 @@
+---
+dd_file:
+  - name:  mdd-dd.tgz
+    version:  4.2.0.4915
+files:
+  - path: 0
+    file_size: 2097152
+    sha1:  5f3ea066c3759400abd4a2f0c9187633bfd46bdd
+  - path: 16384
+    file_size: 12288
+    sha1:  e564b57cff41489f64db976a3104781de2a9ff2d
+  - path: 16416
+    file_size: 90112
+    sha1:  d339b61489c3e4cddaf46c3c45fb58638a0b4f75
+  - path: 6850328
+    file_size: 1273856
+    sha1:  7eb759e21807c146bc10f762b47196fbed46d19c
+  - path: 6885568
+    file_size: 4096
+    sha1:  2e865a0c655d6e8cbdefcf60e287db9f88ce0ba0
+  - path: 6918336
+    file_size: 4096
+    sha1:  3689f669b34a54ea5527de8e21a857e59912183c
+  - path: 6951104
+    file_size: 126705664
+    sha1:  8ade7bbd3481888b158f6af56b9a62fc78374313
+  - path: 7231296
+    file_size: 466944
+    sha1:  b6c5e86e8e5d48345c279bc3c154ab65693e1d0d
+  - path: 7264064
+    file_size: 409600
+    sha1:  e6171f3890a04255c566623f7570ed1fa96ba3f7
+  - path: 7296832
+    file_size: 4096
+    sha1:  689fc66253eacc76f18f4014872cea00e559321e
+  - path: 7329600
+    file_size: 4096
+    sha1:  0b627fece7c68f2322fb9fd494b73556f92e6868
+  - path: 7362368
+    file_size: 1239658496
+    sha1:  cba1f941b75e919fdd205ebd8cd1b0cdfe70836b
+  - path: 27352056
+    file_size: 67112960
+    sha1:  2998140ece3992a7989b91e4d8733f24974f7c93
+  - path: 54687736
+    file_size: 27996160
+    sha1:  d1c95ab1f3ea8e18a058846cd37694e611917a54
+  - path: 54742432
+    file_size: 206835712
+    sha1:  27af03bbf5ed2edd9881ea5da6e3c7712f471035
+  - path: 58593280
+    file_size: 4284416
+    sha1:  0fc6fc8503f7f0d07f730972f1ff1dc156be4158
+  - path: 58601768
+    file_size: 8192
+    sha1:  52dfa188467a170ce70dfe5329f6146194812fe4
+  - path: 58667176
+    file_size: 24576
+    sha1:  21c8ff2a91c92181095050a83fd632a5bc5ee520
+  - path: 58855424
+    file_size: 20480
+    sha1:  5fcfd141a3487c32f2e57a5c224c1b917f7f1a2f
+  - path: 58863656
+    file_size: 20480
+    sha1:  62fdd20ec564ded56cb6b179a442cdced641d604
+  - path: 58871808
+    file_size: 14917632
+    sha1:  d25cfa2e079284db52482ff683b9a9de44f8f1ff
+  - path: 58904576
+    file_size: 171180032
+    sha1:  30a6b87f520846bd42916fe4907deda92695a65c
+  - path: 59248640
+    file_size: 67129344
+    sha1:  4ac10a359b036483f06620b40d6dba89bdad32ac
+  - path: 59396096
+    file_size: 260067328
+    sha1:  b736810c72699a8065ddbe8bcb066cd5f9cf7199
+  - path: 59920384
+    file_size: 260067328
+    sha1:  ff08c7f02e931d7f2f7daad50797d1c73c806586
+  - path: 60444672
+    file_size: 260067328
+    sha1:  2abc15009235e8d9e7acbd5248cce37268fe164a
+  - path: 60968960
+    file_size: 931147776
+    sha1:  6c7730089e35627ff0293c4b9e63d3a080781c35
+  - path: 62787712
+    file_size: 4096
+    sha1:  9d86126047198e80661fea68247705e560eba191
+  - path: 62787840
+    file_size: 20480
+    sha1:  31fbdfcea515096c112daba9d8ac50a28715fc2f
+  - path: 62853248
+    file_size: 12288
+    sha1:  54a31ecf5b82e3ee8cebedde1b4b9fdbfd2b210b
+  - path: 63049728
+    file_size: 18833408
+    sha1:  89cdb490f98878e91dd869a3b6d3ff4a849f1c65
+  - path: 63098880
+    file_size: 142393344
+    sha1:  c26497b2cc24059326c1f5123db5b43c75203d81
+  - path: 65146880
+    file_size: 20480
+    sha1:  8ecd6c2aba11c912fe6bf373c94a63e6e3dabe0a
+  - path: 65671168
+    file_size: 20480
+    sha1:  ccb5e28209f86f53a566b9aac86cd9bafd016433
+  - path: 66981888
+    file_size: 4096
+    sha1:  d270dd1748f4112db4b5d3f82dc5c078b34d5e1c
+  - path: 71176192
+    file_size: 8192
+    sha1:  e0b95ed7df95cd3a2e7fdece79ebfb655d9c9dcb
+  - path: 71176320
+    file_size: 4096
+    sha1:  2e06dc776b0f43054d574d49e6e6ebdf5408900b
+  - path: 71176448
+    file_size: 20480
+    sha1:  f499fd9b36e3034f0fa32ff8a9f83d6abf64be76
+  - path: 71241856
+    file_size: 12288
+    sha1:  109fc55d8a7613c4ceefce688eaa169d341a0227
+  - path: 71438336
+    file_size: 20480
+    sha1:  f3e8abd1046afed61a16c0b22319bebc734bd7c7
+  - path: 71446568
+    file_size: 18837504
+    sha1:  de9eaf462bbd65b1e72b59e4168e9639cfc8954a
+  - path: 75370496
+    file_size: 8192
+    sha1:  757e25408fa8b04be69b8f7cea547f69eaa9822e
+  - path: 75370624
+    file_size: 4096
+    sha1:  9d86126047198e80661fea68247705e560eba191
+  - path: 75370752
+    file_size: 20480
+    sha1:  8129010b434d717fc37f36977c5d2487a7f449a4
+  - path: 75436160
+    file_size: 12288
+    sha1:  167596128710ca243ffa905a46cb88b2e0d50edc
+  - path: 75632640
+    file_size: 18833408
+    sha1:  89cdb490f98878e91dd869a3b6d3ff4a849f1c65
+  - path: 79564800
+    file_size: 4096
+    sha1:  7582066bb0f04d569f44c89065248f641c9cfa7c
+  - path: 79564928
+    file_size: 4096
+    sha1:  e8e51355910b2c21424b26a095269a2459ac5d0c
+  - path: 79565056
+    file_size: 4096
+    sha1:  b41b9732a27e1eeec6afe2348c714665800c4f8e
+  - path: 79630464
+    file_size: 12288
+    sha1:  c8f58d108f8139a3251840d7966ff834a8ca2d1c
+  - path: 79826944
+    file_size: 20480
+    sha1:  639bec4aaa7ff200acc289dabb580f24bc142b50
+  - path: 83759104
+    file_size: 4096
+    sha1:  d270dd1748f4112db4b5d3f82dc5c078b34d5e1c
+  - path: 87953408
+    file_size: 8192
+    sha1:  30eae76afa7724ffacba8e4b88f44b9a21bdbc73
+  - path: 88215552
+    file_size: 393216
+    sha1:  e4ca73915b533a72f58ef5263b4cd1819218d2a4
+  - path: 91361280
+    file_size: 20480
+    sha1:  d8f0c0e9e344aadf0c4bb7dc24d8970d4763fb90
+  - path: 92147712
+    file_size: 4096
+    sha1:  d270dd1748f4112db4b5d3f82dc5c078b34d5e1c
+  - path: 96342016
+    file_size: 4096
+    sha1:  d270dd1748f4112db4b5d3f82dc5c078b34d5e1c
+  - path: 100536320
+    file_size: 4096
+    sha1:  d270dd1748f4112db4b5d3f82dc5c078b34d5e1c
+  - path: 104730624
+    file_size: 4096
+    sha1:  d270dd1748f4112db4b5d3f82dc5c078b34d5e1c
+  - path: 108924928
+    file_size: 4096
+    sha1:  d270dd1748f4112db4b5d3f82dc5c078b34d5e1c
+  - path: 113119232
+    file_size: 4096
+    sha1:  d270dd1748f4112db4b5d3f82dc5c078b34d5e1c
+  - path: 117313536
+    file_size: 4096
+    sha1:  aad618ee5e0778e36c9059804b931e8663b8418f
+  - path: 117313600
+    file_size: 4096
+    sha1:  59b112903c6979f1aa4e5c477d554e485bf3b683
+...
+---
+signature: 18070e03af564800122aba679b987f80753a129e8f1c526dc3e60e0e9d51582cc7f9c36d6f05c48a19dfb8f51c100dfd422088a41c2a6c7a2decd898170a5cdd7a0f097b6e03d2d13904b38f141d899bd80f5097463604d535fcf400ccd987165ecd10aa73e67dc1d32a2126e2eed9aec0071a295900f44f6420a33936b571ece8fbd9689ef5119acf50d82205449113f53e78095933cb4f37bb3689efb9d18fc3dbdba3b4401edf91ffc4a2ec56cf28a1ae03b9f44c4b75caec1d0473b7bbe8c0369d21c63575159743c5173b1012cbdc479bb05808d453c9f3dce8d1ef6e9c45cbc83f6b7150f494d5fca2711d3d1f0f78e2d4297396332e9ea14159128c5351801c976116f4f552c040a8964aa2c392397fa8022a28ae6b8c65d34035352fbdc551b82c3f0555cc12412baf080cf14e6541b1db43ad227bcbc4793ae4e7602fb7b91c0ab6ab8a97e8c350585f75e488c2e6c959979e450c6c0d16869991ac051d0005945302cdcd835c12f1b1b5e6ea05dd472c93543b980c2f12f8fa11db9031edec6ba9c06a23639fa983704e71be167e222e925c1e1b55f61ea21e58cf4a07905925823a0e9a9cac828aedb6a13ce769726d14f19e3e57f6556cb8d311a744b130dcaa22ec60abf5d03fb46ad518a57029c9a69a3c2ed5093310b75d282847e10af3c32e442fca5f8d195fdd36f73b9d9b5c4fcce810c4e6a3171a6784
+...

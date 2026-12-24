@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Vòng ba switch">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Vòng ba switch</title></defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Vòng ba switch</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lab ở mục 2: core, floor1, floor2 nối thành tam giác, server ở core, laptop ở floor1</text>
+<text x="250.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Không có STP</text>
+<line x1="250.0" y1="176.0" x2="350.0" y2="360.0" stroke="#94a3b8" stroke-width="3"/>
+<line x1="350.0" y1="360.0" x2="150.0" y2="360.0" stroke="#94a3b8" stroke-width="3"/>
+<line x1="150.0" y1="360.0" x2="250.0" y2="176.0" stroke="#94a3b8" stroke-width="3"/>
+<text x="295.8" y="222.6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">f1</text>
+<text x="335.8" y="296.2" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">core</text>
+<text x="290.0" y="378.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">f2</text>
+<text x="210.0" y="378.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">f1</text>
+<text x="164.2" y="296.2" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">core</text>
+<text x="204.2" y="222.6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">f2</text>
+<rect x="210.0" y="154.0" width="80.0" height="44.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250.0" y="176.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">core</text>
+<rect x="310.0" y="338.0" width="80.0" height="44.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="350.0" y="360.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">floor1</text>
+<rect x="110.0" y="338.0" width="80.0" height="44.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="150.0" y="360.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">floor2</text>
+<line x1="210.0" y1="176.0" x2="158.0" y2="176.0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="88.0" y="160.0" width="70.0" height="32.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="123.0" y="176.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">server</text>
+<line x1="390.0" y1="360.0" x2="418.0" y2="360.0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="418.0" y="344.0" width="70.0" height="32.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="453.0" y="360.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">laptop</text>
+<path d="M228.0,260.6 A44,44 0 1,1 211.9,276.7" fill="none" stroke="#ea580c" stroke-width="2.5" marker-end="url(#m_orange)"/>
+<path d="M263.0,276.2 A26,26 0 1,0 272.5,285.7" fill="none" stroke="#0c4a6e" stroke-width="2.5" marker-end="url(#m_blue)"/>
+<text x="250.0" y="420.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Hai bản sao chạy vòng theo hai chiều, mãi mãi</text>
+<text x="250.0" y="442.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">server nhận 366 522 bản sao trong 1 s</text>
+<text x="750.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Có STP</text>
+<line x1="750.0" y1="176.0" x2="850.0" y2="360.0" stroke="#94a3b8" stroke-width="3"/>
+<line x1="850.0" y1="360.0" x2="650.0" y2="360.0" stroke="#94a3b8" stroke-width="3"/>
+<line x1="650.0" y1="360.0" x2="750.0" y2="176.0" stroke="#94a3b8" stroke-width="3"/>
+<text x="795.8" y="222.6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">f1</text>
+<text x="835.8" y="296.2" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">core</text>
+<text x="790.0" y="378.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">f2</text>
+<text x="664.2" y="296.2" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">core</text>
+<text x="704.2" y="222.6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">f2</text>
+<rect x="710.0" y="154.0" width="80.0" height="44.0" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="750.0" y="176.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#312e81" text-anchor="middle" font-weight="600" dominant-baseline="middle">core</text>
+<rect x="810.0" y="338.0" width="80.0" height="44.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="850.0" y="360.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">floor1</text>
+<rect x="610.0" y="338.0" width="80.0" height="44.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="650.0" y="360.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">floor2</text>
+<text x="800.0" y="174.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="start" font-weight="600" dominant-baseline="middle">root</text>
+<line x1="710.0" y1="176.0" x2="658.0" y2="176.0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="588.0" y="160.0" width="70.0" height="32.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="623.0" y="176.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">server</text>
+<line x1="890.0" y1="360.0" x2="918.0" y2="360.0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="918.0" y="344.0" width="70.0" height="32.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="953.0" y="360.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">laptop</text>
+<line x1="704.0" y1="352.0" x2="720.0" y2="368.0" stroke="#9f1239" stroke-width="3"/>
+<line x1="704.0" y1="368.0" x2="720.0" y2="352.0" stroke="#9f1239" stroke-width="3"/>
+<text x="712.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="600" dominant-baseline="middle">f1: blocking</text>
+<text x="750.0" y="420.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Cây còn lại không có vòng, broadcast tới server một lần</text>
+<text x="750.0" y="442.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">Port mới chờ 31.6 s, link đứt mất kết nối 51.9 s</text>
+<line x1="500.0" y1="92.0" x2="500.0" y2="450.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="232.1" y1="486.0" x2="258.1" y2="486.0" stroke="#ea580c" stroke-width="2.5"/>
+<text x="266.1" y="486.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Bản sao theo một chiều</text>
+<line x1="448.7" y1="486.0" x2="474.7" y2="486.0" stroke="#0c4a6e" stroke-width="2.5"/>
+<text x="482.7" y="486.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Bản sao theo chiều kia</text>
+<rect x="658.6" y="478.0" width="26" height="16" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="692.6" y="486.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Root bridge</text>
+</svg>

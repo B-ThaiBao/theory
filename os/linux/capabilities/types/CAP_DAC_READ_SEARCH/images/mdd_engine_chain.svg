@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="736" viewBox="0 0 1000 736" role="img" aria-label="Chuỗi ometascan, wrapper, mdd-engine-launch, nice, engineprocess.original, helper trên MDD">
+<title>Chuỗi ometascan, wrapper, mdd-engine-launch, nice, engineprocess.original, helper trên MDD</title>
+<defs><marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="735" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Chuỗi process khi Core chạy một engine trên MDD</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Cột trái là chuỗi execve. Cột phải là việc mỗi chặng làm với biến môi trường và capability.</text>
+<rect x="40.0" y="92.0" width="400.0" height="72.0" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="58.0" y="114.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="start" font-weight="700" dominant-baseline="middle">ometascan (Core)</text>
+<text x="58.0" y="140.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">/usr/sbin/ometascan</text>
+<rect x="480.0" y="92.0" width="480.0" height="72.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="498.0" y="116.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">uid metascan, nice -3, dấu =ep có thêm dac_read_search</text>
+<text x="498.0" y="140.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Chạy engineprocess bằng QProcess, chèn LD_LIBRARY_PATH</text>
+<path d="M444.0,128.0 L474.0,128.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M100.0,166.0 L100.0,186.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="112.0" y="177.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">QProcess</text>
+<rect x="40.0" y="190.0" width="400.0" height="72.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="58.0" y="212.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">engineprocess</text>
+<text x="58.0" y="238.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">/usr/lib/ometascan/engineprocess</text>
+<rect x="480.0" y="190.0" width="480.0" height="72.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="498.0" y="214.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">wrapper /bin/sh do mdd-init.sh ghi lúc boot</text>
+<text x="498.0" y="238.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Cất LD_LIBRARY_PATH và TMPDIR vào MDD_STASH_*</text>
+<path d="M444.0,226.0 L474.0,226.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M100.0,264.0 L100.0,284.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="112.0" y="275.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">execve</text>
+<rect x="40.0" y="288.0" width="400.0" height="72.0" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="58.0" y="310.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#78350f" text-anchor="start" font-weight="700" dominant-baseline="middle">mdd-engine-launch</text>
+<text x="58.0" y="336.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">/opt/ometadefender-drive/mdd-engine-launch</text>
+<rect x="480.0" y="288.0" width="480.0" height="72.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="498.0" y="312.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">dấu cap_dac_read_search=p, 0750 root:metascan</text>
+<text x="498.0" y="336.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">restoreEnv, capset vào I, prctl nâng vào A</text>
+<path d="M444.0,324.0 L474.0,324.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M100.0,362.0 L100.0,382.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="112.0" y="373.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">execve</text>
+<rect x="40.0" y="386.0" width="400.0" height="72.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="58.0" y="408.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="start" font-weight="700" dominant-baseline="middle">nice -n +5</text>
+<text x="58.0" y="434.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">/usr/bin/nice</text>
+<rect x="480.0" y="386.0" width="480.0" height="72.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="498.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">file thường, nhận quyền từ ambient</text>
+<text x="498.0" y="434.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Đẩy engine xuống nice 2 (nice -3 của Core cộng 5)</text>
+<path d="M444.0,422.0 L474.0,422.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M100.0,460.0 L100.0,480.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="112.0" y="471.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">execve</text>
+<rect x="40.0" y="484.0" width="400.0" height="72.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="58.0" y="506.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="start" font-weight="700" dominant-baseline="middle">engineprocess.original</text>
+<text x="58.0" y="532.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">/usr/lib/ometascan/engineprocess.original</text>
+<rect x="480.0" y="484.0" width="480.0" height="72.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="498.0" y="508.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">dlopen oms_engine.so nhờ LD_LIBRARY_PATH</text>
+<text x="498.0" y="532.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Mở file của đĩa khách bằng CAP_DAC_READ_SEARCH</text>
+<path d="M444.0,520.0 L474.0,520.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M100.0,558.0 L100.0,578.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="112.0" y="569.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">execve</text>
+<rect x="40.0" y="582.0" width="400.0" height="72.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="58.0" y="604.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="start" font-weight="700" dominant-baseline="middle">helper của engine</text>
+<text x="58.0" y="630.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">clamd, innoextract, gpg...</text>
+<rect x="480.0" y="582.0" width="480.0" height="72.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="498.0" y="606.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">ambient tự chảy xuống process con</text>
+<text x="498.0" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Cũng đọc được file root-only</text>
+<path d="M444.0,618.0 L474.0,618.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<rect x="62.0" y="696.0" width="18.0" height="16.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="88.0" y="704.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Core, đã có file capability</text>
+<rect x="268.4" y="696.0" width="18.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="294.4" y="704.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chương trình thường</text>
+<rect x="445.0" y="696.0" width="18.0" height="16.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="471.0" y="704.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">mang con dấu, đi qua chốt AT_SECURE</text>
+<rect x="732.8" y="696.0" width="18.0" height="16.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="758.8" y="704.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">nhận quyền qua ambient</text>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Hai task deadline A và B cùng một task thường trên một CPU từ 0 tới 120 ms; A chạy trước vì deadline sớm hơn, mỗi task hết runtime thì chờ tới period sau, task thường chạy trong các khoảng trống">
+<title>Hai task deadline A và B cùng một task thường trên một CPU từ 0 tới 120 ms; A chạy trước vì deadline sớm hơn, mỗi task hết runtime thì chờ tới period sau, task thường chạy trong các khoảng trống</title>
+<defs><marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="head_94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">EDF và CBS trên một CPU</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Task còn runtime có deadline tuyệt đối sớm nhất được chạy. Hết runtime thì bị chặn tới đầu period sau.</text>
+<text x="40.0" y="136.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#3730a3" text-anchor="start" font-weight="700" dominant-baseline="middle">Task A</text>
+<text x="40.0" y="155.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">runtime 10, period 40</text>
+<text x="40.0" y="216.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#065f46" text-anchor="start" font-weight="700" dominant-baseline="middle">Task B</text>
+<text x="40.0" y="235.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">runtime 25, period 100</text>
+<text x="40.0" y="305.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">Task thường</text>
+<rect x="210.0" y="128.0" width="60.0" height="34.0" rx="6" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.4"/>
+<text x="240.0" y="146.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#3730a3" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+<rect x="270.0" y="134.0" width="180.0" height="22.0" rx="5" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="360.0" y="146.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hết runtime</text>
+<rect x="450.0" y="128.0" width="60.0" height="34.0" rx="6" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.4"/>
+<text x="480.0" y="146.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#3730a3" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+<rect x="510.0" y="134.0" width="180.0" height="22.0" rx="5" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="600.0" y="146.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chờ period sau</text>
+<rect x="690.0" y="128.0" width="60.0" height="34.0" rx="6" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.4"/>
+<text x="720.0" y="146.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#3730a3" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+<rect x="750.0" y="134.0" width="180.0" height="22.0" rx="5" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1" stroke-dasharray="4 3"/>
+<path d="M450.0,112.0 L450.0,126.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="450.0" y="105.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dl 40</text>
+<path d="M690.0,112.0 L690.0,126.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="690.0" y="105.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dl 80</text>
+<path d="M930.0,112.0 L930.0,126.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="930.0" y="105.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dl 120</text>
+<rect x="270.0" y="208.0" width="150.0" height="34.0" rx="6" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="345.0" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#065f46" text-anchor="middle" font-weight="normal" dominant-baseline="middle">25</text>
+<rect x="420.0" y="214.0" width="390.0" height="22.0" rx="5" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="615.0" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hết runtime, chờ tới 100</text>
+<rect x="810.0" y="208.0" width="120.0" height="34.0" rx="6" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="870.0" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#065f46" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chạy tiếp</text>
+<path d="M810.0,192.0 L810.0,206.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="810.0" y="185.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dl 100</text>
+<rect x="420.0" y="288.0" width="30.0" height="34.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="510.0" y="288.0" width="180.0" height="34.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="600.0" y="306.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chạy khi A, B bị chặn</text>
+<rect x="750.0" y="288.0" width="60.0" height="34.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<path d="M210.0,346.0 L956.0,346.0" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<path d="M210.0,341.0 L210.0,351.0" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="210.0" y="364.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<path d="M330.0,341.0 L330.0,351.0" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="364.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">20</text>
+<path d="M450.0,341.0 L450.0,351.0" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450.0" y="364.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">40</text>
+<path d="M570.0,341.0 L570.0,351.0" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570.0" y="364.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">60</text>
+<path d="M690.0,341.0 L690.0,351.0" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="690.0" y="364.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">80</text>
+<path d="M810.0,341.0 L810.0,351.0" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="810.0" y="364.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">100</text>
+<path d="M930.0,341.0 L930.0,351.0" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="930.0" y="364.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">120</text>
+<text x="960.0" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">ms</text>
+<text x="500.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lúc 0, A và B cùng sẵn sàng. A có deadline 40, sớm hơn 100 của B, nên A chạy trước.</text>
+<rect x="232.9" y="436.0" width="18.0" height="16.0" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="258.9" y="444.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">A chạy</text>
+<rect x="327.6" y="436.0" width="18.0" height="16.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="353.6" y="444.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">B chạy</text>
+<rect x="422.3" y="436.0" width="18.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="448.3" y="444.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">task thường chạy</text>
+<rect x="580.3" y="436.0" width="18.0" height="16.0" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.2"/>
+<text x="606.3" y="444.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bị chặn vì hết runtime</text>
+</svg>

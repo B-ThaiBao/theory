@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Cây cgroup gồm gốc, init.scope, system.slice với các service, user.slice với session scope và user manager">
+<title>Cây cgroup gồm gốc, init.scope, system.slice với các service, user.slice với session scope và user manager</title>
+<defs><marker id="head_94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="559" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cây cgroup do systemd quản lý</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mỗi thư mục trong /sys/fs/cgroup là một cgroup. Process chỉ nằm ở lá, slice chỉ gom nhóm và chia tài nguyên.</text>
+<rect x="390.0" y="92.0" width="220.0" height="60.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500.0" y="112.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">/sys/fs/cgroup</text>
+<text x="500.0" y="132.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gốc, là một filesystem</text>
+<rect x="60.0" y="210.0" width="190.0" height="56.0" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="155.0" y="228.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">init.scope</text>
+<text x="155.0" y="248.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PID 1</text>
+<rect x="405.0" y="210.0" width="190.0" height="56.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="500.0" y="228.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#3730a3" text-anchor="middle" font-weight="700" dominant-baseline="middle">system.slice</text>
+<text x="500.0" y="248.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">các system service</text>
+<rect x="760.0" y="210.0" width="190.0" height="56.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="855.0" y="228.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#3730a3" text-anchor="middle" font-weight="700" dominant-baseline="middle">user.slice</text>
+<text x="855.0" y="248.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">các user đăng nhập</text>
+<path d="M500.0,154.0 L500.0,192.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155.0,192.0 L855.0,192.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155.0,192.0 L155.0,207.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<path d="M500.0,192.0 L500.0,207.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<path d="M855.0,192.0 L855.0,207.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<rect x="250.0" y="330.0" width="220.0" height="84.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="360.0" y="352.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">nginx.service</text>
+<text x="360.0" y="372.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">memory.max = 2G</text>
+<text x="360.0" y="392.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">pid 811, 812, 813</text>
+<rect x="500.0" y="330.0" width="200.0" height="56.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="600.0" y="348.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">postgres.service</text>
+<text x="600.0" y="368.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">một service khác</text>
+<rect x="760.0" y="330.0" width="190.0" height="56.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="855.0" y="348.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#3730a3" text-anchor="middle" font-weight="700" dominant-baseline="middle">user-1000.slice</text>
+<text x="855.0" y="368.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">user uid 1000</text>
+<path d="M500.0,268.0 L500.0,312.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360.0,312.0 L600.0,312.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360.0,312.0 L360.0,327.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<path d="M600.0,312.0 L600.0,327.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<path d="M855.0,268.0 L855.0,312.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M855.0,312.0 L855.0,312.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M855.0,312.0 L855.0,327.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<rect x="610.0" y="450.0" width="170.0" height="56.0" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="695.0" y="468.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">session-3.scope</text>
+<text x="695.0" y="488.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">shell đăng nhập</text>
+<rect x="800.0" y="450.0" width="170.0" height="56.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="885.0" y="468.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">user@1000.service</text>
+<text x="885.0" y="488.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">user manager</text>
+<path d="M855.0,388.0 L855.0,432.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M695.0,432.0 L885.0,432.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M695.0,432.0 L695.0,447.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<path d="M885.0,432.0 L885.0,447.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<rect x="198.3" y="522.0" width="18.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="224.3" y="530.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">gốc</text>
+<rect x="273.9" y="522.0" width="18.0" height="16.0" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="299.9" y="530.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">slice: gom nhóm</text>
+<rect x="427.4" y="522.0" width="18.0" height="16.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="453.4" y="530.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">service: systemd chạy</text>
+<rect x="615.7" y="522.0" width="18.0" height="16.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="641.7" y="530.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">scope: process có sẵn</text>
+</svg>

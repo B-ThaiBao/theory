@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-label="Kernel tính lại capability lúc execve từ ba nguồn">
+<title>Kernel tính lại capability lúc execve từ ba nguồn</title>
+<defs><marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="639" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Capability được tính lại lúc execve</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Permitted mới gom quyền từ ba nguồn. Effective mới lấy từ permitted hay từ ambient tuỳ cờ e trên file.</text>
+<rect x="40.0" y="96.0" width="540.0" height="88.0" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="58.0" y="118.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b21b6" text-anchor="start" font-weight="700" dominant-baseline="middle">Nguồn 1. Kế thừa qua inheritable</text>
+<text x="58.0" y="143.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">P(inheritable) &amp; F(inheritable)</text>
+<text x="58.0" y="166.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">File thường có F(inheritable) = 0, nên nguồn này rỗng</text>
+<rect x="40.0" y="206.0" width="540.0" height="88.0" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="58.0" y="228.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#78350f" text-anchor="start" font-weight="700" dominant-baseline="middle">Nguồn 2. Con dấu trên file</text>
+<text x="58.0" y="253.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">F(permitted) &amp; P(bounding)</text>
+<text x="58.0" y="276.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">Chỉ có khi file mang con dấu setcap</text>
+<rect x="40.0" y="316.0" width="540.0" height="88.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="58.0" y="338.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="start" font-weight="700" dominant-baseline="middle">Nguồn 3. Ambient</text>
+<text x="58.0" y="363.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">P&#x27;(ambient) = P(ambient)</text>
+<text x="58.0" y="386.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">Bị xoá về 0 khi file có con dấu hoặc là setuid</text>
+<rect x="660.0" y="96.0" width="300.0" height="308.0" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="810.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">P&#x27;  permitted mới</text>
+<text x="810.0" y="264.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">nguồn 1 | nguồn 2 | nguồn 3</text>
+<path d="M582.0,140.0 L656.0,140.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<path d="M582.0,250.0 L656.0,250.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<path d="M582.0,360.0 L656.0,360.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="660.0" y="444.0" width="300.0" height="120.0" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="810.0" y="470.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">E&#x27;  effective mới</text>
+<text x="680.0" y="502.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">cờ e trên file bật:</text>
+<text x="940.0" y="502.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">E&#x27; = P&#x27;</text>
+<text x="680.0" y="532.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">cờ e tắt hoặc không có dấu:</text>
+<text x="940.0" y="532.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">E&#x27; = P&#x27;(A)</text>
+<path d="M810.0,406.0 L810.0,440.0" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="40.0" y="444.0" width="540.0" height="120.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="58.0" y="470.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">Hai tập giữ nguyên qua execve</text>
+<text x="58.0" y="502.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">I&#x27; = P(inheritable)</text>
+<text x="58.0" y="532.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">X&#x27; = P(bounding)</text>
+<text x="562.0" y="502.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="end" font-weight="normal" dominant-baseline="middle">mang theo nhưng không tự cho quyền</text>
+<text x="562.0" y="532.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="end" font-weight="normal" dominant-baseline="middle">trần cứng, chỉ thu hẹp được</text>
+<rect x="129.0" y="598.0" width="18.0" height="16.0" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="155.0" y="606.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">kế thừa qua inheritable</text>
+<rect x="323.2" y="598.0" width="18.0" height="16.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="349.2" y="606.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">con dấu trên file</text>
+<rect x="475.4" y="598.0" width="18.0" height="16.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="501.4" y="606.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">ambient</text>
+<rect x="579.1" y="598.0" width="18.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="605.1" y="606.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">giữ nguyên</text>
+<rect x="700.4" y="598.0" width="18.0" height="16.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="726.4" y="606.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">kết quả sau execve</text>
+</svg>

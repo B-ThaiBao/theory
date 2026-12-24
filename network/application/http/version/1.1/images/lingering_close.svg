@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="814" viewBox="0 0 1000 814" role="img" aria-label="Đóng kết nối sau 413 khi client còn gửi body">
+<defs><marker id="m_0369a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker><marker id="m_7c3aed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m_b45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m_be123c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><title>Đóng kết nối sau 413 khi client còn gửi body</title></defs>
+<rect x="0.5" y="0.5" width="999" height="813" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đóng kết nối sau 413 khi client còn gửi body</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PUT chunked 2 MiB từ client Python của mục 6.4, capture ở web server. Không vẽ bắt tay TCP và các ACK của server.</text>
+<rect x="20.0" y="102.0" width="470.0" height="648.0" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="38.0" y="126.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">lingering_close on</text>
+<text x="194.3" y="126.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">port 80</text>
+<text x="90.0" y="172.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">laptop</text>
+<line x1="90.0" y1="182.0" x2="90.0" y2="734.0" stroke="#cbd5e1" stroke-width="2"/>
+<text x="420.0" y="172.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">web server</text>
+<line x1="420.0" y1="182.0" x2="420.0" y2="734.0" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="90.0" y1="196.0" x2="420.0" y2="210.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="205.0" x2="420.0" y2="219.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="214.0" x2="420.0" y2="228.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="223.0" x2="420.0" y2="237.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<rect x="179.5" y="208.0" width="151.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="255.0" y="216.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">66681 byte đầu của request</text>
+<text x="410.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">dòng kích thước chunk thứ năm:</text>
+<text x="410.0" y="278.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">body sẽ vượt 64 KiB</text>
+<line x1="420.0" y1="292.0" x2="90.0" y2="306.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<rect x="185.9" y="291.0" width="138.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="255.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 90, 62.494 ms: 413</text>
+<rect x="510.0" y="102.0" width="470.0" height="648.0" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="528.0" y="126.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">lingering_close off</text>
+<text x="692.5" y="126.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">port 8100</text>
+<text x="580.0" y="172.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">laptop</text>
+<line x1="580.0" y1="182.0" x2="580.0" y2="734.0" stroke="#cbd5e1" stroke-width="2"/>
+<text x="910.0" y="172.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">web server</text>
+<line x1="910.0" y1="182.0" x2="910.0" y2="734.0" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="580.0" y1="196.0" x2="910.0" y2="210.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="580.0" y1="205.0" x2="910.0" y2="219.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="580.0" y1="214.0" x2="910.0" y2="228.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="580.0" y1="223.0" x2="910.0" y2="237.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<rect x="669.5" y="208.0" width="151.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="745.0" y="216.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">66681 byte đầu của request</text>
+<text x="900.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">dòng kích thước chunk thứ năm:</text>
+<text x="900.0" y="278.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">body sẽ vượt 64 KiB</text>
+<line x1="910.0" y1="292.0" x2="580.0" y2="306.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<rect x="675.9" y="291.0" width="138.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="745.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 97, 62.517 ms: 413</text>
+<text x="410.0" y="336.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">nginx đóng chiều ghi</text>
+<line x1="420.0" y1="348.0" x2="90.0" y2="362.0" stroke="#b45309" stroke-width="2" marker-end="url(#m_b45309)"/>
+<rect x="186.8" y="347.0" width="136.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="255.0" y="355.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 91, 62.518 ms: FIN</text>
+<line x1="90.0" y1="394.0" x2="420.0" y2="408.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="403.0" x2="420.0" y2="417.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="412.0" x2="420.0" y2="426.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="421.0" x2="420.0" y2="435.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="430.0" x2="420.0" y2="444.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="439.0" x2="420.0" y2="453.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="448.0" x2="420.0" y2="462.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="90.0" y1="457.0" x2="420.0" y2="471.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<rect x="166.9" y="424.0" width="176.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="255.0" y="432.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 92 tới 2197: 2031573 byte</text>
+<text x="410.0" y="488.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">nginx đọc rồi bỏ hết,</text>
+<text x="410.0" y="504.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">1399 lần lingering close handler</text>
+<line x1="90.0" y1="534.0" x2="420.0" y2="548.0" stroke="#b45309" stroke-width="2" marker-end="url(#m_b45309)"/>
+<rect x="143.2" y="533.0" width="223.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="255.0" y="541.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 2197, 259.930 ms: 29 byte cuối, FIN</text>
+<text x="410.0" y="576.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">lingering read: 0</text>
+<text x="410.0" y="592.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">nginx gọi close(), không còn byte</text>
+<text x="410.0" y="608.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">chưa đọc, nên không có RST</text>
+<text x="100.0" y="634.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">client ghi xong,</text>
+<text x="100.0" y="650.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">đọc được 413</text>
+<line x1="580.0" y1="336.0" x2="910.0" y2="350.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="673.8" y="335.0" width="142.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="745.0" y="343.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 98: thêm 1448 byte</text>
+<text x="900.0" y="376.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">nginx gọi close() khi kernel còn</text>
+<text x="900.0" y="392.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">1448 byte chưa đọc</text>
+<line x1="910.0" y1="404.0" x2="580.0" y2="418.0" stroke="#be123c" stroke-width="2" marker-end="url(#m_be123c)"/>
+<rect x="647.2" y="403.0" width="195.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="745.0" y="411.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 99, 62.625 ms: RST, ack 68130</text>
+<line x1="580.0" y1="444.0" x2="910.0" y2="458.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="910.0" y1="464.0" x2="580.0" y2="478.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<line x1="580.0" y1="484.0" x2="910.0" y2="498.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="910.0" y1="504.0" x2="580.0" y2="518.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<line x1="580.0" y1="524.0" x2="910.0" y2="538.0" stroke="#0369a1" stroke-width="1.5" marker-end="url(#m_0369a1)"/>
+<line x1="910.0" y1="544.0" x2="580.0" y2="558.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<line x1="580.0" y1="564.0" x2="910.0" y2="578.0" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#m_334155)"/>
+<line x1="910.0" y1="584.0" x2="580.0" y2="598.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<rect x="697.3" y="443.0" width="95.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="745.0" y="451.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">56 segment data</text>
+<rect x="679.7" y="563.0" width="130.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="745.0" y="571.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1 ACK thuần, frame 212</text>
+<rect x="662.8" y="583.0" width="164.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="745.0" y="591.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="middle" font-weight="normal" dominant-baseline="middle">57 RST trần, frame 101 tới 213</text>
+<text x="900.0" y="620.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">socket của kết nối đã đóng hẳn:</text>
+<text x="900.0" y="636.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">mỗi segment nhận một RST trần</text>
+<text x="590.0" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">lần ghi kế tiếp:</text>
+<text x="590.0" y="682.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">ConnectionResetError</text>
+<text x="590.0" y="704.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">recv vẫn đọc được 413,</text>
+<text x="590.0" y="720.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">vì 413 tới trước RST</text>
+<line x1="40.0" y1="780.0" x2="66.0" y2="780.0" stroke="#0369a1" stroke-width="2.5"/>
+<text x="74.0" y="780.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">data của request</text>
+<line x1="203.7" y1="780.0" x2="229.7" y2="780.0" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="237.7" y="780.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">ACK thuần</text>
+<line x1="333.0" y1="780.0" x2="359.0" y2="780.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="367.0" y="780.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">response 413</text>
+<line x1="478.9" y1="780.0" x2="504.9" y2="780.0" stroke="#b45309" stroke-width="2.5"/>
+<text x="512.9" y="780.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">segment có FIN</text>
+<line x1="636.7" y1="780.0" x2="662.7" y2="780.0" stroke="#be123c" stroke-width="2.5"/>
+<text x="670.7" y="780.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">RST</text>
+</svg>

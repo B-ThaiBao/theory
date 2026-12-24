@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Con trỏ data khi gửi và khi nhận">
+<defs><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><title>Con trỏ data khi gửi và khi nhận</title></defs>
+<rect x="0.5" y="0.5" width="999" height="559" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Con trỏ data khi gửi và khi nhận</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Header vẽ đúng tỉ lệ, headroom thì không. Khi gửi, tầng sau ghi header lùi vào headroom; khi nhận, tầng sau tiến con trỏ qua header.</text>
+<text x="250" y="98" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Gửi: skb_push</text>
+<text x="750" y="98" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Nhận: skb_pull</text>
+<text x="46" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">tcp_stream_alloc_skb: skb_reserve(320)</text>
+<rect x="46" y="144" width="420" height="38" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="256" y="163" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">headroom 320 B</text>
+<path d="M460,194 L472,194 L466,185 Z" fill="#ea580c"/>
+<text x="456" y="196" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#ea580c" text-anchor="end" font-weight="600" dominant-baseline="middle">data</text>
+<text x="46" y="228" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">__tcp_transmit_skb: skb_push(32)</text>
+<rect x="46" y="244" width="343.2" height="38" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="217.6" y="263" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">headroom 288 B</text>
+<rect x="389.2" y="244" width="76.8" height="38" rx="2" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1"/>
+<text x="427.6" y="263" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<path d="M383.2,294 L395.2,294 L389.2,285 Z" fill="#ea580c"/>
+<text x="379.2" y="296" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#ea580c" text-anchor="end" font-weight="600" dominant-baseline="middle">data</text>
+<text x="46" y="328" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">__ip_queue_xmit: skb_push(20)</text>
+<rect x="46" y="344" width="295.2" height="38" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="193.6" y="363" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">headroom 268 B</text>
+<rect x="341.2" y="344" width="48" height="38" rx="2" fill="#a7f3d0" stroke="#6ee7b7" stroke-width="1"/>
+<text x="365.2" y="363" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<rect x="389.2" y="344" width="76.8" height="38" rx="2" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1"/>
+<text x="427.6" y="363" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<path d="M335.2,394 L347.2,394 L341.2,385 Z" fill="#ea580c"/>
+<text x="331.2" y="396" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#ea580c" text-anchor="end" font-weight="600" dominant-baseline="middle">data</text>
+<text x="46" y="428" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">eth_header: skb_push(14)</text>
+<rect x="46" y="444" width="261.6" height="38" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="176.8" y="463" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">headroom 254 B</text>
+<rect x="307.6" y="444" width="33.6" height="38" rx="2" fill="#fde68a" stroke="#fcd34d" stroke-width="1"/>
+<text x="324.4" y="463" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">Eth</text>
+<rect x="341.2" y="444" width="48" height="38" rx="2" fill="#a7f3d0" stroke="#6ee7b7" stroke-width="1"/>
+<text x="365.2" y="463" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<rect x="389.2" y="444" width="76.8" height="38" rx="2" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1"/>
+<text x="427.6" y="463" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<path d="M301.6,494 L313.6,494 L307.6,485 Z" fill="#ea580c"/>
+<text x="297.6" y="496" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#ea580c" text-anchor="end" font-weight="600" dominant-baseline="middle">data</text>
+<text x="540" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">driver: frame vào head</text>
+<rect x="540" y="144" width="33.6" height="38" rx="2" fill="#fde68a" stroke="#fcd34d" stroke-width="1"/>
+<text x="556.8" y="163" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">Eth</text>
+<rect x="573.6" y="144" width="48" height="38" rx="2" fill="#a7f3d0" stroke="#6ee7b7" stroke-width="1"/>
+<text x="597.6" y="163" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<rect x="621.6" y="144" width="76.8" height="38" rx="2" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1"/>
+<text x="660" y="163" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<rect x="698.4" y="144" width="261.6" height="38" rx="2" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1"/>
+<text x="829.2" y="163" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="normal" dominant-baseline="middle">payload</text>
+<path d="M534,194 L546,194 L540,185 Z" fill="#ea580c"/>
+<text x="550" y="196" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#ea580c" text-anchor="start" font-weight="600" dominant-baseline="middle">data</text>
+<text x="540" y="228" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">eth_type_trans: skb_pull(14)</text>
+<rect x="540" y="244" width="33.6" height="38" rx="2" fill="#fde68a" stroke="#fcd34d" stroke-width="1"/>
+<text x="556.8" y="263" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">Eth</text>
+<rect x="573.6" y="244" width="48" height="38" rx="2" fill="#a7f3d0" stroke="#6ee7b7" stroke-width="1"/>
+<text x="597.6" y="263" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<rect x="621.6" y="244" width="76.8" height="38" rx="2" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1"/>
+<text x="660" y="263" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<rect x="698.4" y="244" width="261.6" height="38" rx="2" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1"/>
+<text x="829.2" y="263" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="normal" dominant-baseline="middle">payload</text>
+<path d="M567.6,294 L579.6,294 L573.6,285 Z" fill="#ea580c"/>
+<text x="583.6" y="296" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#ea580c" text-anchor="start" font-weight="600" dominant-baseline="middle">data</text>
+<text x="540" y="328" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">ip_local_deliver_finish: __skb_pull(20)</text>
+<rect x="540" y="344" width="33.6" height="38" rx="2" fill="#fde68a" stroke="#fcd34d" stroke-width="1"/>
+<text x="556.8" y="363" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">Eth</text>
+<rect x="573.6" y="344" width="48" height="38" rx="2" fill="#a7f3d0" stroke="#6ee7b7" stroke-width="1"/>
+<text x="597.6" y="363" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<rect x="621.6" y="344" width="76.8" height="38" rx="2" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1"/>
+<text x="660" y="363" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<rect x="698.4" y="344" width="261.6" height="38" rx="2" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1"/>
+<text x="829.2" y="363" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="normal" dominant-baseline="middle">payload</text>
+<path d="M615.6,394 L627.6,394 L621.6,385 Z" fill="#ea580c"/>
+<text x="631.6" y="396" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#ea580c" text-anchor="start" font-weight="600" dominant-baseline="middle">data</text>
+<text x="750" y="446" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Header đã đọc vẫn nằm trong buffer,</text>
+<text x="750" y="466" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chỉ đứng trước con trỏ data.</text>
+<rect x="281.625" y="521" width="18" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="307.625" y="530" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Ethernet 14 B</text>
+<rect x="423.348" y="521" width="18" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="449.348" y="530" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">IPv4 20 B</text>
+<rect x="536.711" y="521" width="18" height="18" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="562.711" y="530" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">TCP 32 B</text>
+<rect x="646.53" y="521" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="672.53" y="530" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Dữ liệu</text>
+</svg>

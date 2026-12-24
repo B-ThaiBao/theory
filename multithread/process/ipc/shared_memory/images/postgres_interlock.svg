@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Postmaster và các backend cùng map segment SysV, nattch đếm số process; sau kill -9 postmaster, backend còn lại giữ nattch lớn hơn 0 nên server mới từ chối chạy">
+<title>Postmaster và các backend cùng map segment SysV, nattch đếm số process; sau kill -9 postmaster, backend còn lại giữ nattch lớn hơn 0 nên server mới từ chối chạy</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Khóa data directory của PostgreSQL bằng shm_nattch</text>
+<text x="500.0" y="60.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Postmaster và mọi backend cùng map một segment SysV 56 byte. Kernel đếm số process đang map trong nattch.</text>
+<rect x="28.0" y="84.0" width="222.0" height="336.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="139.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">1. Server đang chạy</text>
+<rect x="272.0" y="84.0" width="222.0" height="336.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="383.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">2. kill -9 postmaster</text>
+<rect x="516.0" y="84.0" width="222.0" height="336.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="627.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">3. Server mới khởi động</text>
+<rect x="760.0" y="84.0" width="222.0" height="336.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="871.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">4. Backend cũ đã chết</text>
+<rect x="40.0" y="124.0" width="198.0" height="30.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="139.0" y="139.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">postmaster</text>
+<rect x="40.0" y="164.0" width="198.0" height="30.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="139.0" y="179.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">backend</text>
+<rect x="40.0" y="204.0" width="198.0" height="30.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="139.0" y="219.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">backend</text>
+<line x1="139.0" y1="238.0" x2="139.0" y2="258.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="40.0" y="260.0" width="198.0" height="62.0" rx="6" fill="#fde68a" stroke="#d97706" stroke-width="1.4"/>
+<text x="139.0" y="278.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Segment SysV 56 byte</text>
+<text x="139.0" y="296.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">key = inode của data dir</text>
+<text x="139.0" y="313.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">nattch = 3</text>
+<text x="139.0" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">postmaster.pid, dòng 7:</text>
+<text x="139.0" y="398.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">key và shmid của segment</text>
+<rect x="284.0" y="124.0" width="198.0" height="30.0" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.4"/>
+<text x="383.0" y="139.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">postmaster đã chết</text>
+<rect x="284.0" y="164.0" width="198.0" height="30.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="383.0" y="179.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">backend vẫn chạy</text>
+<rect x="284.0" y="204.0" width="198.0" height="30.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="383.0" y="219.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">backend vẫn chạy</text>
+<line x1="383.0" y1="238.0" x2="383.0" y2="258.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="284.0" y="260.0" width="198.0" height="62.0" rx="6" fill="#fde68a" stroke="#d97706" stroke-width="1.4"/>
+<text x="383.0" y="278.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Segment SysV 56 byte</text>
+<text x="383.0" y="296.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">key = inode của data dir</text>
+<text x="383.0" y="313.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">nattch = 2</text>
+<text x="383.0" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PID trong postmaster.pid</text>
+<text x="383.0" y="398.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đã chết, backend thì chưa</text>
+<rect x="528.0" y="124.0" width="198.0" height="50.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="627.0" y="140.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Đọc postmaster.pid</text>
+<text x="627.0" y="157.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kill(pid, 0): ESRCH</text>
+<line x1="627.0" y1="174.0" x2="627.0" y2="184.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="528.0" y="186.0" width="198.0" height="50.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="627.0" y="202.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Hỏi segment ở dòng 7</text>
+<text x="627.0" y="219.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">IPC_STAT: nattch = 2</text>
+<line x1="627.0" y1="236.0" x2="627.0" y2="246.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="528.0" y="248.0" width="198.0" height="67.0" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.4"/>
+<text x="627.0" y="264.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">FATAL, không khởi động</text>
+<text x="627.0" y="281.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">pre-existing shared</text>
+<text x="627.0" y="298.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">memory block is still in use</text>
+<rect x="772.0" y="124.0" width="198.0" height="50.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="871.0" y="140.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Đọc postmaster.pid</text>
+<text x="871.0" y="157.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kill(pid, 0): ESRCH</text>
+<line x1="871.0" y1="174.0" x2="871.0" y2="184.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="772.0" y="186.0" width="198.0" height="50.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="871.0" y="202.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Hỏi segment ở dòng 7</text>
+<text x="871.0" y="219.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">IPC_STAT: nattch = 0</text>
+<line x1="871.0" y1="236.0" x2="871.0" y2="246.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="772.0" y="248.0" width="198.0" height="50.0" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="871.0" y="264.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Tạo segment, key = inode</text>
+<text x="871.0" y="281.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">EEXIST, nattch = 0</text>
+<line x1="871.0" y1="298.0" x2="871.0" y2="308.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="772.0" y="310.0" width="198.0" height="67.0" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+<text x="871.0" y="326.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">IPC_RMID segment cũ,</text>
+<text x="871.0" y="343.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tạo lại segment</text>
+<text x="871.0" y="360.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">rồi khởi động</text>
+<line x1="252.0" y1="270.0" x2="270.0" y2="270.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="496.0" y1="270.0" x2="514.0" y2="270.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="740.0" y1="270.0" x2="758.0" y2="270.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="500.0" y="442.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Vùng nhớ chính của server là MAP_SHARED | MAP_ANONYMOUS, thừa hưởng qua fork().</text>
+<text x="500.0" y="460.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Vùng đó không có bộ đếm nào mà process khác hỏi được, nên khóa dùng segment SysV.</text>
+<rect x="125.7" y="483.0" width="22" height="18" rx="4" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.3"/>
+<text x="155.7" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Process hay bước bình thường</text>
+<rect x="379.9" y="483.0" width="22" height="18" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.3"/>
+<text x="409.9" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Segment SysV</text>
+<rect x="536.5" y="483.0" width="22" height="18" rx="4" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<text x="566.5" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Đã chết hoặc bị từ chối</text>
+<rect x="747.3" y="483.0" width="22" height="18" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="777.3" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Khởi động được</text>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Cập nhật bị mất">
+<title>Cập nhật bị mất</title>
+<defs>
+
+</defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cập nhật bị mất</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">++count là ba bước. Thread B đọc giá trị cũ trước khi thread A kịp ghi, nên hai lần cộng chỉ còn một.</text>
+<rect x="90" y="84" width="260" height="46" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="220.0" y="107.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Thread A</text>
+<rect x="390" y="84" width="220" height="46" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500.0" y="107.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">count trong RAM</text>
+<rect x="650" y="84" width="260" height="46" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="780.0" y="107.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Thread B</text>
+<path d="M220,130 V440" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M500,130 V440" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M780,130 V440" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="70.0" y="150" width="300" height="32" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="220" y="166" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">load: đọc được 5</text>
+<rect x="466" y="152" width="68" height="28" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="166" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">5</text>
+<rect x="630.0" y="200" width="300" height="32" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="780" y="216" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">load: đọc được 5</text>
+<rect x="466" y="202" width="68" height="28" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="216" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">5</text>
+<rect x="70.0" y="250" width="300" height="32" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="220" y="266" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">add: 5 + 1 = 6, trong thanh ghi</text>
+<rect x="466" y="252" width="68" height="28" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="266" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">5</text>
+<rect x="630.0" y="300" width="300" height="32" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="780" y="316" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">add: 5 + 1 = 6, trong thanh ghi</text>
+<rect x="466" y="302" width="68" height="28" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="316" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">5</text>
+<rect x="70.0" y="350" width="300" height="32" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="220" y="366" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">store: ghi 6</text>
+<rect x="466" y="352" width="68" height="28" rx="8" fill="#fde68a" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="366" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">6</text>
+<rect x="630.0" y="400" width="300" height="32" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="780" y="416" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">store: ghi 6, đè lên lần ghi của A</text>
+<rect x="466" y="402" width="68" height="28" rx="8" fill="#fde68a" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="416" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">6</text>
+<text x="500" y="458" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">Kết quả: 6. Đúng ra phải là 7.</text>
+<rect x="272.9" y="485" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="306.9" y="494" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Thread A</text>
+<rect x="402.09999999999997" y="485" width="22" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="436.09999999999997" y="494" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Thread B</text>
+<rect x="531.3" y="485" width="22" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="565.3" y="494" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Giá trị trong RAM</text>
+</svg>

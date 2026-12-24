@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="752" viewBox="0 0 1000 752" role="img" aria-label="Một fetch() POST, server áp dụng ba lần">
+<defs><marker id="m_0369a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker><marker id="m_b45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m_7c3aed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><title>Một fetch() POST, server áp dụng ba lần</title></defs>
+<rect x="0.5" y="0.5" width="999" height="751" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<line x1="330" y1="164" x2="330" y2="722" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="700" y1="164" x2="700" y2="722" stroke="#cbd5e1" stroke-width="2"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Một fetch() POST, server áp dụng ba lần</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chrome 159, ca 4 của lab ở mục 4.3: server đọc hết mọi request /b rồi đóng kết nối mà không trả lời. Mỗi mũi tên là một thông điệp HTTP hoặc một FIN; bắt tay</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">TCP và ACK được bỏ qua.</text>
+<line x1="40.0" y1="120.0" x2="66.0" y2="120.0" stroke="#0369a1" stroke-width="3"/>
+<text x="74.0" y="120.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">conn 1: socket đã dùng (kReusedIdle)</text>
+<line x1="305.0" y1="120.0" x2="331.0" y2="120.0" stroke="#b45309" stroke-width="3"/>
+<text x="339.0" y="120.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">conn 2: socket mở sẵn, chưa dùng (kUnusedIdle)</text>
+<line x1="626.6" y1="120.0" x2="652.6" y2="120.0" stroke="#7c3aed" stroke-width="3"/>
+<text x="660.6" y="120.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">conn 3: socket mới (kUnused)</text>
+<text x="330.0" y="142.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Chrome</text>
+<text x="330.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">laptop 192.168.1.10</text>
+<text x="700.0" y="142.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Server</text>
+<text x="700.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">web 198.51.100.10, port 80</text>
+<text x="718.0" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">conn 2 mở sẵn lúc tải trang,</text>
+<text x="718.0" y="207.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">nằm rảnh, chưa chở request nào</text>
+<text x="314.0" y="184.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">conn 1 đã chở GET / của trang</text>
+<line x1="330.0" y1="204.0" x2="700.0" y2="220.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="490.2" y="204.0" width="49.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="515.0" y="212.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">GET /a</text>
+<line x1="700.0" y1="244.0" x2="330.0" y2="260.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="459.1" y="244.0" width="111.9" height="16.0" rx="3" fill="#ffffff"/>
+<text x="515.0" y="252.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">HTTP/1.1 200 OK</text>
+<line x1="330.0" y1="302.0" x2="700.0" y2="318.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="452.1" y="302.0" width="125.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="515.0" y="310.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">POST /b, order=42</text>
+<rect x="718.0" y="311.0" width="140.2" height="26.0" rx="6" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="728.0" y="324.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">đọc hết, áp dụng lần 1</text>
+<line x1="700.0" y1="346.0" x2="330.0" y2="362.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="426.6" y="346.0" width="176.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="515.0" y="354.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">FIN, không có byte response nào</text>
+<text x="314.0" y="372.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#0369a1" text-anchor="end" font-weight="normal" dominant-baseline="middle">ERR_CONNECTION_CLOSED</text>
+<text x="314.0" y="389.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">kReusedIdle, chưa nhận byte nào:</text>
+<text x="314.0" y="406.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="end" font-weight="normal" dominant-baseline="middle">gửi lại</text>
+<line x1="330.0" y1="442.0" x2="700.0" y2="458.0" stroke="#b45309" stroke-width="2" marker-end="url(#m_b45309)"/>
+<rect x="452.1" y="442.0" width="125.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="515.0" y="450.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="normal" dominant-baseline="middle">POST /b, order=42</text>
+<rect x="718.0" y="451.0" width="140.2" height="26.0" rx="6" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="728.0" y="464.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">đọc hết, áp dụng lần 2</text>
+<line x1="700.0" y1="486.0" x2="330.0" y2="502.0" stroke="#b45309" stroke-width="2" marker-end="url(#m_b45309)"/>
+<rect x="502.2" y="486.0" width="25.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="515.0" y="494.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="normal" dominant-baseline="middle">FIN</text>
+<text x="314.0" y="512.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#b45309" text-anchor="end" font-weight="normal" dominant-baseline="middle">ERR_EMPTY_RESPONSE</text>
+<text x="314.0" y="529.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">kUnusedIdle vẫn tính là dùng lại:</text>
+<text x="314.0" y="546.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="end" font-weight="normal" dominant-baseline="middle">gửi lại lần nữa</text>
+<text x="314.0" y="576.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">không còn socket rảnh: mở conn 3</text>
+<line x1="330.0" y1="592.0" x2="700.0" y2="608.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<rect x="452.1" y="592.0" width="125.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="515.0" y="600.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#7c3aed" text-anchor="middle" font-weight="normal" dominant-baseline="middle">POST /b, order=42</text>
+<rect x="718.0" y="601.0" width="140.2" height="26.0" rx="6" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="728.0" y="614.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">đọc hết, áp dụng lần 3</text>
+<line x1="700.0" y1="636.0" x2="330.0" y2="652.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<rect x="502.2" y="636.0" width="25.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="515.0" y="644.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="middle" font-weight="normal" dominant-baseline="middle">FIN</text>
+<text x="314.0" y="662.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#7c3aed" text-anchor="end" font-weight="normal" dominant-baseline="middle">ERR_EMPTY_RESPONSE</text>
+<text x="314.0" y="679.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">kết nối mới: dừng,</text>
+<text x="314.0" y="696.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="end" font-weight="normal" dominant-baseline="middle">fetch() báo TypeError: Failed to fetch</text>
+</svg>

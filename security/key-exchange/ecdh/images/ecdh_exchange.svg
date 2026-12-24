@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="610" viewBox="0 0 960 610" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="608" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="480.0" y="38.0" font-size="21" fill="#0f172a" font-weight="bold" text-anchor="middle">Trao đổi khóa ECDH</text>
+<text x="480.0" y="62.0" font-size="13" fill="#64748b" font-weight="normal" text-anchor="middle">Khóa riêng ở lại mỗi bên, khóa công khai đi trên đường truyền, bí mật chung được tính riêng ở hai đầu</text>
+<rect x="290" y="82" width="380" height="46" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="480.0" y="109.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Tham số chung: đường cong E, điểm sinh G bậc n</text>
+<text x="180.0" y="158.0" font-size="17" fill="#0f172a" font-weight="bold" text-anchor="middle">Alice</text>
+<text x="780.0" y="158.0" font-size="17" fill="#0f172a" font-weight="bold" text-anchor="middle">Bob</text>
+<rect x="40" y="172" width="280" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="180.0" y="200.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Khóa riêng d<tspan dy="4" font-size="11">A</tspan><tspan dy="-4">, số ngẫu nhiên &lt; n</tspan></text>
+<rect x="640" y="172" width="280" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="780.0" y="200.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Khóa riêng d<tspan dy="4" font-size="11">B</tspan><tspan dy="-4">, số ngẫu nhiên &lt; n</tspan></text>
+<rect x="40" y="248" width="280" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="180.0" y="276.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Khóa công khai Q<tspan dy="4" font-size="11">A</tspan><tspan dy="-4"> = d</tspan><tspan dy="4" font-size="11">A</tspan><tspan dy="-4"> · G</tspan></text>
+<rect x="640" y="248" width="280" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="780.0" y="276.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Khóa công khai Q<tspan dy="4" font-size="11">B</tspan><tspan dy="-4"> = d</tspan><tspan dy="4" font-size="11">B</tspan><tspan dy="-4"> · G</tspan></text>
+<rect x="40" y="324" width="280" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="180.0" y="352.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">S = d<tspan dy="4" font-size="11">A</tspan><tspan dy="-4"> · Q</tspan><tspan dy="4" font-size="11">B</tspan></text>
+<rect x="640" y="324" width="280" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="780.0" y="352.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">S = d<tspan dy="4" font-size="11">B</tspan><tspan dy="-4"> · Q</tspan><tspan dy="4" font-size="11">A</tspan></text>
+<rect x="40" y="400" width="280" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="180.0" y="428.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Z = tọa độ x của S = d<tspan dy="4" font-size="11">A</tspan><tspan dy="-4"> d</tspan><tspan dy="4" font-size="11">B</tspan><tspan dy="-4"> · G</tspan></text>
+<rect x="640" y="400" width="280" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="780.0" y="428.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Z = tọa độ x của S = d<tspan dy="4" font-size="11">A</tspan><tspan dy="-4"> d</tspan><tspan dy="4" font-size="11">B</tspan><tspan dy="-4"> · G</tspan></text>
+<rect x="40" y="476" width="280" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="180.0" y="504.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">KDF (HKDF) → khóa phiên</text>
+<rect x="640" y="476" width="280" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="780.0" y="504.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">KDF (HKDF) → khóa phiên</text>
+<line x1="180.0" y1="220.0" x2="180.0" y2="246.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<line x1="180.0" y1="372.0" x2="180.0" y2="398.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<line x1="180.0" y1="448.0" x2="180.0" y2="474.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<line x1="780.0" y1="220.0" x2="780.0" y2="246.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<line x1="780.0" y1="372.0" x2="780.0" y2="398.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<line x1="780.0" y1="448.0" x2="780.0" y2="474.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<path d="M 40 196 H 22 V 348 H 38" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<path d="M 920 196 H 938 V 348 H 922" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<text x="480.0" y="188.0" font-size="13" fill="#64748b" font-weight="normal" text-anchor="middle" font-style="italic">đường truyền</text>
+<line x1="480" y1="198" x2="480" y2="470" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="320.0" y1="264.0" x2="638.0" y2="348.0" stroke="#16a34a" stroke-width="2" marker-end="url(#a-green)"/>
+<line x1="640.0" y1="264.0" x2="322.0" y2="348.0" stroke="#16a34a" stroke-width="2" marker-end="url(#a-green)"/>
+<text x="372.0" y="252.0" font-size="14" fill="#15803d" font-weight="bold" text-anchor="middle">Q<tspan dy="4" font-size="11">A</tspan></text>
+<text x="588.0" y="252.0" font-size="14" fill="#15803d" font-weight="bold" text-anchor="middle">Q<tspan dy="4" font-size="11">B</tspan></text>
+<rect x="355" y="404" width="250" height="60" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="480.0" y="429.1" font-size="13" fill="#0f172a" font-weight="normal" text-anchor="middle">Người nghe trộm thấy G, Q<tspan dy="4" font-size="10">A</tspan><tspan dy="-4">, Q</tspan><tspan dy="4" font-size="10">B</tspan></text>
+<text x="480.0" y="448.1" font-size="13" fill="#0f172a" font-weight="normal" text-anchor="middle">nhưng không có d<tspan dy="4" font-size="10">A</tspan><tspan dy="-4">, d</tspan><tspan dy="4" font-size="10">B</tspan></text>
+<rect x="120.0" y="567.0" width="20" height="16" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="148.0" y="580.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">bí mật</text>
+<rect x="224.0" y="567.0" width="20" height="16" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="252.0" y="580.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">công khai</text>
+<rect x="352.0" y="567.0" width="20" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="380.0" y="580.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">tính riêng ở mỗi bên</text>
+<rect x="568.0" y="567.0" width="20" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="596.0" y="580.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">dẫn khóa</text>
+<rect x="688.0" y="567.0" width="20" height="16" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="716.0" y="580.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">kẻ nghe trộm</text>
+</svg>

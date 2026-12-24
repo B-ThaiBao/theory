@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="Tách gói ở bên nhận">
+<defs><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><title>Tách gói ở bên nhận</title></defs>
+<rect x="0.5" y="0.5" width="999" height="539" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Tách gói ở bên nhận</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mỗi bước đọc một con số trong header để chọn tầng trên. Nhánh đỏ là chỗ không ai nhận.</text>
+<text x="345" y="90" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">EtherType</text>
+<text x="345" y="462" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">__netif_receive_skb_core</text>
+<text x="625" y="90" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Protocol number</text>
+<text x="625" y="462" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ip_protocol_deliver_rcu</text>
+<text x="892.5" y="90" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Port, bộ bốn</text>
+<text x="892.5" y="462" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">__inet_lookup_skb</text>
+<rect x="30" y="216" width="150" height="60" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="105" y="237.562" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">Frame tới</text>
+<text x="105" y="255.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">interface c0</text>
+<rect x="250" y="108" width="190" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="345" y="126.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">ARP</text>
+<text x="345" y="144.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">EtherType 0x0806</text>
+<rect x="250" y="198" width="190" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="345" y="216.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IPv4</text>
+<text x="345" y="234.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">EtherType 0x0800</text>
+<rect x="250" y="288" width="190" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="345" y="306.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IPv6</text>
+<text x="345" y="324.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">EtherType 0x86dd</text>
+<rect x="250" y="378" width="190" height="54" rx="8" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="345" y="396.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9f1239" text-anchor="middle" font-weight="600" dominant-baseline="middle">Không ai nhận</text>
+<text x="345" y="414.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bỏ im lặng, rx_dropped</text>
+<rect x="530" y="108" width="190" height="54" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="625" y="126.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">ICMP</text>
+<text x="625" y="144.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">protocol 1</text>
+<rect x="530" y="198" width="190" height="54" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="625" y="216.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<text x="625" y="234.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">protocol 6</text>
+<rect x="530" y="288" width="190" height="54" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="625" y="306.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">UDP</text>
+<text x="625" y="324.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">protocol 17</text>
+<rect x="530" y="378" width="190" height="54" rx="8" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="625" y="396.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9f1239" text-anchor="middle" font-weight="600" dominant-baseline="middle">Không ai nhận</text>
+<text x="625" y="414.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gửi ICMP 3/2</text>
+<rect x="810" y="108" width="165" height="54" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="892.5" y="126.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">Socket TCP</text>
+<text x="892.5" y="144.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">khớp bộ bốn</text>
+<rect x="810" y="198" width="165" height="54" rx="8" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="892.5" y="216.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9f1239" text-anchor="middle" font-weight="600" dominant-baseline="middle">Không ai nghe</text>
+<text x="892.5" y="234.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gửi RST</text>
+<rect x="810" y="288" width="165" height="54" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="892.5" y="306.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">Socket UDP</text>
+<text x="892.5" y="324.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">khớp port</text>
+<rect x="810" y="378" width="165" height="54" rx="8" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="892.5" y="396.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9f1239" text-anchor="middle" font-weight="600" dominant-baseline="middle">Không ai nghe</text>
+<text x="892.5" y="414.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gửi ICMP 3/3</text>
+<path d="M180,246 L248,135" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M180,246 L248,225" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M180,246 L248,315" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M180,246 L248,405" fill="none" stroke="#9f1239" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#mr)"/>
+<path d="M440,225 L528,135" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M440,225 L528,225" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M440,225 L528,315" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M440,225 L528,405" fill="none" stroke="#9f1239" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#mr)"/>
+<path d="M720,225 L808,135" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M720,225 L808,225" fill="none" stroke="#9f1239" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#mr)"/>
+<path d="M720,315 L808,315" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M720,315 L808,405" fill="none" stroke="#9f1239" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#mr)"/>
+<rect x="241.855" y="497" width="18" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="267.855" y="506" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Link</text>
+<rect x="320.477" y="497" width="18" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="346.477" y="506" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Internet</text>
+<rect x="424.096" y="497" width="18" height="18" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="450.096" y="506" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Transport</text>
+<rect x="537.096" y="497" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="563.096" y="506" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Process</text>
+<rect x="638.41" y="497" width="18" height="18" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="664.41" y="506" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Không ai nhận</text>
+</svg>

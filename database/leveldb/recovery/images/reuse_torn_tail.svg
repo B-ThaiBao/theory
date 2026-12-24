@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="reuse_logs nối record mới sau đuôi cụt (ca D2)">
+<title>reuse_logs nối record mới sau đuôi cụt (ca D2)</title>
+<defs>
+
+</defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-size="21" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">reuse_logs</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif"> nối record mới sau đuôi cụt (ca D2)</tspan></text>
+<text x="500.0" y="60.0" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">Ba phiên trên cùng file 000003.log. Độ dài theo tỉ lệ: 1 byte = 1.2 px.</tspan></text>
+<text x="116.0" y="130.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">Sau phiên 1</tspan></text>
+<text x="116.0" y="250.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">Sau phiên 2</tspan></text>
+<text x="116.0" y="390.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">Phiên 3 đọc</tspan></text>
+<rect x="130.0" y="110.0" width="147.6" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="203.8" y="130.0" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">a</tspan></text>
+<rect x="277.6" y="110.0" width="147.6" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="351.4" y="130.0" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">b</tspan></text>
+<rect x="425.2" y="110.0" width="78.0" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="464.2" y="130.0" font-size="12" font-weight="400" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">c cụt</tspan></text>
+<rect x="425.2" y="104.0" width="147.6" height="52.0" rx="4" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="580.8" y="112.0" font-size="12" font-weight="400" fill="#1e3a8a" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">header của c khai tới 369</tspan></text>
+<text x="581.2" y="136.0" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">hết file ở 311</tspan></text>
+<rect x="130.0" y="230.0" width="147.6" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="203.8" y="250.0" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">a</tspan></text>
+<rect x="277.6" y="230.0" width="147.6" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="351.4" y="250.0" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">b</tspan></text>
+<rect x="425.2" y="230.0" width="78.0" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="464.2" y="250.0" font-size="12" font-weight="400" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">c cụt</tspan></text>
+<rect x="503.2" y="230.0" width="148.8" height="40.0" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="612.4" y="250.0" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">n1</tspan></text>
+<rect x="652.0" y="230.0" width="148.8" height="40.0" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="726.4" y="250.0" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">n2</tspan></text>
+<rect x="800.8" y="230.0" width="148.8" height="40.0" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="875.2" y="250.0" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">n3</tspan></text>
+<rect x="425.2" y="224.0" width="147.6" height="52.0" rx="4" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="503.2" y="208.0" font-size="12" font-weight="400" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">phiên 2 bỏ c cụt mà không báo, rồi ghi n1 ngay tại 311</tspan></text>
+<rect x="130.0" y="370.0" width="147.6" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="203.8" y="390.0" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">a</tspan></text>
+<rect x="277.6" y="370.0" width="147.6" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="351.4" y="390.0" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">b</tspan></text>
+<rect x="425.2" y="370.0" width="78.0" height="40.0" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="464.2" y="390.0" font-size="12" font-weight="400" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">c cụt</tspan></text>
+<rect x="503.2" y="370.0" width="148.8" height="40.0" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="612.4" y="390.0" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">n1</tspan></text>
+<rect x="652.0" y="370.0" width="148.8" height="40.0" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="726.4" y="390.0" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">n2</tspan></text>
+<rect x="800.8" y="370.0" width="148.8" height="40.0" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="875.2" y="390.0" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">n3</tspan></text>
+<rect x="425.2" y="364.0" width="147.6" height="52.0" rx="4" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="422.2" y="360.0" width="530.4" height="60.0" rx="6" fill="none" stroke="#ef4444" stroke-width="2"/>
+<text x="277.6" y="348.0" font-size="12" font-weight="400" fill="#14532d" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">a, b đọc được</tspan></text>
+<line x1="425.2" y1="432.0" x2="949.6" y2="432.0" stroke="#ef4444" stroke-width="2"/>
+<line x1="425.2" y1="426.0" x2="425.2" y2="438.0" stroke="#ef4444" stroke-width="2"/>
+<line x1="949.6" y1="426.0" x2="949.6" y2="438.0" stroke="#ef4444" stroke-width="2"/>
+<text x="687.4" y="448.0" font-size="12" font-weight="400" fill="#7f1d1d" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">CRC tính trên 58 byte của c nối 58 byte đầu của n1, sai: bỏ 437 byte</tspan></text>
+<text x="130.0" y="330.0" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">0</tspan></text>
+<line x1="130.0" y1="318.0" x2="130.0" y2="322.0" stroke="#94a3b8" stroke-width="1"/>
+<text x="425.2" y="330.0" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">246</tspan></text>
+<line x1="425.2" y1="318.0" x2="425.2" y2="322.0" stroke="#94a3b8" stroke-width="1"/>
+<text x="503.2" y="330.0" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">311</tspan></text>
+<line x1="503.2" y1="318.0" x2="503.2" y2="322.0" stroke="#94a3b8" stroke-width="1"/>
+<text x="949.6" y="330.0" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">683</tspan></text>
+<line x1="949.6" y1="318.0" x2="949.6" y2="322.0" stroke="#94a3b8" stroke-width="1"/>
+<text x="572.8" y="330.0" font-size="11" font-weight="400" fill="#1e3a8a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">369</tspan></text>
+<line x1="572.8" y1="318.0" x2="572.8" y2="322.0" stroke="#60a5fa" stroke-width="1"/>
+<rect x="124.0" y="480.0" width="22.0" height="16.0" rx="3" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="154.0" y="488.0" font-size="12" font-weight="400" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">record của phiên 1</tspan></text>
+<rect x="298.8" y="480.0" width="22.0" height="16.0" rx="3" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="328.8" y="488.0" font-size="12" font-weight="400" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">record của phiên 2</tspan></text>
+<rect x="473.6" y="480.0" width="22.0" height="16.0" rx="3" fill="#ffffff" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="503.6" y="488.0" font-size="12" font-weight="400" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">độ dài header của c khai</tspan></text>
+<line x1="688.0" y1="488.0" x2="710.0" y2="488.0" stroke="#ef4444" stroke-width="2"/>
+<text x="718.0" y="488.0" font-size="12" font-weight="400" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">bên đọc bỏ ở phiên 3</tspan></text>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="470" viewBox="0 0 1040 470" role="img" aria-label="Planner chọn index theo ước lượng">
+<title>Planner chọn index theo ước lượng</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="head_g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker>
+<marker id="head_a_s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="head_r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="1039" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="520.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Planner chọn index theo ước lượng</text>
+<text x="520.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">SELECT count(*) FROM t WHERE kind = 1 AND owner &gt; 999000, bảng 1 triệu row, hai index</text>
+<rect x="30" y="88" width="480" height="310" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="270" y="114" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Trước ANALYZE</text>
+<text x="270" y="136" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">dùng ước lượng mặc định</text>
+<rect x="50" y="160" width="210" height="92" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text x="155" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">t_kind</text>
+<text x="155" y="206" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">ước lượng: 10 row</text>
+<text x="155" y="228" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">thực tế: 500000 row</text>
+<rect x="280" y="160" width="210" height="92" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="385" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">t_owner</text>
+<text x="385" y="206" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">ước lượng: 250000 row</text>
+<text x="385" y="228" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">thực tế: 1000 row</text>
+<text x="270" y="292" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">chọn t_kind: 107.6 ms</text>
+<text x="270" y="316" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Phép = trên index mặc định coi như khớp 10 row,</text>
+<text x="270" y="338" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">phép &gt; coi như giữ lại 1/4 bảng.</text>
+<rect x="530" y="88" width="480" height="310" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="770" y="114" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Sau ANALYZE</text>
+<text x="770" y="136" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">dùng sqlite_stat1</text>
+<rect x="550" y="160" width="210" height="92" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="655" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">t_kind</text>
+<text x="655" y="206" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">ước lượng: 500000 row</text>
+<text x="655" y="228" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">thực tế: 500000 row</text>
+<rect x="780" y="160" width="210" height="92" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text x="885" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">t_owner</text>
+<text x="885" y="206" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">ước lượng: 250000 row</text>
+<text x="885" y="228" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">thực tế: 1000 row</text>
+<text x="770" y="292" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">chọn t_owner: 0.47 ms</text>
+<text x="770" y="316" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">sqlite_stat1 cho biết mỗi giá trị kind</text>
+<text x="770" y="338" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">khớp khoảng 500000 row.</text>
+<circle cx="373.3" cy="436" r="5" fill="#059669"/>
+<text x="386.265625" y="436" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">đường truy cập được chọn</text>
+<circle cx="592.6" cy="436" r="5" fill="#cbd5e1"/>
+<text x="605.59375" y="436" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">bị bỏ qua</text>
+</svg>

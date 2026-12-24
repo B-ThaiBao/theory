@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Hai mốc của hrtimer futex">
+<title>Hai mốc của hrtimer futex</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700">Hai mốc của hrtimer futex</tspan></text>
+<text x="500.0" y="60.0" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">Slack 50 µs. Chỗ đứt trên trục là 1 ms, không theo tỉ lệ</tspan></text>
+<rect x="420.0" y="108.0" width="300.0" height="344.0" rx="0" fill="#f5f3ff"/>
+<line x1="420.0" y1="104.0" x2="420.0" y2="452.0" stroke="#0d9488" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="720.0" y1="104.0" x2="720.0" y2="452.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="420.0" y="92.0" fill="#0d9488" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">mốc sớm = hạn chót</tspan></text>
+<text x="720.0" y="92.0" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">mốc muộn = hạn chót + slack</tspan></text>
+<text x="570.0" y="420.0" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">ngắt nào tới trong khoảng này</tspan></text>
+<text x="570.0" y="436.0" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">cũng chạy timer</tspan></text>
+<text x="30.0" y="161.0" fill="#0f172a" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">Hạn chót</tspan></text>
+<text x="30.0" y="179.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">sau lúc gọi 1 ms</tspan></text>
+<line x1="200.0" y1="170.0" x2="960.0" y2="170.0" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="292.0" y="162.0" width="16.0" height="16.0" rx="0" fill="#ffffff"/>
+<line x1="291.0" y1="177.0" x2="297.0" y2="163.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="303.0" y1="177.0" x2="309.0" y2="163.0" stroke="#64748b" stroke-width="1.5"/>
+<rect x="210.0" y="143.0" width="520.0" height="24.0" rx="5" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="360.0" y="155.0" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">thread ngủ</tspan></text>
+<text x="300.0" y="196.0" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">1 ms</tspan></text>
+<circle cx="210.0" cy="170.0" r="6" fill="#334155"/>
+<path d="M730.0,162.0 L738.0,170.0 L730.0,178.0 L722.0,170.0 z" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="210.0" y="196.0" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">bật timer</tspan></text>
+<text x="744.0" y="196.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">timer chạy, thread thức</tspan></text>
+<text x="744.0" y="212.0" fill="#64748b" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">ngắt được hẹn ở mốc muộn</tspan></text>
+<text x="30.0" y="261.0" fill="#0f172a" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">Hạn chót</tspan></text>
+<text x="30.0" y="279.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">bằng lúc gọi</tspan></text>
+<line x1="200.0" y1="270.0" x2="960.0" y2="270.0" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="432.0" y="243.0" width="298.0" height="24.0" rx="5" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="581.0" y="255.0" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">thread ngủ gần trọn một slack</tspan></text>
+<circle cx="432.0" cy="270.0" r="6" fill="#334155"/>
+<path d="M730.0,262.0 L738.0,270.0 L730.0,278.0 L722.0,270.0 z" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="438.0" y="296.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">bật timer, mốc sớm đã qua</tspan></text>
+<text x="744.0" y="296.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">timer chạy, thread thức</tspan></text>
+<text x="744.0" y="312.0" fill="#64748b" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">ngắt được hẹn ở mốc muộn</tspan></text>
+<text x="30.0" y="361.0" fill="#0f172a" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">Hạn chót</tspan></text>
+<text x="30.0" y="379.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">trước lúc gọi 1 ms</tspan></text>
+<line x1="200.0" y1="370.0" x2="960.0" y2="370.0" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="782.0" y="362.0" width="16.0" height="16.0" rx="0" fill="#ffffff"/>
+<line x1="781.0" y1="377.0" x2="787.0" y2="363.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="793.0" y1="377.0" x2="799.0" y2="363.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="790.0" y="396.0" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">1 ms</tspan></text>
+<circle cx="880.0" cy="370.0" r="6" fill="#334155"/>
+<path d="M904.0,362.0 L912.0,370.0 L904.0,378.0 L896.0,370.0 z" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="872.0" y="396.0" fill="#334155" text-anchor="end" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">bật timer</tspan></text>
+<text x="912.0" y="396.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">timer chạy</tspan></text>
+<text x="212.0" y="396.0" fill="#64748b" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">hai mốc đã qua lúc bật timer:</tspan></text>
+<text x="212.0" y="412.0" fill="#64748b" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">ngắt hẹn sau khoảng ngắn nhất,</tspan></text>
+<text x="212.0" y="428.0" fill="#64748b" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">thread chưa kịp ngủ</tspan></text>
+<rect x="214.8" y="477.0" width="18.0" height="18.0" rx="4" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="240.8" y="486.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">thread ngủ</tspan></text>
+<circle cx="345.8" cy="486.0" r="6" fill="#334155"/>
+<text x="362.8" y="486.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">bật timer</tspan></text>
+<path d="M461.2,478.0 L469.2,486.0 L461.2,494.0 L453.2,486.0 z" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="478.2" y="486.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">timer chạy</tspan></text>
+<line x1="574.2" y1="486.0" x2="592.2" y2="486.0" stroke="#0d9488" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="600.2" y="486.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">mốc sớm</tspan></text>
+<line x1="676.4" y1="486.0" x2="694.4" y2="486.0" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="702.4" y="486.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">mốc muộn</tspan></text>
+</svg>

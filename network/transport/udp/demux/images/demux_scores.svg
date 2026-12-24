@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="584" viewBox="0 0 1000 584" role="img" aria-label="Kernel chọn socket cho ba datagram tới port 5000">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Kernel chọn socket cho ba datagram tới port 5000</title></defs>
+<rect x="0.5" y="0.5" width="999" height="583" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Kernel chọn socket cho ba datagram tới port 5000</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Linux 6.8, __udp4_lib_lookup() và compute_score(). Bốn socket port 5000 của lab ở mục 2. Trong mỗi ô, socket bind sau đứng trước</text>
+<rect x="30.0" y="86.0" width="300.0" height="46.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="180.0" y="101.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">datagram từ 203.0.113.2:6000</text>
+<text x="180.0" y="119.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tới 198.51.100.10:5000</text>
+<line x1="180.0" y1="132.0" x2="180.0" y2="148.0" stroke="#334155" stroke-width="1.5" marker-end="url(#m_ink)"/>
+<rect x="30.0" y="152.0" width="300.0" height="130.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="42.0" y="170.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Lượt 1, ô 198.51.100.10:5000</text>
+<rect x="42.0" y="184.0" width="276.0" height="42.0" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="52.0" y="198.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="start" font-weight="600" dominant-baseline="middle">peer</text>
+<text x="88.8" y="198.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="start" font-weight="normal" dominant-baseline="middle">connect tới 203.0.113.2:6000</text>
+<text x="52.0" y="214.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 + 4 + 4 = 10 điểm</text>
+<rect x="42.0" y="232.0" width="276.0" height="42.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="52.0" y="246.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">web</text>
+<text x="52.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 điểm</text>
+<text x="78.0" y="301.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">socket đã connect thắng, dừng</text>
+<line x1="66.0" y1="284.0" x2="66.0" y2="493.0" stroke="#334155" stroke-width="1.5"/>
+<line x1="66.0" y1="493.0" x2="88.0" y2="493.0" stroke="#334155" stroke-width="1.5" marker-end="url(#m_ink)"/>
+<rect x="90.0" y="322.0" width="240.0" height="130.0" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="102.0" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8" text-anchor="start" font-weight="600" dominant-baseline="middle">Lượt 2, ô 0.0.0.0:5000</text>
+<rect x="102.0" y="354.0" width="216.0" height="42.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="112.0" y="368.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="600" dominant-baseline="middle">late</text>
+<text x="112.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">không xét</text>
+<rect x="102.0" y="402.0" width="216.0" height="42.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="112.0" y="416.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="600" dominant-baseline="middle">any</text>
+<text x="112.0" y="432.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">không xét</text>
+<rect x="90.0" y="476.0" width="180.0" height="34.0" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="180.0" y="493.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">socket nhận: peer</text>
+<rect x="350.0" y="86.0" width="300.0" height="46.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="500.0" y="101.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">datagram từ 203.0.113.2:6001</text>
+<text x="500.0" y="119.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tới 198.51.100.10:5000</text>
+<line x1="500.0" y1="132.0" x2="500.0" y2="148.0" stroke="#334155" stroke-width="1.5" marker-end="url(#m_ink)"/>
+<rect x="350.0" y="152.0" width="300.0" height="130.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="362.0" y="170.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Lượt 1, ô 198.51.100.10:5000</text>
+<rect x="362.0" y="184.0" width="276.0" height="42.0" rx="6" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="372.0" y="198.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="start" font-weight="600" dominant-baseline="middle">peer</text>
+<text x="408.8" y="198.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="start" font-weight="normal" dominant-baseline="middle">connect tới 203.0.113.2:6000</text>
+<text x="372.0" y="214.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="start" font-weight="normal" dominant-baseline="middle">port 6001 khác 6000: loại</text>
+<rect x="362.0" y="232.0" width="276.0" height="42.0" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="372.0" y="246.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="start" font-weight="600" dominant-baseline="middle">web</text>
+<text x="372.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 điểm</text>
+<text x="398.0" y="301.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">đã có socket, dừng</text>
+<line x1="386.0" y1="284.0" x2="386.0" y2="493.0" stroke="#334155" stroke-width="1.5"/>
+<line x1="386.0" y1="493.0" x2="408.0" y2="493.0" stroke="#334155" stroke-width="1.5" marker-end="url(#m_ink)"/>
+<rect x="410.0" y="322.0" width="240.0" height="130.0" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="422.0" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8" text-anchor="start" font-weight="600" dominant-baseline="middle">Lượt 2, ô 0.0.0.0:5000</text>
+<rect x="422.0" y="354.0" width="216.0" height="42.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="432.0" y="368.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="600" dominant-baseline="middle">late</text>
+<text x="432.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">không xét</text>
+<rect x="422.0" y="402.0" width="216.0" height="42.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="432.0" y="416.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="600" dominant-baseline="middle">any</text>
+<text x="432.0" y="432.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">không xét</text>
+<rect x="410.0" y="476.0" width="180.0" height="34.0" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="500.0" y="493.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">socket nhận: web</text>
+<rect x="670.0" y="86.0" width="300.0" height="46.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="820.0" y="101.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">datagram từ 127.0.0.1:6002</text>
+<text x="820.0" y="119.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tới 127.0.0.1:5000</text>
+<line x1="820.0" y1="132.0" x2="820.0" y2="148.0" stroke="#334155" stroke-width="1.5" marker-end="url(#m_ink)"/>
+<rect x="670.0" y="152.0" width="300.0" height="82.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="682.0" y="170.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Lượt 1, ô 127.0.0.1:5000</text>
+<rect x="682.0" y="184.0" width="276.0" height="42.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="692.0" y="198.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="600" dominant-baseline="middle">ô trống</text>
+<text x="692.0" y="214.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">không có socket nào</text>
+<text x="718.0" y="301.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chưa có socket, tìm tiếp</text>
+<line x1="706.0" y1="284.0" x2="706.0" y2="318.0" stroke="#334155" stroke-width="1.5" marker-end="url(#m_ink)"/>
+<rect x="670.0" y="322.0" width="300.0" height="130.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="682.0" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Lượt 2, ô 0.0.0.0:5000</text>
+<rect x="682.0" y="354.0" width="276.0" height="42.0" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="692.0" y="368.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="start" font-weight="600" dominant-baseline="middle">late</text>
+<text x="724.1" y="368.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="start" font-weight="normal" dominant-baseline="middle">bind sau cùng</text>
+<text x="692.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 điểm, đứng đầu ô nên thắng</text>
+<rect x="682.0" y="402.0" width="276.0" height="42.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="692.0" y="416.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">any</text>
+<text x="692.0" y="432.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 điểm</text>
+<line x1="820.0" y1="454.0" x2="820.0" y2="472.0" stroke="#334155" stroke-width="1.5" marker-end="url(#m_ink)"/>
+<rect x="730.0" y="476.0" width="180.0" height="34.0" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="820.0" y="493.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">socket nhận: late</text>
+<rect x="146.0" y="539.5" width="26.0" height="16.0" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="180.0" y="548.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">điểm cao nhất, được chọn</text>
+<rect x="377.0" y="539.5" width="26.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="411.0" y="548.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">điểm thấp hơn</text>
+<rect x="533.8" y="539.5" width="26.0" height="16.0" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="567.8" y="548.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không khớp, bị loại</text>
+<rect x="719.5" y="539.5" width="26.0" height="16.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="753.5" y="548.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không được xét</text>
+</svg>

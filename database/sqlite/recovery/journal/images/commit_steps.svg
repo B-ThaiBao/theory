@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="716" viewBox="0 0 1000 716" role="img" aria-label="Bảy bước của một commit ở DELETE mode">
+<title>Bảy bước của một commit ở DELETE mode</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="715" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Bảy bước của một commit ở DELETE mode</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">synchronous=FULL, lệnh INSERT của lab mục 2.2. Số dòng là cột # của bảng trong Output</text>
+<text x="135" y="96" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">eState lúc chạy bước</text>
+<text x="500" y="96" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Bước</text>
+<text x="865" y="96" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Lời gọi sync</text>
+<rect x="270" y="116" width="460" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="134" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">1. Lấy RESERVED, ghi header journal</text>
+<text x="500" y="152.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400">magic và </tspan><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">nRec</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400"> bằng 0, dòng 8-13</tspan></text>
+<path d="M500,170 L500,191" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="270" y="192" width="460" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="210" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">2. Ghi bản gốc của page bị sửa</text>
+<text x="500" y="228.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">số page, 4096 byte gốc, checksum, dòng 14-16</text>
+<path d="M500,246 L500,267" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="270" y="268" width="460" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="286" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">3. Lấy EXCLUSIVE, ghi bản gốc page 1</text>
+<text x="500" y="304.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 1 giữ bộ đếm thay đổi, dòng 17-21</text>
+<path d="M500,322 L500,343" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="270" y="344" width="460" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="362" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">4. Sync journal, rồi sync thư mục</text>
+<text x="500" y="380.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">dòng 22-26</text>
+<path d="M500,398 L500,419" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="270" y="420" width="460" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="438" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">5. Ghi magic và nRec, sync journal lần 2</text>
+<text x="500" y="456.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">dòng 27-28</text>
+<path d="M500,474 L500,495" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="270" y="496" width="460" height="54" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="500" y="514" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">6. Ghi page mới vào file database, sync</text>
+<text x="500" y="532.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 1 và page 2 theo thứ tự số page, dòng 29-31</text>
+<path d="M500,550 L500,571" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="270" y="572" width="460" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="590" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">7. Xoá journal</text>
+<text x="500" y="608.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">unlink()</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400">, dòng 32-33</tspan></text>
+<rect x="30" y="116" width="210" height="54" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="135" y="143" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">WRITER_LOCKED</text>
+<path d="M240,143 L270,143" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="30" y="192" width="210" height="282" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="135" y="333" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">WRITER_CACHEMOD</text>
+<path d="M240,219 L270,219" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M240,295 L270,295" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M240,371 L270,371" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M240,447 L270,447" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="30" y="496" width="210" height="54" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="135" y="523" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">WRITER_DBMOD</text>
+<path d="M240,523 L270,523" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="30" y="572" width="210" height="54" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="135" y="599" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">WRITER_FINISHED</text>
+<path d="M240,599 L270,599" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="760" y="344" width="210" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="865" y="362" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">fdatasync(journal)</text>
+<text x="865" y="380" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">fdatasync(thư mục)</text>
+<path d="M730,371 L759,371" fill="none" stroke="#fcd34d" stroke-width="1.5"/>
+<rect x="760" y="420" width="210" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="865" y="447" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">fdatasync(journal)</text>
+<path d="M730,447 L759,447" fill="none" stroke="#fcd34d" stroke-width="1.5"/>
+<rect x="760" y="496" width="210" height="54" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="865" y="523" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">fdatasync(database)</text>
+<path d="M730,523 L759,523" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="760" y="572" width="210" height="54" rx="10" fill="#ffe4e6" stroke="#fb7185" stroke-width="1.5"/>
+<text x="865" y="590" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#be123c" text-anchor="middle" font-weight="700" dominant-baseline="middle">điểm commit</text>
+<text x="865" y="609" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="middle" font-weight="400" dominant-baseline="middle">journal không còn</text>
+<path d="M730,599 L759,599" fill="none" stroke="#fb7185" stroke-width="1.5"/>
+<text x="500" y="652" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400">Sau bước 7: về SHARED rồi bỏ mọi lock, pager về </tspan><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">READER</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400"> rồi </tspan><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">OPEN</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400"> (dòng 34-36)</tspan></text>
+<circle cx="219.93" cy="690" r="5.5" fill="#fcd34d"/>
+<text x="233.93" y="690" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">ghi hay xoá journal</text>
+<circle cx="387.492" cy="690" r="5.5" fill="#93c5fd"/>
+<text x="401.492" y="690" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">ghi file database</text>
+<circle cx="539.758" cy="690" r="5.5" fill="#cbd5e1"/>
+<text x="553.758" y="690" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">trạng thái pager</text>
+<circle cx="689.578" cy="690" r="5.5" fill="#fb7185"/>
+<text x="703.578" y="690" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">điểm commit</text>
+</svg>

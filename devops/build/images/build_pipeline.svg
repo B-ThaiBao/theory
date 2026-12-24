@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="694" viewBox="0 0 1000 694" role="img" aria-label="Build pipeline của MetaDefender Drive">
+<title>Build pipeline của MetaDefender Drive</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="head_64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="693" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Build pipeline của MetaDefender Drive</text>
+<text x="500.0" y="61.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Từ mã nguồn C++ tới USB boot được. Màu khối là nơi bước đó chạy, chữ trên mũi tên là file chuyển sang bước sau.</text>
+<rect x="400" y="86" width="576" height="86" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="688.0" y="110.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Dựng sẵn, lưu bằng Git LFS trong repo fs</text>
+<text x="510.0" y="142.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x64-opswat-ubuntu.tar.gz</text>
+<text x="866.0" y="142.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">filesystem-x86_64.squashfs</text>
+<path d="M510.0,172 L510.0,210" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<path d="M866.0,172 L866.0,210" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="44" y="86" width="220" height="86" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="154.0" y="103.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Đường QA trên máy dev</text>
+<text x="154.0" y="123.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">make_zip.sh</text>
+<text x="154.0" y="139.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd-drive.zip</text>
+<text x="154.0" y="155.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">make_disk.sh /dev/sdX</text>
+<path d="M42,129.0 L24,129.0 L24,486.0 L42,486.0" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#head_64748b)"/>
+<rect x="44" y="212" width="220" height="124" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="154.0" y="245.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">1. Checkout, version</text>
+<text x="154.0" y="264.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">TeamCity agent</text>
+<text x="154.0" y="283.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">git, Git LFS, repo fs</text>
+<text x="154.0" y="302.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">sed version vào CMakeLists.txt</text>
+<rect x="400" y="212" width="220" height="124" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="510.0" y="245.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">2. Build C++ và UI</text>
+<text x="510.0" y="264.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">container opswat-ubuntu:22.04</text>
+<text x="510.0" y="283.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cmake, make -j 8</text>
+<text x="510.0" y="302.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">make npm, cpack -G DEB</text>
+<rect x="756" y="212" width="220" height="124" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="866.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">3. Dựng ảnh USB 57 GiB</text>
+<text x="866.0" y="255.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">container privileged</text>
+<text x="866.0" y="274.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">make_dist.sh, gen_dd.sh</text>
+<text x="866.0" y="293.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">make_disk.sh, make_boot.sh</text>
+<text x="866.0" y="312.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd WriteImageWithHoles</text>
+<rect x="756" y="424" width="220" height="124" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="866.0" y="457.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">4. Đóng gói và ký</text>
+<text x="866.0" y="476.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">TeamCity agent</text>
+<text x="866.0" y="495.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tar, manifest sha1 từng chunk</text>
+<text x="866.0" y="514.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ký RSA, khóa lấy từ AWS</text>
+<rect x="400" y="424" width="220" height="124" rx="10" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="510.0" y="457.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">5. Tải, kiểm, ghi USB</text>
+<text x="510.0" y="476.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#075985" text-anchor="middle" font-weight="normal" dominant-baseline="middle">DTK trên Windows</text>
+<text x="510.0" y="495.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chữ ký, sha256, sha1</text>
+<text x="510.0" y="514.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">DDFlash, DDFlashLCD</text>
+<rect x="44" y="424" width="220" height="124" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="154.0" y="457.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">6. Boot lần đầu</text>
+<text x="154.0" y="476.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#065f46" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trên USB</text>
+<text x="154.0" y="495.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">GRUB, live-boot, persistence</text>
+<text x="154.0" y="514.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd-startup: dpkg -i</text>
+<path d="M266,274.0 L398,274.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="332.0" y="259.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">CMakeLists.txt</text>
+<text x="332.0" y="290.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có version</text>
+<path d="M622,274.0 L754,274.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="688.0" y="245.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ometadefender-drive-</text>
+<text x="688.0" y="259.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">&lt;ver&gt;-Linux.deb</text>
+<path d="M866.0,338 L866.0,422" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="854.0" y="360.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">mdd-pkg.dd/&lt;sector&gt;</text>
+<text x="854.0" y="375.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">sfdisk.json</text>
+<text x="854.0" y="390.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">mdd-pkg.tgz</text>
+<path d="M754,486.0 L622,486.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="688.0" y="457.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd-dd.yml</text>
+<text x="688.0" y="471.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd-dd.tgz</text>
+<text x="688.0" y="502.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">qua CDN</text>
+<path d="M398,486.0 L266,486.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="332.0" y="471.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">USB đã ghi</text>
+<text x="332.0" y="502.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">MBR, NTFS, ESP, ext4</text>
+<path d="M866.0,550 L866.0,588 L154.0,588 L154.0,550" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#head_64748b)"/>
+<text x="500.0" y="604.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd-pkg.yml + mdd-pkg.tgz</text>
+<text x="500.0" y="621.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">drive tự cập nhật, áp dụng ở lần boot sau, không cần ghi lại USB</text>
+<rect x="157.13984375" y="656" width="18" height="16" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="183.1" y="664.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Máy dev</text>
+<rect x="263.86328125" y="656" width="18" height="16" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="289.9" y="664.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">TeamCity agent</text>
+<rect x="413.57734375" y="656" width="18" height="16" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="439.6" y="664.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Container Docker</text>
+<rect x="574.05546875" y="656" width="18" height="16" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.2"/>
+<text x="600.1" y="664.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">DTK trên Windows</text>
+<rect x="740.0539062500001" y="656" width="18" height="16" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="766.1" y="664.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">USB lúc boot</text>
+</svg>

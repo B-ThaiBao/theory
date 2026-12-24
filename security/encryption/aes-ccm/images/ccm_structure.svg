@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img" aria-label="Cấu trúc AES-CCM">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><title>Cấu trúc AES-CCM</title></defs>
+<rect x="0.5" y="0.5" width="1099" height="689" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="550.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Cấu trúc AES-CCM</text>
+<text x="550.0" y="60.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Ví dụ nonce 12 byte, AAD 1 block, payload 2 block: hàng trên là CBC-MAC trên bản rõ, hàng dưới là CTR</text>
+<rect x="32.0" y="94.0" width="176.0" height="36.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="120.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">B<tspan baseline-shift="sub" font-size="9.4">0</tspan> = cờ || N || Q</text>
+<rect x="242.0" y="94.0" width="176.0" height="36.0" rx="8" fill="#ecfeff" stroke="#0e7490" stroke-width="1.6"/>
+<text x="330.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#155e75" text-anchor="middle" font-weight="bold" dominant-baseline="middle">B<tspan baseline-shift="sub" font-size="9.4">1</tspan> = [a] || A || 0</text>
+<rect x="452.0" y="94.0" width="176.0" height="36.0" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.6"/>
+<text x="540.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="middle" font-weight="bold" dominant-baseline="middle">B<tspan baseline-shift="sub" font-size="9.4">2</tspan> = P<tspan baseline-shift="sub" font-size="9.4">1</tspan></text>
+<rect x="662.0" y="94.0" width="176.0" height="36.0" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.6"/>
+<text x="750.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="middle" font-weight="bold" dominant-baseline="middle">B<tspan baseline-shift="sub" font-size="9.4">3</tspan> = P<tspan baseline-shift="sub" font-size="9.4">2</tspan> || 0</text>
+<path d="M120.0,130.0 L120.0,172.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="90.0" y="174.0" width="60.0" height="32.0" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="120.0" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#92400e" text-anchor="middle" font-weight="bold" dominant-baseline="middle">E<tspan baseline-shift="sub" font-size="9.4">K</tspan></text>
+<path d="M330.0,130.0 L330.0,175.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M150.0,190.0 L315.0,190.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="233.5" y="177.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Y<tspan baseline-shift="sub" font-size="8.7">0</tspan></text>
+<circle cx="330.0" cy="190.0" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M321.0,190.0 L339.0,190.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M330.0,181.0 L330.0,199.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M343.0,190.0 L378.0,190.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="380.0" y="174.0" width="60.0" height="32.0" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="410.0" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#92400e" text-anchor="middle" font-weight="bold" dominant-baseline="middle">E<tspan baseline-shift="sub" font-size="9.4">K</tspan></text>
+<path d="M540.0,130.0 L540.0,175.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M440.0,190.0 L525.0,190.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="483.5" y="177.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Y<tspan baseline-shift="sub" font-size="8.7">1</tspan></text>
+<circle cx="540.0" cy="190.0" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M531.0,190.0 L549.0,190.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M540.0,181.0 L540.0,199.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M553.0,190.0 L588.0,190.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="590.0" y="174.0" width="60.0" height="32.0" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="620.0" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#92400e" text-anchor="middle" font-weight="bold" dominant-baseline="middle">E<tspan baseline-shift="sub" font-size="9.4">K</tspan></text>
+<path d="M750.0,130.0 L750.0,175.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M650.0,190.0 L735.0,190.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="693.5" y="177.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Y<tspan baseline-shift="sub" font-size="8.7">2</tspan></text>
+<circle cx="750.0" cy="190.0" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M741.0,190.0 L759.0,190.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M750.0,181.0 L750.0,199.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M763.0,190.0 L798.0,190.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="800.0" y="174.0" width="60.0" height="32.0" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="830.0" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#92400e" text-anchor="middle" font-weight="bold" dominant-baseline="middle">E<tspan baseline-shift="sub" font-size="9.4">K</tspan></text>
+<path d="M860.0,190.0 L908.0,190.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="884.0" y="177.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Y<tspan baseline-shift="sub" font-size="8.7">3</tspan></text>
+<rect x="910.0" y="172.0" width="150.0" height="36.0" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.6"/>
+<text x="985.0" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#9f1239" text-anchor="middle" font-weight="bold" dominant-baseline="middle">T = MSB<tspan baseline-shift="sub" font-size="8.7">8t</tspan>(Y<tspan baseline-shift="sub" font-size="8.7">3</tspan>)</text>
+<text x="40.0" y="240.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">Chuỗi CBC-MAC, IV = 0: Y<tspan baseline-shift="sub" font-size="8.7">i</tspan> = E<tspan baseline-shift="sub" font-size="8.7">K</tspan>(B<tspan baseline-shift="sub" font-size="8.7">i</tspan> ⊕ Y<tspan baseline-shift="sub" font-size="8.7">i-1</tspan>)</text>
+<rect x="458.0" y="282.0" width="164.0" height="36.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="540.0" y="300.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Ctr<tspan baseline-shift="sub" font-size="8.7">1</tspan> = cờ || N || 1</text>
+<path d="M540.0,318.0 L540.0,352.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="510.0" y="354.0" width="60.0" height="32.0" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="540.0" y="370.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#92400e" text-anchor="middle" font-weight="bold" dominant-baseline="middle">E<tspan baseline-shift="sub" font-size="9.4">K</tspan></text>
+<path d="M540.0,386.0 L540.0,435.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="552.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">S<tspan baseline-shift="sub" font-size="8.7">1</tspan></text>
+<circle cx="540.0" cy="450.0" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M531.0,450.0 L549.0,450.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M540.0,441.0 L540.0,459.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M540.0,463.0 L540.0,512.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="668.0" y="282.0" width="164.0" height="36.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="750.0" y="300.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Ctr<tspan baseline-shift="sub" font-size="8.7">2</tspan> = cờ || N || 2</text>
+<path d="M750.0,318.0 L750.0,352.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="720.0" y="354.0" width="60.0" height="32.0" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="750.0" y="370.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#92400e" text-anchor="middle" font-weight="bold" dominant-baseline="middle">E<tspan baseline-shift="sub" font-size="9.4">K</tspan></text>
+<path d="M750.0,386.0 L750.0,435.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="762.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">S<tspan baseline-shift="sub" font-size="8.7">2</tspan></text>
+<circle cx="750.0" cy="450.0" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M741.0,450.0 L759.0,450.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M750.0,441.0 L750.0,459.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M750.0,463.0 L750.0,512.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="860.0" y="282.0" width="150.0" height="36.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="935.0" y="300.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Ctr<tspan baseline-shift="sub" font-size="8.7">0</tspan> = cờ || N || 0</text>
+<path d="M935.0,318.0 L935.0,352.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="905.0" y="354.0" width="60.0" height="32.0" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="935.0" y="370.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#92400e" text-anchor="middle" font-weight="bold" dominant-baseline="middle">E<tspan baseline-shift="sub" font-size="9.4">K</tspan></text>
+<path d="M935.0,386.0 L935.0,435.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="947.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">S<tspan baseline-shift="sub" font-size="8.7">0</tspan></text>
+<circle cx="935.0" cy="450.0" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M926.0,450.0 L944.0,450.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M935.0,441.0 L935.0,459.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M935.0,463.0 L935.0,512.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="425.0" y="435.0" width="60.0" height="30.0" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.6"/>
+<text x="455.0" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="middle" font-weight="bold" dominant-baseline="middle">P<tspan baseline-shift="sub" font-size="9.4">1</tspan></text>
+<path d="M485.0,450.0 L525.0,450.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="635.0" y="435.0" width="60.0" height="30.0" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.6"/>
+<text x="665.0" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="middle" font-weight="bold" dominant-baseline="middle">P<tspan baseline-shift="sub" font-size="9.4">2</tspan></text>
+<path d="M695.0,450.0 L735.0,450.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1040.0,208.0 L1040.0,450.0 L950.0,450.0" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="508.0" y="513.0" width="64.0" height="34.0" rx="8" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="540.0" y="530.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C<tspan baseline-shift="sub" font-size="9.4">1</tspan></text>
+<rect x="718.0" y="513.0" width="64.0" height="34.0" rx="8" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="750.0" y="530.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C<tspan baseline-shift="sub" font-size="9.4">2</tspan></text>
+<rect x="830.0" y="513.0" width="210.0" height="34.0" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.6"/>
+<text x="935.0" y="530.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#9f1239" text-anchor="middle" font-weight="bold" dominant-baseline="middle">U = T ⊕ MSB<tspan baseline-shift="sub" font-size="8.7">8t</tspan>(S<tspan baseline-shift="sub" font-size="8.7">0</tspan>)</text>
+<text x="40.0" y="370.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">CTR: S<tspan baseline-shift="sub" font-size="8.7">i</tspan> = E<tspan baseline-shift="sub" font-size="8.7">K</tspan>(Ctr<tspan baseline-shift="sub" font-size="8.7">i</tspan>)</text>
+<text x="40.0" y="394.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">S<tspan baseline-shift="sub" font-size="8.7">0</tspan> chỉ dùng để che tag</text>
+<text x="740.0" y="590.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đầu ra C<tspan baseline-shift="sub" font-size="9.4">1</tspan> || C<tspan baseline-shift="sub" font-size="9.4">2</tspan> || U, dài p + t byte</text>
+<rect x="223.8" y="641.0" width="18" height="18" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="249.8" y="650.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">B0</text>
+<rect x="298.6" y="641.0" width="18" height="18" rx="4" fill="#ecfeff" stroke="#0e7490" stroke-width="1.6"/>
+<text x="324.6" y="650.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">AAD</text>
+<rect x="380.8" y="641.0" width="18" height="18" rx="4" fill="#ecfdf5" stroke="#047857" stroke-width="1.6"/>
+<text x="406.8" y="650.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bản rõ</text>
+<rect x="485.2" y="641.0" width="18" height="18" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="511.2" y="650.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">counter block</text>
+<rect x="641.4" y="641.0" width="18" height="18" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="667.4" y="650.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">AES</text>
+<rect x="723.6" y="641.0" width="18" height="18" rx="4" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="749.6" y="650.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bản mã</text>
+<rect x="828.0" y="641.0" width="18" height="18" rx="4" fill="#fff1f2" stroke="#be123c" stroke-width="1.6"/>
+<text x="854.0" y="650.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">tag</text>
+</svg>

@@ -1,0 +1,557 @@
+# Quy ước viết note trong ~/Projects/theory
+
+File này là hợp đồng định dạng cho mọi note trong repo. Ba note tham chiếu - viết đúng khuôn này:
+
+- `security/rsa/public-key/public-key.md`
+- `security/rsa/private-key/private-key.md`
+- `network/application/tls/certificate/certificate.md`
+
+## 1. Chất lượng nội dung
+
+> **Note viết để kỹ sư đọc xong hiểu và dùng đúng, không phải để chứng minh đã tra cứu nhiều.** Câu nào không giúp người đọc hiểu hay làm đúng một việc thì bỏ. Định dạng đúng mà dài dòng, lạc đề vẫn là note hỏng.
+
+Chuẩn về giọng văn: ba note tham chiếu ở trên, cùng `multithread/process/process.md` và `multithread/thread/thread.md`.
+
+### 1.1. Đúng trọng tâm
+
+- Mỗi note chỉ trả lời câu hỏi của chủ đề của nó. Kiến thức thuộc chủ đề khác chỉ viết một hai câu, đủ để hiểu đoạn đang đọc, rồi link sang note của chủ đề đó. Chưa có note thì ghi nơi sẽ viết, ví dụ futex ở `multithread/futex/`.
+- Tách note theo chủ đề, không theo độ dài. Khái niệm nào có cơ chế riêng thì có note riêng, kể cả khi nó chỉ dùng để giải thích một note khác. Ví dụ cache coherence là chủ đề riêng, không viết trong note atomic: note atomic chỉ nói một hai câu về nó rồi link sang.
+- Note về một giao thức, một định dạng hay một thuật toán phải đi tới mức người đọc tự cài lại hoặc tự debug được nó (mục 1.6). Phần dùng được (khi nào dùng, dùng thế nào, sai lầm thường gặp) vẫn phải có, nhưng không thay cho phần cơ chế. Đi vào RFC, code thư viện hay kernel ở chỗ quy tắc được định nghĩa, và link tới đúng dòng đó.
+- Một mục nói về một chủ đề, và tên mục là tên chủ đề đó (mục 1.5). Chỉ chia mục con khi mục cha thật sự có nhiều ý.
+- Ca thực tế: 3-6 ca, mỗi ca dạy một điều, viết trong một hai câu. Không kể lại lịch sử ticket, commit hay review. Commit và số dòng nằm trong link, không nằm trong câu.
+- Không ghi quá trình làm note: "đã kiểm tra lại", "theo verifier", "số dòng tính tại commit ...".
+
+### 1.2. Văn phong
+
+| Nên | Không nên |
+|---|---|
+| Câu ngắn, mỗi câu một ý | Một câu nối ba bốn mệnh đề bằng `;` và `:` |
+| Nói kết luận trước, bằng chứng sau | Dẫn dắt dài rồi mới tới ý chính |
+| Giữ thuật ngữ tiếng Anh kỹ sư Việt vẫn nói: lock, unlock, critical section, deadlock, race condition | Dịch từng chữ ra từ lạ: "nhả khóa", "trao tay", "chen ngang" |
+| Từ ngữ trung tính, chính xác: "mutex bị giữ mãi", "LCD bị treo" | Khẩu ngữ, nhấn nhá: "khóa đóng mãi", "mở thật", "LCD đứng hình" |
+| Thuật ngữ dịch thì mở ngoặc tiếng Anh ở lần đầu: "loại trừ lẫn nhau (mutual exclusion)" | Bảng hay danh sách thuật ngữ riêng ở đầu note |
+| Ô bảng là một cụm từ hoặc một câu ngắn | Ô bảng là cả đoạn văn |
+| Trích code chỉ những dòng làm nên ý, khoảng 15 dòng trở xuống | Trích cả hàm kèm comment dài |
+
+Ví dụ sửa câu, lấy từ bản cũ của `multithread/mutex/types/normal/normal.md`:
+
+| Viết lạ, dài | Viết lại |
+|---|---|
+| "ở đây là loại mutex mà `std::mutex` thật sự là trên Linux" | "`std::mutex` trên Linux là mutex thường" |
+| "đặt kiểu qua thuộc tính mutex chỉ thêm một cờ không đổi đường đi" | "Đặt kiểu `NORMAL` qua attribute không đổi cách lock và unlock" |
+| "Unlock không trao tay khóa cho thread đang chờ" | "Unlock không chuyển mutex cho thread đang chờ (không có *handoff*)" |
+
+### 1.3. Con số để tự kiểm
+
+`check.sh` (mục 10) đo hai chỉ số văn phong dưới đây. Các note chuẩn ở trên đều nằm trong giới hạn; bản cũ của các note `multithread/mutex/types/` thì vượt cả hai.
+
+| Chỉ số | Note chuẩn | Giới hạn | `mutex/types/` bản cũ |
+|---|---:|---:|---:|
+| Số từ trung bình một câu | 13.8-17.2 | 18 | 19.9-23.3 |
+| Số câu dài quá 40 từ | 0-5 | 5 | 14-32 |
+
+Độ dài note không có giới hạn. Note dài vì chủ đề cần thì giữ nguyên. Note ôm hai chủ đề thì tách ra, dù ngắn (mục 1.1). `check.sh` vẫn in số từ văn xuôi, nhưng chỉ để tham khảo. Đạt hai con số chưa đủ: trước khi coi là xong, đọc lại như một kỹ sư lần đầu gặp chủ đề, xem mỗi mục có trả lời đúng câu hỏi ở tiêu đề không, và có câu nào phải đọc hai lần mới hiểu không. Sau đó note phải qua review bằng agent (mục 11).
+
+### 1.4. Thông tin máy cá nhân
+
+Note được đưa lên cloud. Không ghi gì làm lộ máy cá nhân của người viết.
+
+| Không ghi | Thay bằng |
+|---|---|
+| Tên user, đường dẫn home (`/home/<user>/...`), hostname, IP | Đổi lệnh để output không in ra (`addr2line -s`, `ls -n`), rồi chạy lại. Không sửa tay output |
+| Thông số không cần cho kết quả: dung lượng RAM, số process đang chạy, app đang mở | Câu tổng quát: "một máy thường có vài chục GiB RAM nhưng chạy hàng trăm process" |
+| "trên máy này", "máy bạn", "máy của mình" | "trên máy đo", hoặc nói theo cấu hình: "giá trị mặc định là ..." |
+
+Môi trường đo ghi ở blockquote đầu note, và chỉ gồm những gì cần để tái hiện số đo: OS, kernel, phiên bản thư viện và compiler, kiến trúc, số CPU hay loại CPU khi kết quả phụ thuộc vào nó. `check.sh` (mục 10) bắt tên user hiện tại và các cụm "trên máy này", "máy bạn", "máy của mình".
+
+### 1.5. Đặt tên note và tên mục
+
+Tên note và tên mục viết như mục lục của một cuốn sách kỹ thuật: gọi tên chủ đề, không đặt câu hỏi, không kèm câu dẫn.
+
+- **Tên note** (`#`) là tên chủ đề. Viết tắt thì mở ngoặc tên đầy đủ, tên tiếng Việt thì mở ngoặc tên tiếng Anh: `# IPC (Inter-Process Communication)`, `# cgroup (Control Groups)`, `# Mutex thường (normal mutex)`.
+- **Tên mục** (`##`, `###`) là cụm danh từ ngắn, thường không quá 6 từ: `## 3. Pipe`, `## 7. So sánh hiệu năng`, `## 8. IPC trong MDD`.
+- Không câu hỏi, không dấu hai chấm hay gạch dài kèm câu dẫn hoặc kết luận. Kết luận nằm ở câu đầu tiên của mục.
+- Tên mục không phải một câu nhận định, kể cả khi không có dấu câu: `### 8.1. Dấu ngoặc nhọn đặt sai chỗ` nên là `### 8.1. Lỗi đặt sai dấu ngoặc`.
+- Giữ nguyên bốn tên mục khung: Ý chính cần nắm, Sai lầm thường gặp, Tóm tắt nhanh (cheat sheet), Nguồn tham khảo.
+
+| Không nên | Nên |
+|---|---|
+| `# IPC: các process nói chuyện với nhau thế nào?` | `# IPC (Inter-Process Communication)` |
+| `# Trie — cây tiền tố và cách MetaDefender Drive dùng nó` | `# Trie (prefix tree)` |
+| `## 2. Spinlock là gì?` | `## 2. Định nghĩa` |
+| `## 3. Pipe hoạt động thế nào?` | `## 3. Pipe` |
+| `## 2. Sinh khóa: phần đắt nhất là tìm số nguyên tố` | `## 2. Sinh khóa` |
+| `### 8.2. WebSocket port 8081: một server, nhiều client` | `### 8.2. WebSocket hub trên port 8081` |
+
+Note có mục lục dẫn link tới tiêu đề (`](#1-pipe)`) thì đổi tên mục xong phải sửa lại anchor theo cách GitHub sinh: chữ thường, bỏ dấu câu, khoảng trắng thành `-`. `check.sh` (mục 10) báo tên note và tên mục có dấu `?`, dấu hai chấm, gạch dài, hay các cụm hỏi như "là gì", "thế nào", "vì sao". Dấu hai chấm nằm trong code (`std::mutex`) không bị tính. Anchor nào không khớp tên mục cũng bị báo (`DANGLING ANCHOR`).
+
+### 1.6. Độ sâu
+
+> **Note về một giao thức, một định dạng hay một thuật toán phải đủ để người đọc tự cài lại hoặc tự debug được nó.** Biết tên các thành phần và kết quả cuối là chưa đủ. Note chỉ có bảng liệt kê và số đo đầu cuối là note hời hợt, dù định dạng đúng hết.
+
+| Hời hợt | Chuyên sâu |
+|---|---|
+| Bảng liệt kê các thông điệp, mỗi thông điệp một dòng mô tả | Mỗi thông điệp có mục hay note riêng: byte thật từ lab, ranh giới và độ dài từng trường, bên nhận kiểm gì ở từng trường |
+| "Server chọn cipher suite" | Quy tắc chọn chính xác theo RFC hay source, rồi lab đổi đúng một đầu vào và thấy lựa chọn đổi theo |
+| "Finished là HMAC trên transcript" | Chương trình tự tính lại HMAC từ capture và key log, ra đúng các byte trên dây |
+| "Sửa một byte là handshake hỏng" | Lab sửa đúng một byte trên đường, in alert nhận được, và giải thích vì sao là alert đó |
+| "Mất thêm 20 ms" | Trạng thái bên trong gây ra con số: biến, timer, quy tắc trong source, kèm link tới dòng |
+
+Yêu cầu cụ thể:
+
+- **Cấu trúc trên dây.** Mỗi thông điệp, header, record hay extension mà note nhắc tới đều được in ra từ lab, dạng hex dump có chú thích hoặc khung chi tiết Wireshark. Kèm bảng các trường: offset, độ dài, giá trị, ý nghĩa, bên nhận kiểm gì. Cấu trúc thuộc note khác thì link tới đúng mục có byte của nó.
+- **Quy tắc quyết định.** Mỗi lựa chọn, thương lượng hay bước kiểm được viết thành quy tắc chính xác, trích từ RFC hay source có link tới dòng. Mỗi quy tắc có lab đổi một đầu vào để thấy cả nhánh thành công lẫn nhánh lỗi, với mã lỗi hay alert thật.
+- **Tính lại độc lập.** Hash, MAC, chữ ký, khóa hay checksum được một chương trình riêng tính lại từ dữ liệu bắt được, hay từ vector của RFC, rồi so với giá trị thật.
+- **Trạng thái bên trong.** Cơ chế có trạng thái, như state machine, timer, bộ đệm hay cửa sổ, thì chỉ ra trạng thái đó và cách nó đổi. Lab đọc trạng thái trực tiếp (`TCP_INFO`, `-trace`, log của chương trình), không chỉ đo kết quả cuối.
+- **Giải thích mọi con số.** Độ dài, thời gian hay mã lỗi lạ trong output đều được giải thích bằng spec hoặc source. Giả thuyết được kiểm bằng lab trước khi viết.
+- **Ca lỗi.** Mỗi bước kiểm của bên nhận có ít nhất một ca lỗi được chạy thật.
+
+Trước khi coi note là xong, hỏi lại với từng mục: đọc xong mục này, một kỹ sư có tự viết được bộ parse hay bộ kiểm cho phần này không, và có giải thích được từng dòng output của lab không. Còn chỗ trả lời không thì mục đó còn hời hợt.
+
+## 2. Chọn định dạng
+
+> **Không phải code hay script → dùng LaTeX. Là code/script → dùng code block, nhưng comment viết tiếng Anh.**
+
+Bảng quyết định:
+
+| Nội dung | Dùng |
+|---|---|
+| Công thức, đồng dư, tổng sigma, độ phức tạp | LaTeX `$…$` / `$$…$$` |
+| Định nghĩa hình thức (ASN.1 `Certificate ::= SEQUENCE {…}`), layout byte, phép gán thuật toán | LaTeX `aligned` với `\texttt{}` |
+| Số liệu đo được, output công cụ dạng cột, danh sách bước, so sánh | **bảng markdown** |
+| Sơ đồ luồng, cây, kiến trúc, pipeline | **hình SVG tự vẽ** trong `images/` (mục 5) |
+| Lệnh shell thật, code C++ thật | code block ` ```bash `, ` ```cpp ` - comment **tiếng Anh** |
+| Tên biến, hex, tên hàm API, tag DER, đường dẫn | backtick inline |
+
+**Không dùng khối ```` ```text ````.** Sau khi áp quy ước này, cả ba note tham chiếu đều còn `0` khối `text` - chỉ còn `bash` / `cpp` / `c` (lệnh và code thật) và `mermaid`. Từ nay mermaid cũng được thay bằng hình SVG (mục 5).
+
+Nếu thấy mình đang định viết ` ```text `, hỏi lại: đây là công thức (→ LaTeX), dữ liệu dạng cột (→ bảng), hay sơ đồ (→ hình SVG, mục 5)?
+
+## 3. LaTeX
+
+Render bằng KaTeX (VS Code preview có sẵn từ 1.55; GitHub hỗ trợ từ 2022).
+
+### 3.1. Tiếng Việt trong `\text{}`
+
+KaTeX **throw parse error**, không phải warning - công thức sẽ hiện ô đỏ:
+
+```
+\text{số mũ}  ->  KaTeX parse error: Expected '}', got 'ố'
+```
+
+Nhãn bên trong công thức phải ASCII/English: `\text{public}`, `\text{private}`, `\text{sign}`, `\text{verify}`, `\text{square}`. Tiếng Việt đặt ở văn xuôi quanh công thức. Cũng tránh `✗` `✓` và mọi ký hiệu ngoài ASCII trong `\text{}`.
+
+### 3.2. Bẫy cú pháp đã gặp
+
+| Sai | Đúng | Vì sao |
+|---|---|---|
+| `x'^{e}` | `{x'}^{e}` | double superscript - lỗi ở mọi engine LaTeX |
+| `\begin{array}{\|c\|c\|}` + `\hline` | `\begin{array}{c\|c\|c}` | khung ngoài và `\hline` fail trên KaTeX cũ |
+| `\operatorname{lcm}` | `\mathrm{lcm}` | portable hơn |
+| `\\[2pt]` | `\\` | `Invalid unit: 'pt'` trên bản cũ |
+| `\overset{?}{=}` | `=` | không cần thiết, và fail trên bản cũ |
+
+`\underbrace`, `\ldots`, `\blacksquare` cần KaTeX ≥ 0.10 - GitHub và VS Code đều 0.16 nên dùng được.
+
+`\texttt{OID rsaEncryption}` **giữ được khoảng trắng** trong math mode, không cần `\ ` thủ công.
+
+Ký hiệu an toàn, dùng thoải mái: `λ φ · × − ‖ ⟸ ⟹ ≡ ≈ ∑ √ ∣`.
+
+### 3.3. Superscript
+
+Trong công thức thì dùng LaTeX (`2^{16}`, `O(k^{2})`). Trong **văn xuôi** thì superscript Unicode (`2¹⁶`) render tốt vì dùng font thường - nhưng không bao giờ đặt trong code block.
+
+## 4. Code block
+
+Chỉ dùng cho **lệnh hoặc code thật sự chạy được**. Ba yêu cầu:
+
+1. Có language tag: ` ```bash `, ` ```cpp `, ` ```c `, ` ```python `. Không để trống.
+2. Comment **tiếng Anh**.
+3. Nội dung **thuần ASCII**.
+
+Về (3): font monospace thiếu các dải sau, nên tiếng Việt trong code block render sai glyph và sai bề rộng:
+
+| Dải | Ví dụ |
+|---|---|
+| U+1E00-U+1EFF | `ố ử ạ ầ ệ ị ợ ẽ` |
+| U+0102/0103, U+0110/0111, U+01A0/01A1, U+01AF/01B0 | `Ăă Đđ Ơơ Ưư` |
+| U+2500-U+257F | `│ ▼ ┐ ─ ▶ └` |
+| Superscript, số khoanh | `⁵¹¹ ⁻¹ ² ① ④` |
+
+> **Đừng "chữa" bằng cách bỏ dấu** (`chu ky cua CA len tbsCertificate`). Nó còn xấu hơn. Đưa nội dung đó ra khỏi code block: sang bảng, sang LaTeX, hoặc sang văn xuôi.
+
+Latin-1 (`á à ê ô ù`) thì hầu hết font có, nhưng quy tắc "code block thuần ASCII" đơn giản hơn danh sách ngoại lệ.
+
+### 4.1. Chương trình đo
+
+Chương trình dùng để lấy số đo nằm ngay trong note, không nằm trong file `code/*.cpp` riêng. Mỗi chương trình là hai khối bấm để mở, đặt ngay sau câu giới thiệu nó:
+
+- Khối **Code** chứa cả chương trình, trong ` ```cpp `.
+- Khối **Output** chứa lệnh build và lệnh chạy, rồi tới các dòng output, mỗi dòng mở đầu bằng `# -> `, trong ` ```bash `.
+
+Các file dùng chung một Output, như chương trình, script chạy vòng và script tổng hợp, thì không cần tách thành nhiều cặp. Nên để mỗi file một khối Code với language tag của file, nhãn kèm tên file như `Code (wa.cpp)`, `Code (sum.py)`, xếp theo thứ tự dùng. Sau đó là một khối Output chung. Khi chỉ có một file thì nhãn vẫn là `Code`.
+
+````html
+<details>
+<summary>Code</summary>
+
+```cpp
+// What the program shows. Build and run:
+//   g++ -std=c++17 -O2 -Wall -Wextra -pthread demo.cpp -o /tmp/demo && /tmp/demo
+```
+
+</details>
+
+<details>
+<summary>Output</summary>
+
+```bash
+g++ -std=c++17 -O2 -Wall -Wextra -pthread demo.cpp -o /tmp/demo && /tmp/demo
+# -> real output, one line per line
+```
+
+</details>
+````
+
+| Nên | Không nên |
+|---|---|
+| Nhãn `Code` và `Output`; nhiều file dùng chung một Output thì `Code (tên file)` | Gộp nhiều file vào một khối Code |
+| Câu dẫn nói chương trình làm gì: "Chương trình dưới đây cho bốn thread..." | Câu dẫn mở đầu bằng tên file |
+| Một dòng trống sau dòng `<summary>` và trước `</details>`, fence sát lề trái | Thiếu dòng trống: markdown bên trong khối không được render |
+| Cả hai khối để đóng | `<details open>` |
+| Lệnh build dùng file ở thư mục hiện tại: `demo.cpp` | Đường dẫn tới file không tồn tại: `code/demo.cpp` |
+
+- Tên file chỉ xuất hiện trong lệnh build, lệnh chạy, comment đầu chương trình và nhãn `Code (tên file)`.
+- Output là output thật. Output lộ đường dẫn hay tên user thì đổi lệnh, không sửa tay (mục 1.4). Ví dụ ThreadSanitizer in đường dẫn tuyệt đối khi compile `demo.cpp`, nhưng in đường dẫn tương đối khi compile `./demo.cpp`. objdump in đường dẫn của file `.o`, nên để file `.o` ở thư mục hiện tại.
+- Quy tắc trích code khoảng 15 dòng ở mục 1.2 áp dụng cho code hiện sẵn trong note. Khối Code thì chứa cả chương trình.
+- Code sản phẩm chép về để link theo số dòng vẫn là file riêng, trong `code/mdd/` và `code/dtk/` (mục 8).
+- Preview của VS Code không chừa khoảng trống sau `<details>`. `.vscode/markdown-preview.css` thêm khoảng trống đó, và không đổi kiểu hiển thị của khối.
+
+## 5. Hình vẽ SVG
+
+> **Không dùng mermaid.** Mermaid tự xếp bố cục nên hình rối, chữ dễ chồng lên nhau, và màu sắc mỗi note một kiểu. Mọi sơ đồ là một file SVG vẽ có chủ ý, đặt trong thư mục `images/` cạnh note.
+
+Cách đặt và nhúng:
+
+- File nằm ở `<chủ đề>/images/<tên>.svg`, tên snake_case ngắn, ví dụ `images/bounded_queue.svg`.
+- Hình luôn căn giữa. Nhúng bằng HTML, không bằng `![...](...)` vì cú pháp markdown để hình lệch trái. GitHub bỏ thuộc tính `style`, nên dùng `align`:
+
+  ```html
+  <p align="center">
+    <img src="images/bounded_queue.svg" alt="Mô tả hình bằng tiếng Việt">
+  </p>
+  ```
+
+- Câu ngay trước hình nói hình cho thấy gì.
+- SVG thuần: không script, không `<foreignObject>`, không font hay ảnh tải từ ngoài. Nhờ vậy GitHub, VS Code và trình xem khác hiển thị giống nhau.
+
+Phong cách chung, theo `memory/virtual_memory/images/layout.svg` và `multithread/producer-consumer/images/`:
+
+| Thành phần | Quy ước |
+|---|---|
+| Khung | Nền trắng, bo góc 14, viền `#e2e8f0`. Nền trắng giữ hình đọc được cả khi trang ở dark mode |
+| Font | `Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif`. Tên hàm, biến, đường dẫn dùng font monospace |
+| Tiêu đề | 21 px, đậm, màu `#0f172a`, căn giữa. Dưới đó một dòng phụ đề 13 px màu `#64748b` |
+| Màu | Chữ và viền dùng bảng slate (`#0f172a`, `#334155`, `#64748b`, `#cbd5e1`). Khối dùng màu pastel nhạt, mỗi vai trò một màu, giữ nguyên trong cả note |
+| Mũi tên | Nét 2 px, đầu mũi tên đặc. Nhãn trên mũi tên ngắn, không đè lên khối hay nhãn khác |
+| Chú thích | Hình dùng từ ba màu trở lên thì có một hàng chú thích (legend) ở đáy |
+| Chữ trong hình | Tiếng Việt có dấu, câu ngắn, không tràn khung |
+
+Trước khi dùng, render SVG ra PNG rồi nhìn tận mắt:
+
+```bash
+google-chrome --headless=new --hide-scrollbars --screenshot=/tmp/x.png --window-size=1000,800 "file://$PWD/images/x.svg"
+```
+
+Chữ chồng nhau, chữ tràn khung hay mũi tên cắt qua nhãn là phải sửa. `check.sh` (mục 10) báo khối mermaid còn sót và hình nhúng bằng `![...](...)`, và kiểm mỗi SVG được nhúng là XML hợp lệ, không có script hay tài nguyên ngoài. Note cũ còn mermaid thì đổi sang SVG khi sửa tới.
+
+## 6. Bảng markdown
+
+Là công cụ mặc định cho dữ liệu dạng cột - không cần canh cột thủ công, render bằng font thường nên tiếng Việt hiển thị đúng.
+
+- **Bảng luôn căn giữa trang.** Bọc bảng trong `<div align="center">` và `</div>`, mỗi thẻ nằm trên một dòng riêng, cách bảng đúng một dòng trống. Thiếu dòng trống thì bảng bên trong không được render. GitHub bỏ thuộc tính `style`, nên dùng `align`, giống cách căn giữa hình ở mục 5.
+- **Mọi cột ghi rõ căn lề.** `align="center"` làm cả chữ trong ô căn giữa theo, nên cột chữ ghi `|:---|` để chữ căn trái. Cột số ghi `|---:|`. Cột đánh giá ghi `|:---:|`.
+- Tiêu đề bảng: **viết hoa chữ đầu** (`| Bước | Công thức |`). Data row thì theo nội dung thật (tên field DER giữ nguyên chữ thường).
+
+```html
+<div align="center">
+
+| Name | Size (KiB) |
+|:---|---:|
+| `[heap]` | 132 |
+
+</div>
+```
+
+## 7. Cấu trúc note
+
+```
+# <Tiêu đề>
+
+> Blockquote mở đầu: note này đọc sau cái gì, và điều đáng ngạc nhiên nhất
+> của chủ đề. Có link tương đối tới note tiền đề.
+
+## 1. Ý chính cần nắm
+   - một blockquote nhấn ý cốt lõi
+   - 3 bullet: **Là gì** / **Để làm gì** / **Vì sao ...**
+## 2. …
+   ### 2.1. …   (khi mục cần chia nhỏ)
+## N-2. Sai lầm thường gặp
+## N-1. Tóm tắt nhanh (cheat sheet)
+## N. Nguồn tham khảo
+```
+
+Quy ước khác:
+
+- **Note kết thúc ở mục "Nguồn tham khảo".** Không thêm mục "Đọc tiếp" hay danh sách note liên quan ở cuối. Note nào liên quan thì link ngay trong câu đang cần tới nó.
+- **Không dùng đường kẻ ngang** (horizontal rule) ở bất kỳ đâu trong note: `---`, `***`, `___` hay `<hr>`. Tiêu đề mục đã đủ để tách các phần. Đường kẻ dưới heading `#` và `##` do CSS của preview vẽ, không nằm trong note. Preview VS Code của repo này tắt nó bằng `.vscode/markdown-preview.css`, khai báo trong setting `markdown.styles`.
+- **Chỉ dùng dấu gạch thường `-` (U+002D).** Không dùng em-dash (U+2014) và en-dash (U+2013) ở bất kỳ đâu - kể cả trong khoảng giá trị (`U+1E00-U+1EFF`) hay tên ghép (`Miller-Rabin`, `Desmedt-Odlyzko`).
+- Đúng **một** dòng trống giữa các khối.
+- Blockquote `>` dùng để nhấn ý quan trọng hoặc cảnh báo, rải khắp note.
+- Mục "Nguồn tham khảo" phải có link thật tới RFC / paper gốc.
+- Số đo phải là **số đo thật**, chạy lệnh lấy ra, không phỏng đoán.
+- Tham chiếu chéo dạng "mục N", "bước N" phải khớp với số thật.
+- **Thuật ngữ dịch sang tiếng Việt thì mở ngoặc tiếng Anh ngay ở lần đầu xuất hiện**, ví dụ "loại trừ lẫn nhau (mutual exclusion)". Không làm bảng hay danh sách thuật ngữ riêng ("Thuật ngữ dùng trong note này"). Đừng tự bịa từ tiếng Việt cho khái niệm đã có tên chuẩn: viết *cross-signed root*, không viết "root trung gian".
+
+## 8. Cấu trúc thư mục
+
+```
+<chủ đề>/
+  <chủ đề>.md          note chính, kể cả các chương trình đo (mục 4.1)
+  script/*.sh          công cụ chạy được, đối xứng nhau nếu có cặp (sign/verify)
+  example/             dữ liệu mẫu, khóa test
+  code/*.hpp           chỉ khi tự cài có giá trị dạy học (xem hash/)
+  code/mdd/, code/dtk/ code sản phẩm chép nguyên file, để note link theo số dòng
+  images/*.svg         hình vẽ của note (mục 5)
+```
+
+`security/rsa/*` dùng `script/` thay `code/` vì kết luận ở đó là *"dùng openssl"* - thứ đáng lưu là dòng lệnh, không phải bản tự cài.
+
+## 9. Ngôn ngữ
+
+| File | Ngôn ngữ |
+|---|---|
+| `*.md` | tiếng Việt |
+| `script/*.sh`, `code/*.hpp` | **tiếng Anh toàn bộ** - comment, `--help`, thông báo lỗi, chuỗi output |
+| Comment trong code block của note | tiếng Anh |
+| Nhãn trong LaTeX `\text{}` | tiếng Anh / ASCII |
+| Chữ trong hình SVG | tiếng Việt có dấu |
+
+## 10. Kiểm tra bằng `check.sh`
+
+Chạy script này trên note vừa viết. Nó kiểm: khối `text` còn sót, ký tự lỗi font trong code block, tiêu đề bảng viết thường, đường kẻ ngang (`---`, `***`, `___`, `<hr>`), em/en-dash, hai chỉ số văn phong ở mục 1.3 (kèm số từ văn xuôi để tham khảo), các từ lạ đã gặp, bảng thuật ngữ riêng, thông tin máy cá nhân ở mục 1.4, khối mermaid còn sót và file SVG không hợp lệ (mục 5), bảng chưa căn giữa hoặc cột chưa ghi căn lề (mục 6), mục nằm sau "Nguồn tham khảo" (mục 7), tên note và tên mục sai kiểu (mục 1.5), link tương đối hoặc anchor `#...` bị gãy, và mọi công thức LaTeX qua parser KaTeX thật.
+
+Bản chạy được nằm ở [`.tools/check.sh`](.tools/check.sh), dùng KaTeX bundle đã đặt sẵn tại `.tools/katex.min.js`:
+
+```bash
+~/Projects/theory/.tools/check.sh security/rsa/public-key/public-key.md
+```
+
+Mã nguồn chỉ nằm ở `.tools/check.sh`, không chép vào đây. Muốn thêm hay sửa một kiểm tra thì sửa thẳng file đó. Agent chỉ cần chạy script, không cần đọc mã nguồn.
+
+Điểm cuối cùng và quan trọng nhất về định dạng: **canh cột ASCII bằng mắt là vô ích.** Nếu vẫn phải vẽ sơ đồ ASCII thì sinh dòng bằng script (`ljust` tới cột cố định) rồi in ra kèm thước cột để kiểm, đừng đếm khoảng trắng bằng tay. Nhưng ưu tiên trước là dùng hình SVG (mục 5) hoặc bảng để không phải canh gì cả.
+
+## 11. Review bằng agent
+
+> **Note chỉ xong khi đã qua một vòng review của các agent độc lập, và mọi finding phải sửa đã được sửa hay bác kèm lý do.** `check.sh` chỉ bắt lỗi hình thức. Note qua `check.sh` vẫn có thể sai, thiếu bằng chứng, khó hiểu hay hời hợt. Người viết tự đọc lại thì dễ bỏ sót, vì đã biết sẵn mình muốn nói gì.
+
+Review chạy sau khi note qua `check.sh` (mục 10), cho note mới và cho mọi lần thêm hay viết lại nội dung của note cũ. Số agent tùy độ lớn của thay đổi (mục 11.2). Các tiêu chí ở mục 11.1 cũng là yêu cầu khi viết. Đọc chúng trước khi viết, để không phải đo lại hay viết lại sau review.
+
+### 11.1. Năm tiêu chí
+
+Năm tiêu chí dưới đây là chuẩn chung cho mọi note, dù review do một hay ba agent làm (mục 11.2).
+
+| Tiêu chí | Câu hỏi agent phải trả lời |
+|---|---|
+| Thỏa mãn | Note có làm đủ điều người dùng yêu cầu, và đúng mọi quy ước trong `.rules` không? |
+| Minh bạch | Mọi khẳng định và con số có kiểm được ngay từ note, và note có chặt chẽ như một báo cáo khoa học không? |
+| Rõ ràng | Mỗi câu có hiểu đúng ngay lần đọc đầu, và chỉ hiểu được theo một cách không? |
+| Chuyên sâu | Đọc xong, kỹ sư có hiểu tới cơ chế, đủ để tự cài lại hay tự debug không? |
+| Dễ hiểu | Kỹ sư lần đầu gặp chủ đề có đọc một mạch từ đầu tới cuối mà không bị hẫng không? |
+
+**Thỏa mãn.** Note làm đủ điều được yêu cầu, theo đúng `.rules`.
+
+- Đối chiếu từng ý trong yêu cầu gốc với note. Ý nào chưa có chỗ trả lời là thiếu. Phần lạc ra ngoài chủ đề cũng phải báo (mục 1.1).
+- Kiểm phần quy ước mà `check.sh` không bắt được: một note một chủ đề (mục 1.1), tên note và tên mục (mục 1.5), chọn định dạng (mục 2), khối Code và Output (mục 4.1), cấu trúc note (mục 7), thông tin máy cá nhân (mục 1.4), dấu vết quá trình làm note (mục 1.1).
+- Render từng hình SVG ra PNG bằng lệnh ở mục 5, rồi xem: chữ chồng nhau, chữ tràn khung, mũi tên cắt qua nhãn.
+
+**Minh bạch.** Note chặt chẽ như một báo cáo khoa học: người đọc kiểm được mọi điều note khẳng định, biết mỗi số đo lấy bằng cách nào, và tự chạy lại được mọi lab.
+
+Về bằng chứng:
+
+- Mở từng link tới RFC hay source, đọc đúng dòng được link, rồi đối chiếu với câu chứa link. Link không gãy nhưng dòng đó không nói điều câu văn nói thì vẫn là lỗi. `check.sh` chỉ kiểm link tương đối và anchor có tồn tại.
+- Với từng số đo nhắc trong văn xuôi, tìm dòng Output chứa nó. Số tính ra từ output thì phép tính phải có trong note. Hằng số lấy từ spec thì phải có link tới spec.
+- Đối chiếu Output với Code: chuỗi in ra, tên file trong lệnh build. Nghi ngờ thì build và chạy lại chính lab trong note, rồi so dạng output và bậc độ lớn của số đo, không so từng chữ số. Không tự viết lab mới. Con số đáng ngờ mà lab trong note không kiểm được thì báo finding, ghi rõ vì sao nghi ngờ.
+- Báo khẳng định về hành vi không có lab hay nguồn đi kèm, như "sửa một byte là handshake hỏng". Mục 1.6 đòi giả thuyết được kiểm bằng lab trước khi viết.
+
+Về phương pháp và kết quả:
+
+- Mỗi lab nói rõ đo cái gì, đo bằng công cụ hay API nào, và trong điều kiện nào. Kỹ sư khác chỉ cần note và repo là chạy lại được.
+- Số đo dao động giữa các lần chạy, như thời gian, throughput hay độ trễ, thì chạy ít nhất 5 lần, rồi ghi số lần chạy, trung vị (median) và khoảng min-max. Kết quả không tất định, như race condition, thì ghi số lần chạy và số lần ra mỗi kết quả. Bỏ lần chạy nào thì nói lý do.
+- Người đọc phân biệt được đâu là số liệu đo, đâu là điều trích từ spec hay source, đâu là suy luận của người viết. Không viết suy luận như thể đó là kết quả đo.
+- Kết luận nói rõ phạm vi đúng: phiên bản, cấu hình, môi trường đo (mục 1.4), và những gì chưa kiểm.
+- Khẳng định tuyệt đối về hành vi, như "luôn" hay "không bao giờ", chỉ dùng khi spec hay source bảo đảm, và có link. Không dùng từ cường điệu hay cảm tính như "cực kỳ", "tuyệt vời".
+
+Về hình thức:
+
+- Mọi số đo có đơn vị, ghi ở tiêu đề cột hay ngay sau số. Các số đặt cạnh nhau để so sánh thì dùng cùng đơn vị. Bội của 1024 ghi KiB, MiB, không ghi KB, MB để khỏi lẫn với bội của 1000. Biểu đồ ghi tên và đơn vị trên mỗi trục.
+- Số chữ số khớp với độ chính xác của phép đo: dao động cỡ 1 ms thì không ghi `12.3456 ms`.
+- Ký hiệu trong công thức được định nghĩa ngay ở lần đầu xuất hiện, như "$n$ là modulus".
+- Trích dẫn trong câu chỉ tới đúng phần được dùng: "RFC 8446 mục 4.4.2", không chỉ "RFC 8446". Link tới dòng code ở repo khác dùng commit hay tag cố định, không dùng branch như `master` hay `HEAD`, vì số dòng trên branch sẽ trôi. Tài liệu của phần mềm trích đúng phiên bản dùng trong lab, như man page OpenSSL 3.0 khi lab chạy OpenSSL 3.0.2.
+- Mỗi mục trong "Nguồn tham khảo" ghi tác giả hay tổ chức, tên tài liệu in nghiêng, năm, phần được dùng và link, theo cách `network/application/tls/certificate/certificate.md` đang ghi.
+
+**Rõ ràng.** Xét từng câu: mỗi câu nói một ý, và chỉ hiểu được theo một cách. Báo những chỗ sau, mỗi chỗ kèm câu viết lại:
+
+- Câu phải đọc hai lần mới hiểu, hoặc hiểu được theo hai cách.
+- "Nó", "cái này", "điều đó" mà không rõ chỉ cái gì.
+- Một khái niệm có hai tên, hay một tên dùng cho hai khái niệm.
+- Từ định tính không kèm số hay điều kiện: "nhanh hơn nhiều", "thường", "đôi khi".
+- Lỗi văn phong ở mục 1.2 mà `check.sh` không bắt: câu nối nhiều mệnh đề, kết luận nằm cuối đoạn, từ dịch lạ.
+
+**Chuyên sâu.** Note đi tới cơ chế, không dừng ở mô tả kết quả (mục 1.6). Chủ đề không phải giao thức, định dạng hay thuật toán thì chỉ xét những yêu cầu áp dụng được.
+
+- Với từng mục, trả lời câu hỏi cuối mục 1.6: kỹ sư có tự viết được bộ parse hay bộ kiểm cho phần này, và giải thích được từng dòng output của lab không?
+- Chỉ ra yêu cầu nào của mục 1.6 còn thiếu, ở mục nào: cấu trúc trên dây, quy tắc quyết định, tính lại độc lập, trạng thái bên trong, giải thích mọi con số, ca lỗi.
+- Đặt một hai tình huống note chưa nêu, rồi hỏi: chỉ dựa vào note, kỹ sư có đoán đúng hành vi không? Không đoán được nghĩa là note mới tả kết quả, chưa giải thích cơ chế.
+
+**Dễ hiểu.** Xét cả mạch đọc: người mới đọc từ đầu tới cuối mà không bị hẫng.
+
+- Đóng vai kỹ sư chỉ biết các note tiền đề mà blockquote mở đầu nêu. Đọc tuần tự, không nhảy mục.
+- Ghi từng chỗ bị hẫng: khái niệm dùng trước khi giải thích, bước suy luận bị bỏ qua, chỗ cần ví dụ mà chưa có.
+- Kiểm thứ tự mục: tổng quan trước, chi tiết sau, phần cần biết trước thì đứng trước.
+- Kiểm hình và bảng có giúp hiểu không, và câu ngay trước hình có nói hình cho thấy gì không (mục 5).
+- Cuối báo cáo, tóm tắt ý chính của note trong 3-5 câu theo cách mình hiểu. Người viết so bản tóm tắt với mục "Ý chính cần nắm": ý nào lệch là chỗ note viết chưa rõ.
+
+### 11.2. Agent và phạm vi
+
+Số agent tùy độ lớn của thay đổi:
+
+| Thay đổi | Review |
+|---|---|
+| Note mới, hoặc thêm hay viết lại từ ba mục `##` trở lên | Ba agent, chia tiêu chí như bảng dưới |
+| Thêm hay viết lại một hai mục `##` | Một agent kiểm đủ năm tiêu chí trên các mục đó |
+| Sửa nhỏ không đổi nội dung: chính tả, link, anchor | Không cần agent, chỉ chạy `check.sh` |
+
+Ba agent chạy song song và không thấy kết quả của nhau. Hai tiêu chí chung một agent khi dùng chung đầu vào và cùng kiểu việc. Dễ hiểu và Rõ ràng chỉ cần đọc văn của note. Thỏa mãn và Chuyên sâu cùng tìm chỗ note còn thiếu, so với yêu cầu hay so với độ sâu ở mục 1.6. Kiểm chứng đứng riêng vì tốn nhất, phải mở từng link và chạy lại lab.
+
+| Agent | Tiêu chí | Đọc trong `.rules` | Effort |
+|---|---|---|---|
+| Đọc hiểu | Dễ hiểu, Rõ ràng | Mục 1.2, 1.3 | `medium` |
+| Nội dung | Thỏa mãn, Chuyên sâu | Mục 1 tới 9 | `high` |
+| Kiểm chứng | Minh bạch | Mục 1.1, 1.4, 1.6, 4.1, 7 | `medium` |
+
+Effort của agent review đặt riêng như bảng trên, không theo effort của phiên chính. Phiên chính có thể chạy `max` để viết. Review chủ yếu là mở nguồn, đối chiếu và đọc, nên không cần suy nghĩ dài. Ở ba note SHA, review chạy effort `max` và khoảng 90% output của agent review là suy nghĩ. Trong Claude Code, truyền tham số `effort` khi gọi Agent.
+
+Agent kiểm đủ năm tiêu chí thì đọc mục 1 tới 9, effort `high`. Không agent nào cần đọc mục 10 và 11. Phần cần từ mục 11 là tiêu chí và định dạng kết quả, và hai phần này đã có trong prompt (mục 11.3).
+
+Agent kiểm từ hai tiêu chí trở lên làm như sau, để mỗi tiêu chí vẫn được kiểm đủ như khi có agent riêng:
+
+- Kiểm xong tiêu chí này mới sang tiêu chí kia, và báo cáo tách theo tiêu chí.
+- Đi theo thứ tự Dễ hiểu, Rõ ràng, Thỏa mãn, Chuyên sâu, Minh bạch, bỏ qua tiêu chí không phụ trách. Dễ hiểu đi đầu vì phải đọc như người mới, trước khi soi kỹ từng câu. Minh bạch đi cuối vì kết quả mở link và chạy lab làm context dài ra.
+
+### 11.3. Prompt cho agent
+
+Mỗi agent là một agent con (subagent) mới: context trống, chỉ biết những gì có trong prompt. Không dùng agent kế thừa context của người viết (fork), hay agent đã theo quá trình viết. Agent như vậy đọc note bằng ý định của người viết, không bằng mắt người đọc.
+
+Prompt gồm:
+
+- Đường dẫn tới note và tới `.rules`, kèm các mục `.rules` agent cần đọc (mục 11.2). Agent đọc hết note, không đọc lướt.
+- Tiêu chí của agent: tên, câu hỏi chính và các ý kiểm, chép nguyên từ mục 11.1.
+- Yêu cầu gốc của người dùng, nguyên văn, kể cả các yêu cầu bổ sung sau đó.
+- Khi review một phần note: danh sách mục cần review. Agent vẫn đọc cả note, nhưng chỉ báo finding trong các mục đó và ở những chỗ chúng ảnh hưởng tới, như tham chiếu chéo, "Ý chính cần nắm" hay "Tóm tắt nhanh".
+- Định dạng kết quả ở mục 11.4.
+- Đường dẫn file để agent ghi báo cáo (mục 11.4).
+- Với agent kiểm tiêu chí Minh bạch: đường dẫn bảng nguồn `sources.md` của note (mục 13.1). Bảng chỉ cho biết chỗ cần đọc. Agent vẫn tự mở dòng đó trong kho nguồn và tự đối chiếu với câu trong note.
+
+Prompt không chứa tóm tắt hay nhận định của người viết, như "note đã đủ sâu". Prompt cũng không chứa finding của agent khác. Agent được cho sẵn kết luận thường chỉ xác nhận lại kết luận đó.
+
+Agent không sửa note, chỉ báo cáo finding. Người viết tự sửa, để note giữ một giọng văn và các agent không sửa đè lên nhau. Agent cần quyền đọc file, chạy lệnh (build và chạy lab, render SVG) và mở link web. Trong Claude Code là loại `general-purpose`, không phải `Explore`, vì `Explore` chỉ đọc trích đoạn.
+
+Agent chỉ mở file và link mà note dẫn tới, bản của chúng trong kho nguồn, và bảng nguồn (mục 13.1). Trong `.rules`, agent chỉ đọc các mục ghi ở mục 11.2. Không mở các note khác mà note đang review không link tới. Kiểm tiêu chí Dễ hiểu và Rõ ràng chỉ cần đọc, không chạy lệnh. Note đọc một lượt từ đầu tới cuối. Cần xem lại chỗ nào thì đọc đúng đoạn đó, không đọc lại cả note. Output lệnh dài thì xử lý như mục 13.1.
+
+### 11.4. Kết quả của agent
+
+Finding là một vấn đề agent chỉ ra trong note. Mỗi finding gồm sáu trường:
+
+| Trường | Nội dung |
+|---|---|
+| Vị trí | Số mục và số dòng trong note |
+| Trích đoạn | Nguyên văn phần có vấn đề, càng ngắn càng tốt |
+| Vấn đề | Một câu nói chỗ đó sai gì |
+| Căn cứ | Quy tắc trong `.rules`, tiêu chí ở mục 11.1, hay nguồn đã đối chiếu |
+| Mức | Phải sửa, hoặc nên sửa |
+| Đề xuất | Cách sửa cụ thể: câu viết lại, lab cần thêm, link cần đổi |
+
+- **Phải sửa**: sai sự thật, khẳng định không có bằng chứng, vi phạm `.rules`, thiếu ý trong yêu cầu gốc, thiếu phần mục 1.6 đòi hỏi, hay chỗ kỹ sư đọc sẽ hiểu sai hoặc không theo được.
+- **Nên sửa**: đúng và hiểu được, nhưng viết rõ hơn hay gọn hơn được.
+
+Báo cáo chia theo tiêu chí. Tiêu chí nào không có vấn đề thì ghi "không có finding" cho tiêu chí đó, không đặt ra finding cho có. Báo cáo chỉ liệt kê finding, không liệt kê những gì đã kiểm và thấy đúng, vì phần đó chỉ làm báo cáo dài thêm. Agent kiểm tiêu chí Dễ hiểu ghi kèm bản tóm tắt 3-5 câu (mục 11.1).
+
+Agent ghi báo cáo đầy đủ vào `.drafts/progress/<tên note>/review-<agent>.md`, ví dụ `review-kiem-chung.md`. Dòng cuối file là `Hết báo cáo.`, để biết file đã ghi xong. Agent chỉ trả về đường dẫn file và số finding theo mức. Người viết đọc file khi sửa. Không ai chép lại báo cáo, vì chép lại là sinh lại cả báo cáo dưới dạng output, loại token đắt nhất.
+
+### 11.5. Xử lý finding
+
+1. Kiểm từng finding với note và nguồn trước khi sửa. Agent có thể sai: đọc thiếu ngữ cảnh, hiểu nhầm spec, hay đề xuất trái `.rules`.
+2. Finding đúng thì sửa. Finding nên sửa có thể để lại, nếu sửa làm note dài hay rối hơn. Finding sai thì bác, kèm lý do một câu.
+3. Khi hai tiêu chí kéo ngược nhau thì giữ nội dung và sửa cách trình bày. Hay gặp nhất là chuyên sâu muốn thêm chi tiết còn dễ hiểu muốn bớt. Khi đó tách mục con, thêm câu dẫn nói mục sắp chỉ ra gì, hay chuyển chi tiết byte vào bảng.
+4. Sửa xong thì chạy lại `check.sh`. Review chỉ chạy một vòng, không chạy agent review lần nữa để kiểm các chỗ đã sửa. Riêng lần sửa thêm hẳn một mục `##` mới thì mục đó được review theo bảng ở mục 11.2.
+5. Note xong khi `check.sh` sạch, và mọi finding phải sửa đã được sửa hay đã bác kèm lý do.
+
+Không ghi gì về review vào note: không "đã review", không "theo agent" (mục 1.1). Kết quả review báo cho người dùng trong hội thoại: các finding phải sửa đã sửa, finding đã bác kèm lý do, và finding nên sửa còn để lại.
+
+## 12. Dừng và chạy tiếp
+
+> **Một note có thể phải viết qua nhiều phiên. Ghi tiến độ ra file sau mỗi bước, để phiên bị dừng giữa chừng thì phiên sau làm tiếp đúng chỗ đó.** Hết usage thì Claude Code dừng ngay, không chờ ghi lại gì. Vì vậy tiến độ phải được ghi trước khi cần tới.
+
+### 12.1. File tiến độ
+
+File nằm ở `.drafts/progress/<tên note>.md`, ngoài thư mục note, vì nội dung là quá trình làm note (mục 1.1). File gồm:
+
+- Đường dẫn note và yêu cầu gốc của người dùng, nguyên văn.
+- Danh sách bước, mỗi bước một dòng kèm trạng thái xong hay chưa: từng mục cần viết, từng lab, `check.sh`, từng agent review, và từng finding cần sửa.
+- Đường dẫn báo cáo của mỗi agent review (mục 11.4). Agent tự ghi báo cáo ra file, nên không chép vào đây. Phiên sau đọc lại các file này, không chạy lại agent.
+- Từng finding: đã sửa, đã bác kèm lý do, hay chưa làm.
+- Bước tiếp theo, viết đủ rõ để phiên mới làm được mà không cần hội thoại cũ.
+
+Cập nhật file ngay sau mỗi bước xong, không đợi cuối phiên. Note xong và đã báo kết quả cho người dùng (mục 11.5) thì xóa file tiến độ và thư mục `.drafts/progress/<tên note>/`.
+
+### 12.2. Dừng khi usage cao
+
+Trước khi bắt đầu mỗi bước, đọc usage nếu có. Session (5 giờ) hay weekly (7 ngày) từ 90% trở lên thì không bắt đầu bước mới. Ghi tiến độ, rồi báo người dùng mức usage, giờ reset và bước tiếp theo.
+
+Agent chỉ biết usage khi status line ghi nó ra `~/.claude/usage.json`. Claude Code đưa cho status line trường `rate_limits.five_hour` và `rate_limits.seven_day`, mỗi trường có `used_percentage` và `resets_at`. Bỏ qua giá trị có `resets_at` đã qua. Không có file thì coi như không biết usage, và chỉ dựa vào file tiến độ.
+
+### 12.3. Chạy tiếp
+
+Đầu mỗi phiên làm note, xem `.drafts/progress/` có file của note đó không. Có thì đọc trước, rồi làm tiếp từ bước tiếp theo đã ghi. Không làm lại bước đã ghi là xong. Báo cáo nào thiếu dòng `Hết báo cáo.` là agent đã bị ngắt giữa chừng. Chạy lại agent đó bằng agent mới (mục 11.3).
+
+## 13. Agent viết và thứ tự làm việc
+
+> **Phần viết tốn token nhiều hơn phần review, và tốn nhất khi context của agent viết dài ra.** Mỗi lệnh agent gọi đều gửi lại cả context. Vì vậy một agent gọi 200 lệnh với context vài trăm nghìn token tốn hơn nhiều so với vài agent ngắn làm cùng việc, kể cả khi có cache. Ba agent viết các note SHA (16/11/2026) mỗi agent gọi hơn 200 lệnh, context lên khoảng 820k token, và chiếm 54-74% token của cả lần làm, tùy cách đo.
+
+### 13.1. Agent viết
+
+- Mỗi note do một agent viết. Agent viết là agent mới, không phải fork, vì fork mang theo cả context của phiên chính ngay từ lượt đầu. Trong Claude Code là loại `general-purpose`.
+- Prompt cho agent viết gồm yêu cầu gốc nguyên văn, đường dẫn `.rules`, đường dẫn file tiến độ (mục 12.1), và dàn ý nếu đã có.
+- Mỗi lab chạy trong một agent riêng. Prompt cho agent lab nói rõ lab chứng minh điều gì, đổi đầu vào nào, và đo thế nào theo tiêu chí Minh bạch (mục 11.1). Agent lab chỉ trả về khối Code, khối Output đúng mục 4.1, và vài câu giải thích từng con số. Lỗi build, các lần chạy thử và output thô nằm lại trong context của agent lab. Agent viết cần thêm chi tiết thì hỏi lại chính agent lab đó.
+- Nguồn tham khảo chỉ tải một lần, vào kho chung `~/.cache/theory-sources/`. Tên file ghi rõ tài liệu và phiên bản, ví dụ `rfc8446.txt`, `fips180-4.txt`, `openssl-3.0.2/`. PDF chuyển sang văn bản một lần bằng `pdftotext -layout`. Mọi agent, kể cả agent Kiểm chứng, đọc nguồn từ kho bằng `grep` hay `sed -n`, và chỉ tải khi kho chưa có. Kho nằm ngoài repo vì có paper có bản quyền, còn note thì được đưa lên cloud. Link trong note vẫn trỏ tới bản chính thức.
+- Tra nguồn chạy trong một agent riêng, như lab. Agent viết đưa danh sách các khẳng định cần nguồn. Agent tra nguồn trả về bảng gồm khẳng định, link tới đúng mục hay dòng, và dòng nguồn chép nguyên văn. Bảng ghi vào `.drafts/progress/<tên note>/sources.md`. Agent viết dựa vào dòng nguyên văn đó để viết câu (mục 13.3).
+- Effort: agent viết theo effort của phiên chính. Agent lab chạy `high`. Agent tra nguồn chạy `medium`, vì việc của nó là tìm và chép đúng dòng.
+- Output lệnh dài, như log build, hex dump hay kết quả chạy lặp, thì ghi ra file, rồi chỉ đọc những dòng cần bằng `grep`, `head` hay `sed -n`. Quy tắc này áp dụng cho mọi agent, kể cả agent review.
+
+### 13.2. Viết nhiều note
+
+Viết gối đầu: note trước viết xong thì review note đó (mục 11.2), đồng thời bắt đầu viết note sau. Cùng lúc chỉ có một agent viết, kèm agent lab của nó, và các agent review của một note.
+
+- Thanh usage session tính token trong 5 giờ gần nhất. Viết song song nhiều note dồn phần tốn nhất vào cùng một khung 5 giờ. Gối đầu không đổi tổng token mà rải nó ra theo thời gian, và gần như không phải chờ thêm vì review chạy chồng lên lúc viết note sau.
+- Finding của note trước mà cũng đúng cho note sau, như cách trích nguồn hay cách đo lặp, thì báo ngay cho agent viết đang chạy, và áp dụng cho các note sau.
+
+### 13.3. Viết cho chính xác
+
+Phần lớn lỗi mà agent Kiểm chứng tìm ra ở ba note SHA (16/11/2026) thuộc ba loại dưới đây. Mỗi loại có một cách viết để tránh ngay từ đầu.
+
+- **Viết theo nguồn, không theo trí nhớ.** Mở nguồn, chép nguyên văn dòng cần dùng, rồi mới viết câu dựa trên dòng đó. Năm, phiên bản, tên trường và mức MUST hay SHOULD đều lấy từ dòng nguồn. Lỗi đã gặp: ghi sai năm NIST bỏ SHA-1, hiểu sai mức MUST ở RFC 8446 mục 9.1.
+- **Số suy ra phải tính bằng máy.** Offset, số lệnh, tỉ lệ hay phép đổi đơn vị đều tính bằng lệnh hay chương trình, và lệnh đó có trong note. Lỗi đã gặp: sai offset các byte khác nhau giữa hai file SHAttered, đếm sai số lệnh trong code OpenSSL.
+- **Kết luận đúng phạm vi đã đo.** Ghi điều kiện đo, như loại core, CPU được ghim hay tải của máy. Kết luận chỉ nói cho đúng điều kiện đó. Lỗi đã gặp: "nhanh hơn 2.4 lần" chỉ đúng trên P-core, còn trên E-core là 3.1 lần.
+
+Các cách viết này không thay agent Kiểm chứng. Người viết không thấy lỗi của chính mình: cả 16 lỗi phải sửa ở ba note SHA đều vi phạm quy tắc mà agent viết đã có sẵn. Vì vậy vẫn cần một agent độc lập đối chiếu (mục 11.1). Note viết đúng hơn thì Kiểm chứng tìm ra ít lỗi hơn, và người viết ít phải sửa hơn.

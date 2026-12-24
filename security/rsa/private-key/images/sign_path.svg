@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="912" viewBox="0 0 1000 912" role="img" aria-label="Đường ký RSA trong OpenSSL 3.0.2">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><title>Đường ký RSA trong OpenSSL 3.0.2</title></defs>
+<rect x="0.5" y="0.5" width="999" height="911" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đường ký RSA trong OpenSSL 3.0.2</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">RSASSA-PKCS1-v1_5, khóa hai thừa số dài bằng nhau, có đủ năm số CRT. Bên trái là hàm làm bước đó; k là số byte của n</text>
+<rect x="340.0" y="92.0" width="360.0" height="40.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="520.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Thông điệp M</text>
+<rect x="340.0" y="154.0" width="360.0" height="40.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="520.0" y="174.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">H = SHA-256(M), 32 byte</text>
+<text x="322.0" y="174.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">EVP_DigestSign</text>
+<rect x="340.0" y="216.0" width="360.0" height="40.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="520.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">T = DigestInfo ‖ H, 51 byte</text>
+<text x="322.0" y="236.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">RSA_sign, encode_pkcs1</text>
+<rect x="340.0" y="278.0" width="360.0" height="40.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="520.0" y="298.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">EM = 00 01 ff … ff 00 T, k byte</text>
+<text x="322.0" y="298.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">RSA_padding_add_PKCS1_type_1</text>
+<rect x="340.0" y="340.0" width="360.0" height="40.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="520.0" y="360.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">m = OS2IP(EM), từ chối m ≥ n</text>
+<text x="322.0" y="360.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">BN_bin2bn, BN_ucmp</text>
+<rect x="340.0" y="402.0" width="360.0" height="48.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="520.0" y="416.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">m<tspan dy="3.5" font-size="10">b</tspan><tspan dy="-3.5"> = m · A mod n</tspan></text>
+<text x="520.0" y="435.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">(A, A<tspan dy="3.2" font-size="9.2">i</tspan><tspan dy="-3.2">) bình phương mỗi lần, r mới sau 32 lần</tspan></text>
+<text x="322.0" y="426.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">rsa_blinding_convert</text>
+<rect x="340.0" y="472.0" width="174.0" height="44.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="427.0" y="494.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">s<tspan dy="3.5" font-size="10">1</tspan><tspan dy="-3.5"> = m</tspan><tspan dy="3.5" font-size="10">b</tspan><tspan dy="-8.4" font-size="10">d</tspan><tspan dy="2.6" font-size="7.4">P</tspan><tspan dy="2.3"> mod p</tspan></text>
+<rect x="526.0" y="472.0" width="174.0" height="44.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="613.0" y="494.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">s<tspan dy="3.5" font-size="10">2</tspan><tspan dy="-3.5"> = m</tspan><tspan dy="3.5" font-size="10">b</tspan><tspan dy="-8.4" font-size="10">d</tspan><tspan dy="2.6" font-size="7.4">Q</tspan><tspan dy="2.3"> mod q</tspan></text>
+<text x="322.0" y="494.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">BN_mod_exp_mont_consttime_x2</text>
+<path d="M427.0,450.0 L427.0,472.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M613.0,450.0 L613.0,472.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="340.0" y="538.0" width="360.0" height="48.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="520.0" y="552.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">h = (s<tspan dy="3.5" font-size="10">1</tspan><tspan dy="-3.5"> − s</tspan><tspan dy="3.5" font-size="10">2</tspan><tspan dy="-3.5">) · q</tspan><tspan dy="3.5" font-size="10">Inv</tspan><tspan dy="-3.5"> mod p</tspan></text>
+<text x="520.0" y="571.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">s<tspan dy="3.5" font-size="10">b</tspan><tspan dy="-3.5"> = s</tspan><tspan dy="3.5" font-size="10">2</tspan><tspan dy="-3.5"> + q · h</tspan></text>
+<text x="322.0" y="562.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">rsa_ossl_mod_exp</text>
+<path d="M427.0,516.0 L427.0,538.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M613.0,516.0 L613.0,538.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M520.0,380.0 L520.0,402.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M520.0,132.0 L520.0,154.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M520.0,194.0 L520.0,216.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M520.0,256.0 L520.0,278.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M520.0,318.0 L520.0,340.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="340.0" y="608.0" width="360.0" height="40.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="520.0" y="628.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">s<tspan dy="3.5" font-size="10">b</tspan><tspan dy="-8.4" font-size="10">e</tspan><tspan dy="4.9"> mod n = m</tspan><tspan dy="3.5" font-size="10">b</tspan><tspan dy="-3.5">?</tspan></text>
+<text x="322.0" y="628.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">BN_mod_exp_mont</text>
+<path d="M520.0,586.0 L520.0,608.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="340.0" y="684.0" width="360.0" height="48.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="520.0" y="698.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">s = s<tspan dy="3.5" font-size="10">b</tspan><tspan dy="-3.5"> · A</tspan><tspan dy="3.5" font-size="10">i</tspan><tspan dy="-3.5"> mod n</tspan></text>
+<text x="520.0" y="717.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">A<tspan dy="3.2" font-size="9.2">i</tspan><tspan dy="-3.2"> = r</tspan><tspan dy="-4.5" font-size="9.2">−1</tspan><tspan dy="4.5"> mod n</tspan></text>
+<text x="322.0" y="708.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">rsa_blinding_invert</text>
+<path d="M520.0,648.0 L520.0,684.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="532.0" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">có</text>
+<rect x="760.0" y="604.0" width="202.0" height="48.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="861.0" y="618.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">s<tspan dy="3.5" font-size="10">b</tspan><tspan dy="-3.5"> = m</tspan><tspan dy="3.5" font-size="10">b</tspan><tspan dy="-8.4" font-size="10">d</tspan><tspan dy="4.9"> mod n</tspan></text>
+<text x="861.0" y="637.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tính lại bằng d, không CRT</text>
+<path d="M700.0,628.0 L760.0,628.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="730.0" y="616.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không</text>
+<path d="M861.0,652.0 L861.0,708.0 L700.0,708.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="340.0" y="754.0" width="360.0" height="40.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="520.0" y="774.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">I2OSP: ghi s ra đúng k byte</text>
+<text x="322.0" y="774.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">BN_bn2binpad</text>
+<path d="M520.0,732.0 L520.0,754.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="340.0" y="816.0" width="360.0" height="40.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="520.0" y="836.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chữ ký, k byte</text>
+<path d="M520.0,794.0 L520.0,816.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="167.0" y="872.0" width="26" height="16" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="201.0" y="880.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">dữ liệu vào, ra</text>
+<rect x="339.0" y="872.0" width="26" height="16" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+<text x="373.0" y="880.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bước không dùng số bí mật</text>
+<rect x="583.0" y="872.0" width="26" height="16" rx="4" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="617.0" y="880.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bước chỉ có ở phía private key</text>
+</svg>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="523" viewBox="0 0 1000 523" role="img" aria-label="Hai bộ đếm của nginx trong một lần đọc">
+<defs><title>Hai bộ đếm của nginx trong một lần đọc</title></defs>
+<rect x="0.5" y="0.5" width="999" height="522" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Hai bộ đếm của nginx trong một lần đọc</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Port 8443 của mục 10.1, http2_max_concurrent_streams 2. Mỗi hàng là một HEADERS, theo thứ tự nginx parse trong cùng một lần gọi read handler. Số ô màu</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">xanh là giá trị bộ đếm lúc phép kiểm đọc nó, ô đỏ là lần phép kiểm chặn: h2c-&gt;processing so với 2 (mục 6.5), h2c-&gt;new_streams so với 2 x 2 = 4 (mục 10.1).</text>
+<text x="46.0" y="136.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">rr_conc</text>
+<text x="46.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">năm HEADERS, một lần đọc 190 byte</text>
+<text x="46.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="start" font-weight="bold" dominant-baseline="middle">Stream</text>
+<text x="100.0" y="182.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#475569" text-anchor="start" font-weight="bold" dominant-baseline="middle">processing</text>
+<text x="190.0" y="182.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#475569" text-anchor="start" font-weight="bold" dominant-baseline="middle">new_streams</text>
+<text x="330.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="start" font-weight="bold" dominant-baseline="middle">Kết quả</text>
+<line x1="40.0" y1="194.0" x2="480.0" y2="194.0" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="60.0" y="215.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="100.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="119.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="144.0" y="215.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0 &lt; 2</text>
+<rect x="190.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="209.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="228.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="247.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="272.0" y="215.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0 &lt; 4</text>
+<text x="330.0" y="208.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" dominant-baseline="middle">mở stream</text>
+<text x="330.0" y="224.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS 200, chờ cửa sổ</text>
+<line x1="40.0" y1="236.0" x2="480.0" y2="236.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60.0" y="257.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">3</text>
+<rect x="100.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#0369a1"/>
+<rect x="119.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="144.0" y="257.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">1 &lt; 2</text>
+<rect x="190.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#0369a1"/>
+<rect x="209.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="228.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="247.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="272.0" y="257.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">1 &lt; 4</text>
+<text x="330.0" y="250.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" dominant-baseline="middle">mở stream</text>
+<text x="330.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS 200, chờ cửa sổ</text>
+<line x1="40.0" y1="278.0" x2="480.0" y2="278.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">5</text>
+<rect x="100.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<rect x="119.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<text x="144.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">2 ≥ 2</text>
+<rect x="190.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="209.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="228.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="247.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="272.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">không xét</text>
+<text x="330.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">REFUSED_STREAM</text>
+<line x1="40.0" y1="320.0" x2="480.0" y2="320.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60.0" y="341.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">7</text>
+<rect x="100.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<rect x="119.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<text x="144.0" y="341.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">2 ≥ 2</text>
+<rect x="190.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="209.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="228.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="247.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="272.0" y="341.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">không xét</text>
+<text x="330.0" y="341.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">REFUSED_STREAM</text>
+<line x1="40.0" y1="362.0" x2="480.0" y2="362.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">9</text>
+<rect x="100.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<rect x="119.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<text x="144.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">2 ≥ 2</text>
+<rect x="190.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="209.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="228.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<rect x="247.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="272.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">không xét</text>
+<text x="330.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">REFUSED_STREAM</text>
+<line x1="40.0" y1="404.0" x2="480.0" y2="404.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="46.0" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Dòng info cho stream 5, 7, 9: concurrent streams exceeded 2</text>
+<rect x="30.0" y="116.0" width="460.0" height="326.7" rx="8" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="526.0" y="136.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">rr_5</text>
+<text x="526.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">năm cặp HEADERS + RST_STREAM CANCEL, một lần đọc 255 byte</text>
+<text x="526.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="start" font-weight="bold" dominant-baseline="middle">Stream</text>
+<text x="580.0" y="182.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#475569" text-anchor="start" font-weight="bold" dominant-baseline="middle">processing</text>
+<text x="670.0" y="182.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#475569" text-anchor="start" font-weight="bold" dominant-baseline="middle">new_streams</text>
+<text x="810.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="start" font-weight="bold" dominant-baseline="middle">Kết quả</text>
+<line x1="520.0" y1="194.0" x2="960.0" y2="194.0" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="540.0" y="215.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="580.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="599.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="624.0" y="215.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0 &lt; 2</text>
+<rect x="670.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="689.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="708.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="727.0" y="206.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="752.0" y="215.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0 &lt; 4</text>
+<text x="810.0" y="208.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" dominant-baseline="middle">mở stream</text>
+<text x="810.0" y="224.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS 200, rồi CANCEL</text>
+<line x1="520.0" y1="236.0" x2="960.0" y2="236.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="540.0" y="257.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">3</text>
+<rect x="580.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="599.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="624.0" y="257.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0 &lt; 2</text>
+<rect x="670.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#0369a1"/>
+<rect x="689.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="708.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="727.0" y="248.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="752.0" y="257.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">1 &lt; 4</text>
+<text x="810.0" y="250.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" dominant-baseline="middle">mở stream</text>
+<text x="810.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS 200, rồi CANCEL</text>
+<line x1="520.0" y1="278.0" x2="960.0" y2="278.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="540.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">5</text>
+<rect x="580.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="599.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="624.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0 &lt; 2</text>
+<rect x="670.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#0369a1"/>
+<rect x="689.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#0369a1"/>
+<rect x="708.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="727.0" y="290.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="752.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 &lt; 4</text>
+<text x="810.0" y="292.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" dominant-baseline="middle">mở stream</text>
+<text x="810.0" y="308.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS 200, rồi CANCEL</text>
+<line x1="520.0" y1="320.0" x2="960.0" y2="320.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="540.0" y="341.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">7</text>
+<rect x="580.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="599.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="624.0" y="341.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0 &lt; 2</text>
+<rect x="670.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#0369a1"/>
+<rect x="689.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#0369a1"/>
+<rect x="708.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#0369a1"/>
+<rect x="727.0" y="332.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="752.0" y="341.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">3 &lt; 4</text>
+<text x="810.0" y="334.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" dominant-baseline="middle">mở stream</text>
+<text x="810.0" y="350.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS 200, rồi CANCEL</text>
+<line x1="520.0" y1="362.0" x2="960.0" y2="362.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="540.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">9</text>
+<rect x="580.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="599.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="624.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0 &lt; 2</text>
+<rect x="670.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<rect x="689.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<rect x="708.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<rect x="727.0" y="374.0" width="16.0" height="18.0" rx="3" fill="#be123c"/>
+<text x="752.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">4 ≥ 4</text>
+<text x="810.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">REFUSED_STREAM</text>
+<line x1="520.0" y1="404.0" x2="960.0" y2="404.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="526.0" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Dòng info cho stream 9: client sent too many streams at once</text>
+<rect x="510.0" y="116.0" width="460.0" height="326.7" rx="8" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="30.0" y="464.7" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">h2c-&gt;new_streams về 0 ở đầu mỗi lần gọi read handler. Trong rr_conc, phép kiểm processing đứng trước và nhảy tới rst_stream, nên new_streams dừng ở 2. Trong rr_5,</text>
+<text x="30.0" y="482.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">RST_STREAM CANCEL giải phóng stream trước HEADERS kế tiếp, nên processing luôn là 0.</text>
+</svg>

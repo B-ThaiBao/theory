@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Socket s2 chỉ còn được tham chiếu bởi một skb nằm trong chính hàng đợi nhận của s2; s1 được giữ bởi tham chiếu peer của s2; không process nào còn fd tới hai socket">
+<title>Socket s2 chỉ còn được tham chiếu bởi một skb nằm trong chính hàng đợi nhận của s2; s1 được giữ bởi tham chiếu peer của s2; không process nào còn fd tới hai socket</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_92400e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#92400e"/></marker>
+<marker id="head_7c2d12" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c2d12"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Socket nằm trong chính hàng đợi của nó</text>
+<text x="500.0" y="60" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Sau khi đóng cả hai fd, file của s2 chỉ còn được skb trong hàng đợi của s2 giữ. Đếm tham chiếu không bao giờ về 0.</text>
+<rect x="40" y="84" width="920" height="64" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.4"/>
+<text x="60" y="116" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#312e81" text-anchor="start" font-weight="700" dominant-baseline="middle">gc_cycle</text>
+<rect x="300" y="96" width="160" height="40" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="380" y="108" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8" text-anchor="middle" font-weight="700" dominant-baseline="middle">fd 3 (s1)</text>
+<text x="380" y="126" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đã close()</text>
+<rect x="560" y="96" width="160" height="40" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="640" y="108" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8" text-anchor="middle" font-weight="700" dominant-baseline="middle">fd 4 (s2)</text>
+<text x="640" y="126" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đã close()</text>
+<rect x="30" y="168" width="940" height="252" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="50" y="188" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">Kernel</text>
+<rect x="60" y="228" width="190" height="110" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="80" y="250" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">s1</text>
+<text x="80" y="276" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không còn file</text>
+<text x="80" y="296" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chỉ còn tham chiếu</text>
+<text x="80" y="316" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">peer từ s2</text>
+<rect x="350" y="208" width="330" height="150" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="370" y="230" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">s2</text>
+<text x="370" y="254" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#064e3b" text-anchor="start" font-weight="normal" dominant-baseline="middle">sk_receive_queue</text>
+<rect x="370" y="270" width="170" height="60" rx="6" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.3"/>
+<text x="455" y="290" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">skb: 1 byte</text>
+<text x="455" y="312" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">+ fd của s2</text>
+<rect x="760" y="228" width="190" height="80" rx="6" fill="#ffedd5" stroke="#fdba74" stroke-width="1.4"/>
+<text x="855" y="252" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7c2d12" text-anchor="middle" font-weight="700" dominant-baseline="middle">struct file của s2</text>
+<text x="855" y="280" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#7c2d12" text-anchor="middle" font-weight="700" dominant-baseline="middle">f_count 1</text>
+<path d="M254,283 L346,283" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="300" y="269" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">peer</text>
+<path d="M542,300 L756,268" fill="none" stroke="#92400e" stroke-width="2" stroke-linejoin="round" marker-end="url(#head_92400e)"/>
+<text x="650" y="264" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#92400e" text-anchor="middle" font-weight="700" dominant-baseline="middle">giữ 1 tham chiếu</text>
+<path d="M855,310 L855,392 L515,392 L515,362" fill="none" stroke="#7c2d12" stroke-width="2" stroke-linejoin="round" marker-end="url(#head_7c2d12)"/>
+<text x="685" y="408" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7c2d12" text-anchor="middle" font-weight="700" dominant-baseline="middle">file trỏ tới socket s2</text>
+<text x="500" y="444" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">GC: mọi tham chiếu tới file của s2 đều từ skb nằm trong cùng thành phần liên thông mạnh, nên s2 là rác.</text>
+<rect x="279.1" y="467" width="18" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="305.1" y="476" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">socket s2</text>
+<rect x="394.5" y="467" width="18" height="18" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="420.5" y="476" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">skb</text>
+<rect x="470.3" y="467" width="18" height="18" rx="4" fill="#ffedd5" stroke="#fdba74" stroke-width="1.2"/>
+<text x="496.3" y="476" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">struct file</text>
+<rect x="598.9" y="467" width="18" height="18" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="624.9" y="476" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">fd đã đóng</text>
+</svg>

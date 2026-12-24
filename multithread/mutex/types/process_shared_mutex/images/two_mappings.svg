@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="580" viewBox="0 0 980 580" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="1" y="1" width="978" height="578" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="490.0" y="40" font-size="21" font-weight="bold" fill="#0f172a" text-anchor="middle">Một mutex trong hai address space</text>
+<text x="490.0" y="64" font-size="13" font-weight="normal" fill="#64748b" text-anchor="middle">Lab ở mục 3.4: hai process không họ hàng map cùng một memfd ở hai địa chỉ ảo khác nhau</text>
+<rect x="40" y="90" width="380" height="110" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="230" y="120" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Process serve (pid 785229)</text>
+<text x="230" y="152" font-size="14" fill="#334155" text-anchor="middle"><tspan>mutex ở địa chỉ ảo </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">0x7ed2e2f7c000</tspan></text>
+<text x="230" y="180" font-size="14" fill="#334155" text-anchor="middle"><tspan>fd 3 của memfd, inode 6216</tspan></text>
+<rect x="560" y="90" width="380" height="110" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="750" y="120" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Process join (pid 785230)</text>
+<text x="750" y="152" font-size="14" fill="#334155" text-anchor="middle"><tspan>mutex ở địa chỉ ảo </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">0x7532442b3000</tspan></text>
+<text x="750" y="180" font-size="14" fill="#334155" text-anchor="middle"><tspan>fd 4 nhận qua </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">SCM_RIGHTS</tspan><tspan>, inode 6216</tspan></text>
+<line x1="230" y1="202" x2="372" y2="258" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="750" y1="202" x2="608" y2="258" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="282" y="246" font-size="13" font-weight="normal" fill="#334155" text-anchor="end">page table của serve</text>
+<text x="698" y="246" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">page table của join</text>
+<rect x="250" y="262" width="480" height="140" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="2"/>
+<text x="490" y="288" font-size="15" fill="#0f172a" text-anchor="middle"><tspan font-weight="bold">Page 0 của file </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="bold">memfd:psm</tspan><tspan font-weight="bold"> (inode 6216)</tspan></text>
+<text x="490" y="312" font-size="13" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">pthread_mutex_t</tspan><tspan>: 40 byte chứa toàn bộ trạng thái của mutex</tspan></text>
+<rect x="266" y="326" width="62" height="54" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="297.0" y="349" font-size="12" font-weight="normal" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">__lock</text>
+<text x="297.0" y="370" font-size="12" font-weight="normal" fill="#64748b" text-anchor="middle">0</text>
+<rect x="328" y="326" width="62" height="54" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="359.0" y="349" font-size="12" font-weight="normal" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">__count</text>
+<text x="359.0" y="370" font-size="12" font-weight="normal" fill="#64748b" text-anchor="middle">4</text>
+<rect x="390" y="326" width="62" height="54" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="421.0" y="349" font-size="12" font-weight="normal" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">__owner</text>
+<text x="421.0" y="370" font-size="12" font-weight="normal" fill="#64748b" text-anchor="middle">8</text>
+<rect x="452" y="326" width="62" height="54" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="483.0" y="349" font-size="12" font-weight="normal" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">__nusers</text>
+<text x="483.0" y="370" font-size="12" font-weight="normal" fill="#64748b" text-anchor="middle">12</text>
+<rect x="514" y="326" width="62" height="54" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="545.0" y="349" font-size="12" font-weight="normal" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">__kind</text>
+<text x="545.0" y="370" font-size="12" font-weight="normal" fill="#64748b" text-anchor="middle">16</text>
+<rect x="576" y="326" width="62" height="54" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="607.0" y="349" font-size="12" font-weight="normal" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">...</text>
+<text x="607.0" y="370" font-size="12" font-weight="normal" fill="#64748b" text-anchor="middle">20-39</text>
+<rect x="648" y="326" width="62" height="54" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="679.0" y="349" font-size="12" font-weight="normal" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">counter</text>
+<text x="679.0" y="370" font-size="12" font-weight="normal" fill="#64748b" text-anchor="middle">40</text>
+<line x1="297.0" y1="382" x2="297.0" y2="446" stroke="#334155" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<text x="309.0" y="424" font-size="13" fill="#334155" text-anchor="start"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">FUTEX_WAIT</tspan><tspan> và </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">FUTEX_WAKE</tspan><tspan> trên </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">__lock</tspan></text>
+<rect x="250" y="450" width="480" height="56" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2"/>
+<text x="490" y="476" font-size="14" fill="#334155" text-anchor="middle"><tspan>Kernel: hàng đợi các thread đang ngủ chờ mutex</tspan></text>
+<text x="490" y="496" font-size="13" fill="#334155" text-anchor="middle"><tspan>tìm theo key (</tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">i_sequence</tspan><tspan> của inode 6216, page 0, offset 0)</tspan></text>
+<rect x="202.0" y="534" width="18" height="18" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="228.0" y="548" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Process serve</text>
+<rect x="349.6" y="534" width="18" height="18" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="375.6" y="548" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Process join</text>
+<rect x="490.0" y="534" width="18" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="2"/>
+<text x="516.0" y="548" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Vùng nhớ dùng chung</text>
+<rect x="680.8" y="534" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2"/>
+<text x="706.8" y="548" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Kernel</text>
+</svg>

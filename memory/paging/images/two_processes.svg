@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Hai process cùng địa chỉ ảo nhưng khác page RAM">
+<defs>
+<title>Hai process cùng địa chỉ ảo nhưng khác page RAM</title>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cùng địa chỉ ảo, khác page RAM</text>
+<text x="500.0" y="60" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mỗi process có page table riêng. Page RAM vẫn dùng chung được, như code của libc.</text>
+<rect x="40" y="110" width="300" height="150" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="56" y="132" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Process A</text>
+<rect x="54" y="145" width="272" height="34" rx="5" fill="#fde68a" stroke="#d97706" stroke-width="1.4"/>
+<text x="66" y="162" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">0x555555558014</text>
+<text x="316" y="162" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">value = 111</text>
+<rect x="54" y="195" width="272" height="34" rx="5" fill="#c7d2fe" stroke="#6366f1" stroke-width="1.4"/>
+<text x="66" y="212" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">0x7ffff7...</text>
+<text x="316" y="212" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">code libc</text>
+<rect x="40" y="320" width="300" height="150" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="56" y="342" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Process B</text>
+<rect x="54" y="355" width="272" height="34" rx="5" fill="#c7d2fe" stroke="#6366f1" stroke-width="1.4"/>
+<text x="66" y="372" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">0x7ffff7...</text>
+<text x="316" y="372" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">code libc</text>
+<rect x="54" y="405" width="272" height="34" rx="5" fill="#fde68a" stroke="#d97706" stroke-width="1.4"/>
+<text x="66" y="422" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">0x555555558014</text>
+<text x="316" y="422" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">value = 222</text>
+<text x="505.0" y="96" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">Page table của A</text>
+<rect x="420" y="110" width="170" height="150" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="432" y="148" width="146" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="432" y="198" width="146" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="505.0" y="306" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">Page table của B</text>
+<rect x="420" y="320" width="170" height="150" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="432" y="358" width="146" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="432" y="408" width="146" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="505.0" y="162" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">page ảo → page RAM</text>
+<text x="505.0" y="212" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">page ảo → page RAM</text>
+<text x="505.0" y="372" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">page ảo → page RAM</text>
+<text x="505.0" y="422" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">page ảo → page RAM</text>
+<text x="820.0" y="96" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">RAM thật</text>
+<rect x="670" y="106" width="300" height="372" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="680" y="107" width="280" height="30" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="680" y="147" width="280" height="30" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.6"/>
+<text x="694" y="162" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">page X: 111</text>
+<rect x="680" y="187" width="280" height="30" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="680" y="227" width="280" height="30" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="680" y="267" width="280" height="30" rx="4" fill="#c7d2fe" stroke="#6366f1" stroke-width="1.6"/>
+<text x="694" y="282" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">page Z: code libc, một bản</text>
+<rect x="680" y="307" width="280" height="30" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="680" y="347" width="280" height="30" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="680" y="387" width="280" height="30" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.6"/>
+<text x="694" y="402" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">page Y: 222</text>
+<rect x="680" y="427" width="280" height="30" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<polyline points="326,162 429,162" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+<polyline points="326,212 429,212" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+<polyline points="326,372 429,372" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+<polyline points="326,422 429,422" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+<polyline points="578,162 677,162" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+<polyline points="578,212 677,276" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+<polyline points="578,372 677,288" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+<polyline points="578,422 677,402" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+<rect x="60" y="491" width="22" height="18" rx="3" fill="#fde68a" stroke="#d97706" stroke-width="1"/>
+<text x="90" y="500" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Dữ liệu riêng: mỗi process một page</text>
+<rect x="400" y="491" width="22" height="18" rx="3" fill="#c7d2fe" stroke="#6366f1" stroke-width="1"/>
+<text x="430" y="500" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Code dùng chung: một page cho mọi process</text>
+<rect x="760" y="491" width="22" height="18" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="790" y="500" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Page RAM của process khác</text>
+</svg>

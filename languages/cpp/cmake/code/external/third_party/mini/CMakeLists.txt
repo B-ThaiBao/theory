@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(mini CXX)
+add_library(mini STATIC mini.cpp)
+install(TARGETS mini DESTINATION lib)
+install(FILES mini.h DESTINATION include)

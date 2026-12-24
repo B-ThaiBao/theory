@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{e0ba8bce-d342-4412-a8d7-5fec7dfe5a20}</ProjectGuid>
+    <RootNamespace>NewMetaDefenderDriveCreator</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <ProjectName>MetaDefenderDriveToolkit</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\3rdparty\3rdparty.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(SolutionDir)$(Configuration)\$(ProjectName)\$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)$(Configuration)\$(Platform)\$(ProjectName)\</IntDir>
+    <IncludePath>$(SolutionDir)3rdparty\License_SDK_Windows_vs2017\include;$(SolutionDir)3rdparty\openssl-1.0.2u-windows-amd64\include;$(SolutionDir)3rdparty\yaml-0.3.0\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)3rdparty\License_SDK_Windows_vs2017\lib;$(SolutionDir)3rdparty\openssl-1.0.2u-windows-amd64\lib;$(SolutionDir)3rdparty\yaml-0.3.0\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(SolutionDir)$(Configuration)\$(ProjectName)\$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)$(Configuration)\$(Platform)\$(ProjectName)\</IntDir>
+    <IncludePath>$(IncludePath)</IncludePath>
+    <LibraryPath>$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Label="Vcpkg">
+    <VcpkgEnableManifest>false</VcpkgEnableManifest>
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <VcpkgManifestInstall>false</VcpkgManifestInstall>
+    <VcpkgAutoLink>false</VcpkgAutoLink>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_DEPRECATE;_WIN32_WINNT=0x0601;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(SolutionDir)..\xplat\utils;$(SolutionDir)3rdparty\Simple-Web-Server\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <!-- FD-8431 (CWE-427): resolve imported DLLs from its own directory (3rdparty\bin is copied beside it) and System32. -->
+      <AdditionalOptions>/DEPENDENTLOADFLAG:0xA00 %(AdditionalOptions)</AdditionalOptions>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalDependencies>license.lib;ssleay32.lib;libeay32.lib;yaml-cpp.lib;Crypt32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /S /Y "$(SolutionDir)mdd-license\drive-license" "$(OutDir)drive-license\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <!-- Build speed: compile the .cpp files in parallel -->
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_DEPRECATE;_WIN32_WINNT=0x0601;NDEBUG;_CONSOLE;_SILENCE_EXPERIMENTAL_FILESYSTEM_DEPRECATION_WARNING;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(SolutionDir)3rdparty\include;$(SolutionDir)..\xplat\client;$(SolutionDir)..\xplat\utils;$(SolutionDir)3rdparty\Simple-Web-Server\;$(SolutionDir)3rdparty\Simple-WebSocket-Server\;$(SolutionDir)..\xplat\3rdparty\CxxUrl\;$(SolutionDir)MetaDefenderDriveLiveScan;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>precomp.h</PrecompiledHeaderFile>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <AdditionalOptions>/Zc:__cplusplus</AdditionalOptions>
+      <Optimization>Full</Optimization>
+    </ClCompile>
+    <Link>
+      <!-- FD-8431 (CWE-427): the DLLs the exe still imports at start (boost, yaml-cpp, sqlite, z, the C++ runtime) are
+           shipped beside it and import only KnownDLLs, so this flag (its folder, then System32) is not what keeps a
+           Windows DLL planted beside it from loading: the delay-loading below and DllSearch.cpp are. It keeps the
+           current directory and PATH out of the search for those imports. -->
+      <AdditionalOptions>/DEPENDENTLOADFLAG:0xA00 %(AdditionalOptions)</AdditionalOptions>
+      <!-- FD-8431 (CWE-427): Windows searches the exe's folder before System32 for every import loaded at start-up, so
+           nothing that imports a Windows DLL outside KnownDLLs is: these are loaded by DllSearch.cpp, Windows' from
+           System32 and the shipped ones from the exe's folder, before main(). Keep in step with dll_search::kSystemDlls
+           and kShippedDlls; CreatorTest's DllSearchTest reads the built exe's imports. -->
+      <DelayLoadDLLs>version.dll;mpr.dll;crypt32.dll;mswsock.dll;libcrypto-3-x64.dll;libssl-3-x64.dll;libcurl.dll;zip.dll;bcrypt.dll;wevtapi.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalDependencies>boost_atomic-vc143-mt-x64-1_91.lib;boost_filesystem-vc143-mt-x64-1_91.lib;boost_container-vc143-mt-x64-1_91.lib;boost_context-vc143-mt-x64-1_91.lib;boost_date_time-vc143-mt-x64-1_91.lib;boost_process-vc143-mt-x64-1_91.lib;SQLiteCpp.lib;z.lib;delayimp.lib;version.lib;libssl.lib;sqlite3.lib;yaml-cpp.lib;libcurl.lib;zip.lib;libcrypto.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)3rdparty\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>if not exist $(TargetDir)\tools mkdir $(TargetDir)\tools
+if not exist $(TargetDir)\scripts mkdir $(TargetDir)\scripts
+copy /Y "$(SolutionDir)$(Configuration)\GetDeploymentID\$(Platform)\GetDeploymentID.exe" "$(OutDir)tools\GetDeploymentID.exe"
+xcopy /S /Y /D "$(SolutionDir)NewMetaDefender-Drive-Creator\scripts" "$(OutDir)scripts\"
+::xcopy /S /Y /D "$(SolutionDir)..\fs\dist\mdd-pkg.dd" "$(OutDir)current\mdd-pkg.dd\"
+::copy /Y "$(SolutionDir)..\fs\dist\mdd-dd.yml" "$(OutDir)current\mdd-dd.yml"
+::copy /Y "$(SolutionDir)NewMetaDefender-Drive-Creator\upgrade_url\upgrade_url" "$(OutDir)upgrade_url"
+xcopy /S /Y /D "$(SolutionDir)NewMetaDefender-Drive-Creator\tools" "$(OutDir)tools"
+xcopy /S /Y /D "$(SolutionDir)3rdparty\bin" "$(OutDir)"</Command>
+    </PostBuildEvent>
+    <ResourceCompile>
+      <PreprocessorDefinitions>VERSION_TOOLKIT_MAJOR=$(versionMajor);VERSION_TOOLKIT_MINOR=$(versionMinor);VERSION_TOOLKIT_PATCH_MAJOR=$(patchMajor);VERSION_TOOLKIT_PATCH_MINOR=$(patchMinor);VERSION_TOOLKIT_SUFFIX=$(versionSuffix);%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <!-- FD-8540: QA builds only. The QA TeamCity configuration sets the environment variable DTK_TEST_HOOKS=1, which
+       compiles in the test launch mode (no-launch-ui and api-port arguments, see LaunchModeLogic.h). The release
+       configuration does not set it, so a release build ignores those arguments. -->
+  <ItemDefinitionGroup Condition="'$(DTK_TEST_HOOKS)' == '1'">
+    <ClCompile>
+      <PreprocessorDefinitions>DTK_TEST_HOOKS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\xplat\3rdparty\json11\json11.cpp" />
+    <ClCompile Include="..\..\xplat\mdd\slots\ConfigSlots.cpp" />
+    <ClCompile Include="..\..\xplat\3rdparty\CxxUrl\url.cpp" />
+    <ClCompile Include="..\..\xplat\utils\EzCurl.cpp" />
+    <ClCompile Include="Activation.cpp" />
+    <ClCompile Include="cached_reports.cpp" />
+    <ClCompile Include="CertificateManager.cpp" />
+    <ClCompile Include="CopyWithProgress.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Encryption.cpp" />
+    <ClCompile Include="Fusion\Fusion.cpp" />
+    <ClCompile Include="Fusion\FusionActionLogs.cpp" />
+    <ClCompile Include="Fusion\FusionCmFiles.cpp" />
+    <ClCompile Include="Fusion\FusionCmSlots.cpp" />
+    <ClCompile Include="Fusion\FusionConfigSlots.cpp" />
+    <ClCompile Include="Fusion\FusionEnroll.cpp" />
+    <ClCompile Include="Fusion\FusionHashList.cpp" />
+    <ClCompile Include="Fusion\FusionHeartbeat.cpp" />
+    <ClCompile Include="Fusion\FusionInSession.cpp" />
+    <ClCompile Include="Fusion\FusionKiosk.cpp" />
+    <ClCompile Include="Fusion\FusionReports.cpp" />
+    <ClCompile Include="Fusion\FusionSettings.cpp" />
+    <ClCompile Include="Fusion\FusionUtils.cpp" />
+    <ClCompile Include="Fusion\FusionVpack.cpp" />
+    <ClCompile Include="NetworkMonitor.cpp" />
+    <ClCompile Include="network_tools.cpp" />
+    <ClCompile Include="RegistryData.cpp" />
+    <ClCompile Include="ScanReport.cpp" />
+    <ClCompile Include="sqlitedb.cpp" />
+    <ClCompile Include="DllSearch.cpp">
+      <!-- Runs before the C++ initialisers: Win32 only, no precompiled header. -->
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="DDFlash.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="EngineManager.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="FlashManager.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="HCurl.cpp" />
+    <ClCompile Include="IFlashImage.cpp" />
+    <ClCompile Include="IProcess.cpp" />
+    <ClCompile Include="main.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="MDDrivePhysicalDisk.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="middleware.cpp" />
+    <ClCompile Include="MonitorUsbEvent.cpp" />
+    <ClCompile Include="MsgServer.cpp" />
+    <ClCompile Include="NullProcess.cpp" />
+    <ClCompile Include="CmImageUpdate.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="CmImageUpdateLogic.cpp" />
+    <ClCompile Include="OtpDbChangeLogic.cpp" />
+    <ClCompile Include="CmUnenrollLogic.cpp" />
+    <ClCompile Include="SupportPackageLogic.cpp" />
+    <ClCompile Include="ToolkitSupportPackage.cpp" />
+    <ClCompile Include="HostDiagnostics.cpp" />
+    <ClCompile Include="HostDiagnosticsLogic.cpp" />
+    <ClCompile Include="DriveFilesBackup.cpp" />
+    <ClCompile Include="OnlineUpdater.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="EnginePackageDownloader.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="StagedDownload.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="CopyEngineProcess.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="precomp.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="string_utils.cpp" />
+    <ClCompile Include="ToolkitUpgrade.cpp" />
+    <ClCompile Include="Upgrade.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="USBProcess.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="USBUtils.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="utils.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="DriveHashList.cpp" />
+    <ClCompile Include="WhitelistCsv.cpp" />
+    <ClCompile Include="WsServer.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\xplat\client\Retry.h" />
+    <ClInclude Include="..\3rdparty\Simple-WebSocket-Server\server_ws.hpp" />
+    <ClInclude Include="Activation.h" />
+    <ClInclude Include="api.h" />
+    <ClInclude Include="cached_reports.h" />
+    <ClInclude Include="CertificateManager.h" />
+    <ClInclude Include="CopyWithProgress.h" />
+    <ClInclude Include="DriveAPI.h" />
+    <ClInclude Include="Encryption.h" />
+    <ClInclude Include="Fusion\Fusion.h" />
+    <ClInclude Include="msapi_utf8.h" />
+    <ClInclude Include="NetworkMonitor.h" />
+    <ClInclude Include="network_tools.h" />
+    <ClInclude Include="PublicKey.h" />
+    <ClInclude Include="RegistryData.h" />
+    <ClInclude Include="ScanReport.h" />
+    <ClInclude Include="settings.h" />
+    <ClInclude Include="SignYaml.h" />
+    <ClInclude Include="StagedNames.h" />
+    <ClInclude Include="sqlitedb.h" />
+    <ClInclude Include="DDFlash.h" />
+    <ClInclude Include="DllSearch.h" />
+    <ClInclude Include="EngineDownloadState.h" />
+    <ClInclude Include="EngineManager.h" />
+    <ClInclude Include="EngineUpdateState.h" />
+    <ClInclude Include="EventSink.h" />
+    <ClInclude Include="FlashManager.h" />
+    <ClInclude Include="HCurl.h" />
+    <ClInclude Include="IFlashImage.h" />
+    <ClInclude Include="IProcess.h" />
+    <ClInclude Include="MDDrivePhysicalDisk.h" />
+    <ClInclude Include="middleware.h" />
+    <ClInclude Include="MonitorUsbEvent.h" />
+    <ClInclude Include="MsgServer.h" />
+    <ClInclude Include="NullProcess.h" />
+    <ClInclude Include="CmImageUpdate.h" />
+    <ClInclude Include="CmImageUpdateLogic.h" />
+    <ClInclude Include="OtpDbChangeLogic.h" />
+    <ClInclude Include="CmUnenrollLogic.h" />
+    <ClInclude Include="SupportPackageLogic.h" />
+    <ClInclude Include="ToolkitSupportPackage.h" />
+    <ClInclude Include="HostDiagnostics.h" />
+    <ClInclude Include="HostDiagnosticsLogic.h" />
+    <ClInclude Include="UpdateCheckLogic.h" />
+    <ClInclude Include="EngineDownloadLogic.h" />
+    <ClInclude Include="EnginePackageDownloader.h" />
+    <ClInclude Include="StagedDownload.h" />
+    <ClInclude Include="EjectLogic.h" />
+    <ClInclude Include="LaunchModeLogic.h" />
+    <ClInclude Include="FlashTargetLogic.h" />
+    <ClInclude Include="ImageChunkWrite.h" />
+    <ClInclude Include="HeartbeatLoop.h" />
+    <ClInclude Include="CmUpgradeLogic.h" />
+    <ClInclude Include="CmUpdatePreferenceLogic.h" />
+    <ClInclude Include="DriveFilesBackup.h" />
+    <ClInclude Include="DriveOperations.h" />
+    <ClInclude Include="CmSlotUrls.h" />
+    <ClInclude Include="CmSlotDefaults.h" />
+    <ClInclude Include="EnrollAttemptLogic.h" />
+    <ClInclude Include="CmSlotLogic.h" />
+    <ClInclude Include="CmSettingsApplyLogic.h" />
+    <ClInclude Include="OtpWriteError.h" />
+    <ClInclude Include="OtpDatabaseBackup.h" />
+    <ClInclude Include="CmSlotTypes.h" />
+    <ClInclude Include="Fusion\FusionInternal.h" />
+    <ClInclude Include="EnrollPlanLogic.h" />
+    <ClInclude Include="OnlineUpdater.h" />
+    <ClInclude Include="CopyEngineProcess.h" />
+    <ClInclude Include="precomp.h" />
+    <ClInclude Include="PredefinedUSBs.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="string_utils.h" />
+    <ClInclude Include="ToolkitUpgrade.h" />
+    <ClInclude Include="Upgrade.h" />
+    <ClInclude Include="USBProcess.h" />
+    <ClInclude Include="USBUtils.h" />
+    <ClInclude Include="utils.h" />
+    <ClInclude Include="Version.h" />
+    <ClInclude Include="DriveHashList.h" />
+    <ClInclude Include="SmartScanEngineList.h" />
+    <ClInclude Include="DriveDeviceType.h" />
+    <ClInclude Include="CmDeviceFamily.h" />
+    <ClInclude Include="CmProfileRepair.h" />
+    <ClInclude Include="VersionCompare.h" />
+    <ClInclude Include="WhitelistCsv.h" />
+    <ClInclude Include="WsServer.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\OPSWAT.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="NewMetaDefender-Drive-Creator.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="NewMetaDefender-Drive-Creator.rc2" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

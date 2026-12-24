@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="756" viewBox="0 0 1000 756" role="img" aria-label="Packet IPv4 đi qua kernel Linux">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Packet IPv4 đi qua kernel Linux</title></defs>
+<rect x="0.5" y="0.5" width="999" height="755" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Packet IPv4 đi qua kernel Linux</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Ba đường đi: nhận cho chính máy, chuyển tiếp, và gửi từ socket. Tên hàm theo Linux v6.8</text>
+<text x="170.0" y="86.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Nhận</text>
+<text x="500.0" y="86.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Chuyển tiếp và đi ra</text>
+<text x="830.0" y="86.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Gửi</text>
+<rect x="78.3" y="99.0" width="183.4" height="26.0" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="170.0" y="112.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">frame IPv4 từ card mạng</text>
+<rect x="761.0" y="99.0" width="138.1" height="26.0" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="830.0" y="112.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">socket gửi dữ liệu</text>
+<line x1="170.0" y1="125.0" x2="170.0" y2="134.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<line x1="830.0" y1="125.0" x2="830.0" y2="134.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="45.0" y="136.0" width="250.0" height="48.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="170.0" y="152.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_rcv</text>
+<text x="170.0" y="170.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kiểm version, IHL, checksum, độ dài</text>
+<line x1="170.0" y1="184.0" x2="170.0" y2="226.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="122.9" y="195.0" width="94.3" height="22.0" rx="11" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="170.0" y="206.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">PREROUTING</text>
+<rect x="45.0" y="228.0" width="250.0" height="48.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="170.0" y="244.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_route_input_noref</text>
+<text x="170.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tra route: của máy, chuyển hay bỏ</text>
+<line x1="170.0" y1="276.0" x2="170.0" y2="318.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<text x="162.0" y="298.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">đích là của máy</text>
+<rect x="45.0" y="320.0" width="250.0" height="48.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="170.0" y="336.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_local_deliver</text>
+<text x="170.0" y="354.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ghép fragment</text>
+<line x1="170.0" y1="368.0" x2="170.0" y2="410.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="140.9" y="379.0" width="58.1" height="22.0" rx="11" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="170.0" y="390.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">INPUT</text>
+<rect x="45.0" y="412.0" width="250.0" height="48.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="170.0" y="428.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">tcp_v4_rcv, udp_rcv</text>
+<text x="170.0" y="446.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chọn theo field Protocol</text>
+<line x1="170.0" y1="460.0" x2="170.0" y2="513.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="94.9" y="515.0" width="150.2" height="26.0" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="170.0" y="528.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">socket nhận dữ liệu</text>
+<line x1="295.0" y1="252.0" x2="500.0" y2="252.0" stroke="#0f172a" stroke-width="2"/>
+<line x1="500.0" y1="252.0" x2="500.0" y2="318.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<text x="417.5" y="240.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đích là máy khác, ip_forward bật</text>
+<rect x="375.0" y="320.0" width="250.0" height="48.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="500.0" y="336.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_forward</text>
+<text x="500.0" y="354.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kiểm TTL rồi trừ 1, so với MTU</text>
+<line x1="500.0" y1="368.0" x2="500.0" y2="410.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="463.7" y="379.0" width="72.6" height="22.0" rx="11" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500.0" y="390.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">FORWARD</text>
+<rect x="375.0" y="412.0" width="250.0" height="48.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="500.0" y="428.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_output</text>
+<text x="500.0" y="446.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chung cho cả hai đường</text>
+<line x1="500.0" y1="460.0" x2="500.0" y2="502.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="449.3" y="471.0" width="101.5" height="22.0" rx="11" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500.0" y="482.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">POSTROUTING</text>
+<rect x="375.0" y="504.0" width="250.0" height="48.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="500.0" y="520.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_finish_output</text>
+<text x="500.0" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cắt fragment nếu lớn hơn MTU</text>
+<line x1="500.0" y1="552.0" x2="500.0" y2="594.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="375.0" y="596.0" width="250.0" height="48.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="500.0" y="612.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_finish_output2</text>
+<text x="500.0" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tìm MAC chặng kế, ARP khi cần</text>
+<line x1="500.0" y1="644.0" x2="500.0" y2="669.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="423.6" y="671.0" width="152.9" height="26.0" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500.0" y="684.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">frame ra card mạng</text>
+<rect x="705.0" y="136.0" width="250.0" height="48.0" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="830.0" y="152.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_queue_xmit, ip_make_skb</text>
+<text x="830.0" y="170.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dựng header: địa chỉ, TTL, ID, DF</text>
+<line x1="830.0" y1="184.0" x2="830.0" y2="226.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="705.0" y="228.0" width="250.0" height="48.0" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="830.0" y="244.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">ip_local_out</text>
+<text x="830.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">điền Total Length và checksum</text>
+<line x1="830.0" y1="276.0" x2="830.0" y2="436.0" stroke="#0f172a" stroke-width="2"/>
+<line x1="830.0" y1="436.0" x2="627.0" y2="436.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="797.3" y="345.0" width="65.4" height="22.0" rx="11" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="830.0" y="356.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">OUTPUT</text>
+<rect x="178.4" y="722.0" width="26" height="16" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="212.4" y="730.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Nhận</text>
+<rect x="274.5" y="722.0" width="26" height="16" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="308.5" y="730.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Chuyển tiếp và đi ra</text>
+<rect x="468.4" y="722.0" width="26" height="16" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="502.4" y="730.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Gửi</text>
+<rect x="552.3" y="722.0" width="26" height="16" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="586.3" y="730.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Hook của netfilter, nơi iptables chạy</text>
+</svg>

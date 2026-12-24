@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="639" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <text x="500" y="40" text-anchor="middle" font-size="21" font-weight="bold" fill="#0f172a">HKDF-SHA256 với ca A.1 của RFC 5869</text>
+  <text x="500" y="62" text-anchor="middle" font-size="13" fill="#64748b">Extract biến IKM 22 byte thành PRK 32 byte. Expand gọi HMAC hai lần rồi giữ 42 byte đầu.</text>
+
+  <!-- 1. Extract -->
+  <text x="40" y="104" font-size="15" font-weight="bold" fill="#0f172a">1. Extract</text>
+  <rect x="250" y="84" width="170" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="335" y="105" text-anchor="middle" font-size="14" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">salt</text>
+  <text x="335" y="125" text-anchor="middle" font-size="13" fill="#334155">13 byte, công khai</text>
+  <line x1="335" y1="136" x2="335" y2="175" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="343" y="161" font-size="12" fill="#334155">khóa HMAC</text>
+
+  <rect x="40" y="180" width="150" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="115" y="203" text-anchor="middle" font-size="14" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">IKM</text>
+  <text x="115" y="223" text-anchor="middle" font-size="13" fill="#334155">22 byte, bí mật</text>
+  <line x1="190" y1="208" x2="249" y2="208" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="219" y="199" text-anchor="middle" font-size="12" fill="#334155">message</text>
+
+  <rect x="250" y="176" width="170" height="64" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="335" y="201" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">HKDF-Extract</text>
+  <text x="335" y="222" text-anchor="middle" font-size="12" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#334155">HMAC-SHA256</text>
+  <line x1="420" y1="208" x2="499" y2="208" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="500" y="180" width="150" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="575" y="203" text-anchor="middle" font-size="14" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">PRK</text>
+  <text x="575" y="223" text-anchor="middle" font-size="13" fill="#334155">32 byte, bí mật</text>
+
+  <!-- 2. Expand -->
+  <text x="40" y="296" font-size="15" font-weight="bold" fill="#0f172a">2. Expand</text>
+  <path d="M575,236 V286" fill="none" stroke="#334155" stroke-width="2"/>
+  <path d="M470,286 H800" fill="none" stroke="#334155" stroke-width="2"/>
+  <line x1="470" y1="286" x2="470" y2="327" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="800" y1="286" x2="800" y2="327" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="588" y="277" font-size="12" fill="#334155">khóa HMAC = PRK</text>
+
+  <line x1="300" y1="368" x2="379" y2="368" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="339" y="359" text-anchor="middle" font-size="12" fill="#334155">T(0) rỗng</text>
+
+  <rect x="380" y="328" width="230" height="80" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="495" y="352" text-anchor="middle" font-size="14" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">T(1)</text>
+  <text x="495" y="372" text-anchor="middle" font-size="12" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#334155">HMAC(PRK, info | 01)</text>
+  <text x="495" y="393" text-anchor="middle" font-size="12" fill="#334155">message 11 byte</text>
+
+  <line x1="610" y1="368" x2="689" y2="368" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="649" y="359" text-anchor="middle" font-size="12" fill="#334155">T(1)</text>
+
+  <rect x="690" y="328" width="270" height="80" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="825" y="352" text-anchor="middle" font-size="14" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">T(2)</text>
+  <text x="825" y="372" text-anchor="middle" font-size="12" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#334155">HMAC(PRK, T(1) | info | 02)</text>
+  <text x="825" y="393" text-anchor="middle" font-size="12" fill="#334155">message 43 byte</text>
+
+  <rect x="40" y="430" width="170" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="125" y="451" text-anchor="middle" font-size="14" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">info</text>
+  <text x="125" y="471" text-anchor="middle" font-size="13" fill="#334155">10 byte, công khai</text>
+  <path d="M210,456 H880" fill="none" stroke="#334155" stroke-width="2"/>
+  <line x1="560" y1="456" x2="560" y2="409" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="880" y1="456" x2="880" y2="409" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="300" y="448" font-size="12" fill="#334155">info vào mọi khối, theo sau là byte đếm 01, 02</text>
+
+  <!-- 3. OKM -->
+  <text x="40" y="547" font-size="15" font-weight="bold" fill="#0f172a">3. OKM, 42 byte</text>
+  <rect x="230" y="520" width="352" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="406" y="547" text-anchor="middle" font-size="13" fill="#0f172a">T(1), 32 byte</text>
+  <rect x="582" y="520" width="110" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="637" y="547" text-anchor="middle" font-size="13" fill="#0f172a">T(2), 10 byte</text>
+  <rect x="692" y="520" width="242" height="44" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="813" y="547" text-anchor="middle" font-size="12" fill="#64748b">22 byte cuối của T(2) bị bỏ</text>
+
+  <!-- legend -->
+  <rect x="150" y="597" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="174" y="610" font-size="13" fill="#334155">công khai</text>
+  <rect x="300" y="597" width="16" height="16" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="324" y="610" font-size="13" fill="#334155">bí mật</text>
+  <rect x="430" y="597" width="16" height="16" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="454" y="610" font-size="13" fill="#334155">một lần gọi HMAC-SHA256</text>
+  <rect x="670" y="597" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="694" y="610" font-size="13" fill="#334155">byte sinh ra nhưng không dùng</text>
+</svg>

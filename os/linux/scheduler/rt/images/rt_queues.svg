@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-label="Bitmap 101 bit của rt_prio_array, bit 49 và bit 79 bằng 1, kernel chọn task đầu danh sách ở bit 49; bên dưới là bốn luật xếp hàng">
+<title>Bitmap 101 bit của rt_prio_array, bit 49 và bit 79 bằng 1, kernel chọn task đầu danh sách ở bit 49; bên dưới là bốn luật xếp hàng</title>
+<defs><marker id="head_94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="679" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Hàng đợi của lớp realtime trên một CPU</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mỗi mức ưu tiên là một danh sách FIFO. Bitmap đánh dấu danh sách nào có task; kernel chạy task đầu danh sách ứng với bit 1 đầu tiên.</text>
+<text x="50.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">bitmap</text>
+<text x="270.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">giá trị</text>
+<text x="340.0" y="104.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">queue[bit]</text>
+<rect x="40.0" y="124.0" width="190.0" height="44.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="54.0" y="139.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">bit 0 - 48</text>
+<text x="54.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">mức 99 tới 51</text>
+<rect x="250.0" y="124.0" width="40.0" height="44.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="270.0" y="147.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">0</text>
+<text x="340.0" y="146.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">danh sách rỗng</text>
+<rect x="40.0" y="176.0" width="190.0" height="44.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="54.0" y="191.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">bit 49</text>
+<text x="54.0" y="208.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">FIFO 50</text>
+<rect x="250.0" y="176.0" width="40.0" height="44.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="270.0" y="199.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<rect x="330.0" y="183.0" width="136.4" height="30.0" rx="15.0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.2"/>
+<text x="398.2" y="199.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">irq/186-iwlwifi</text>
+<path d="M469.4,198.0 L487.4,198.0" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<rect x="492.4" y="183.0" width="71.4" height="30.0" rx="15.0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="528.1" y="199.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#065f46" text-anchor="middle" font-weight="normal" dominant-baseline="middle">loop a</text>
+<path d="M566.8,198.0 L584.8,198.0" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_94a3b8)"/>
+<rect x="589.8" y="183.0" width="71.4" height="30.0" rx="15.0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="625.4" y="199.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#065f46" text-anchor="middle" font-weight="normal" dominant-baseline="middle">loop b</text>
+<rect x="40.0" y="228.0" width="190.0" height="44.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="54.0" y="243.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">bit 50 - 78</text>
+<text x="54.0" y="260.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">mức 49 tới 21</text>
+<rect x="250.0" y="228.0" width="40.0" height="44.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="270.0" y="251.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">0</text>
+<text x="340.0" y="250.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">danh sách rỗng</text>
+<rect x="40.0" y="280.0" width="190.0" height="44.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="54.0" y="295.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">bit 79</text>
+<text x="54.0" y="312.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">RR 20</text>
+<rect x="250.0" y="280.0" width="40.0" height="44.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="270.0" y="303.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<rect x="330.0" y="287.0" width="136.4" height="30.0" rx="15.0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="398.2" y="303.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#065f46" text-anchor="middle" font-weight="normal" dominant-baseline="middle">thread âm thanh</text>
+<rect x="40.0" y="332.0" width="190.0" height="44.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="54.0" y="347.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">bit 80 - 99</text>
+<text x="54.0" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">mức 19 tới 1</text>
+<rect x="250.0" y="332.0" width="40.0" height="44.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="270.0" y="355.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">0</text>
+<text x="340.0" y="354.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="normal" dominant-baseline="middle">danh sách rỗng</text>
+<rect x="40.0" y="384.0" width="190.0" height="44.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="54.0" y="399.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">bit 100</text>
+<text x="54.0" y="416.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">bit chặn cuối</text>
+<rect x="250.0" y="384.0" width="40.0" height="44.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="270.0" y="407.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<text x="340.0" y="406.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">luôn bằng 1 để việc tìm bit dừng lại</text>
+<rect x="423.2" y="158.0" width="69.5" height="20.0" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="458.0" y="168.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">được chọn</text>
+<text x="40.0" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">sched_find_first_bit() trả về 49, bit 1 đầu tiên, nên kernel chạy task đầu của queue[49].</text>
+<text x="40.0" y="486.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">Luật xếp hàng</text>
+<rect x="40.0" y="502.0" width="450.0" height="50.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="56.0" y="519.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3730a3" text-anchor="start" font-weight="700" dominant-baseline="middle">Task thức dậy</text>
+<text x="56.0" y="537.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">vào cuối danh sách của mức mình</text>
+<rect x="510.0" y="502.0" width="450.0" height="50.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="526.0" y="519.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3730a3" text-anchor="start" font-weight="700" dominant-baseline="middle">Bị mức cao hơn lấy CPU</text>
+<text x="526.0" y="537.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">vẫn đứng đầu danh sách</text>
+<rect x="40.0" y="562.0" width="450.0" height="50.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="56.0" y="579.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3730a3" text-anchor="start" font-weight="700" dominant-baseline="middle">Task RR hết 100 ms</text>
+<text x="56.0" y="597.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">xuống cuối danh sách, nếu có task cùng mức</text>
+<rect x="510.0" y="562.0" width="450.0" height="50.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="526.0" y="579.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3730a3" text-anchor="start" font-weight="700" dominant-baseline="middle">sched_yield()</text>
+<text x="526.0" y="597.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">xuống cuối danh sách của mức mình</text>
+<rect x="190.8" y="646.0" width="18.0" height="16.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="216.8" y="654.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bit 1: danh sách có task</text>
+<rect x="388.4" y="646.0" width="18.0" height="16.0" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.2"/>
+<text x="414.4" y="654.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">task được chọn</text>
+<rect x="533.6" y="646.0" width="18.0" height="16.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="559.6" y="654.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">task đang chờ</text>
+<rect x="672.3" y="646.0" width="18.0" height="16.0" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="698.3" y="654.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">luật xếp hàng</text>
+</svg>

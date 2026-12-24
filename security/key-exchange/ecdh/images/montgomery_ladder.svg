@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+</defs>
+<rect x="1" y="1" width="998" height="498" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="500.0" y="38.0" font-size="21" fill="#0f172a" font-weight="bold" text-anchor="middle">Montgomery ladder</text>
+<text x="500.0" y="62.0" font-size="13" fill="#64748b" font-weight="normal" text-anchor="middle">Mỗi bit một phép cộng và một phép nhân đôi, luôn giữ R1 - R0 = P</text>
+<rect x="150" y="84" width="300" height="66" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="300.0" y="122.2" font-size="15" fill="#0f172a" font-weight="normal" text-anchor="middle">bit = 0:  R0 ← 2·R0,  R1 ← R0 + R1</text>
+<rect x="550" y="84" width="300" height="66" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="700.0" y="122.2" font-size="15" fill="#0f172a" font-weight="normal" text-anchor="middle">bit = 1:  R0 ← R0 + R1,  R1 ← 2·R1</text>
+<text x="500.0" y="186.0" font-size="14" fill="#334155" font-weight="normal" text-anchor="middle">Vết của k = 13 = 01101 (5 bit), P = G = (5, 1) trên y² = x³ + 2x + 2 trên F<tspan dy="4" font-size="11">17</tspan></text>
+<text x="40.0" y="284.0" font-size="15" fill="#0f172a" font-weight="bold" text-anchor="middle">R0</text>
+<text x="40.0" y="404.0" font-size="15" fill="#0f172a" font-weight="bold" text-anchor="middle">R1</text>
+<text x="125.0" y="232.0" font-size="13" fill="#334155" font-weight="bold" text-anchor="middle">đầu</text>
+<rect x="70" y="250" width="110" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="125.0" y="283.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">O</text>
+<rect x="70" y="370" width="110" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="125.0" y="393.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">1G</text>
+<text x="125.0" y="413.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(5, 1)</text>
+<text x="275.0" y="232.0" font-size="13" fill="#334155" font-weight="bold" text-anchor="middle">i = 4, bit 0</text>
+<rect x="220" y="250" width="110" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="275.0" y="283.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">O</text>
+<rect x="220" y="370" width="110" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="275.0" y="393.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">1G</text>
+<text x="275.0" y="413.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(5, 1)</text>
+<line x1="180.0" y1="279.0" x2="218.0" y2="279.0" stroke="#ea580c" stroke-width="2" marker-end="url(#a-orange)"/>
+<line x1="180.0" y1="399.0" x2="218.0" y2="399.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="180.0" y1="302.0" x2="218.0" y2="378.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<text x="425.0" y="232.0" font-size="13" fill="#334155" font-weight="bold" text-anchor="middle">i = 3, bit 1</text>
+<rect x="370" y="250" width="110" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="425.0" y="273.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">1G</text>
+<text x="425.0" y="293.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(5, 1)</text>
+<rect x="370" y="370" width="110" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="425.0" y="393.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">2G</text>
+<text x="425.0" y="413.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(6, 3)</text>
+<line x1="330.0" y1="279.0" x2="368.0" y2="279.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="330.0" y1="376.0" x2="368.0" y2="300.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="330.0" y1="399.0" x2="368.0" y2="399.0" stroke="#ea580c" stroke-width="2" marker-end="url(#a-orange)"/>
+<text x="575.0" y="232.0" font-size="13" fill="#334155" font-weight="bold" text-anchor="middle">i = 2, bit 1</text>
+<rect x="520" y="250" width="110" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="575.0" y="273.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">3G</text>
+<text x="575.0" y="293.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(10, 6)</text>
+<rect x="520" y="370" width="110" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="575.0" y="393.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">4G</text>
+<text x="575.0" y="413.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(3, 1)</text>
+<line x1="480.0" y1="279.0" x2="518.0" y2="279.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="480.0" y1="376.0" x2="518.0" y2="300.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="480.0" y1="399.0" x2="518.0" y2="399.0" stroke="#ea580c" stroke-width="2" marker-end="url(#a-orange)"/>
+<text x="725.0" y="232.0" font-size="13" fill="#334155" font-weight="bold" text-anchor="middle">i = 1, bit 0</text>
+<rect x="670" y="250" width="110" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="725.0" y="273.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">6G</text>
+<text x="725.0" y="293.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(16, 13)</text>
+<rect x="670" y="370" width="110" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="725.0" y="393.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">7G</text>
+<text x="725.0" y="413.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(0, 6)</text>
+<line x1="630.0" y1="279.0" x2="668.0" y2="279.0" stroke="#ea580c" stroke-width="2" marker-end="url(#a-orange)"/>
+<line x1="630.0" y1="399.0" x2="668.0" y2="399.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="630.0" y1="302.0" x2="668.0" y2="378.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<text x="875.0" y="232.0" font-size="13" fill="#334155" font-weight="bold" text-anchor="middle">i = 0, bit 1</text>
+<rect x="820" y="250" width="110" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="875.0" y="273.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">13G</text>
+<text x="875.0" y="293.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(16, 4)</text>
+<rect x="820" y="370" width="110" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="875.0" y="393.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">14G</text>
+<text x="875.0" y="413.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">(9, 1)</text>
+<line x1="780.0" y1="279.0" x2="818.0" y2="279.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="780.0" y1="376.0" x2="818.0" y2="300.0" stroke="#2563eb" stroke-width="2" marker-end="url(#a-blue)"/>
+<line x1="780.0" y1="399.0" x2="818.0" y2="399.0" stroke="#ea580c" stroke-width="2" marker-end="url(#a-orange)"/>
+<line x1="204.0" y1="470.0" x2="224.0" y2="470.0" stroke="#ea580c" stroke-width="2.5"/>
+<text x="232.0" y="475.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">nhân đôi</text>
+<line x1="324.0" y1="470.0" x2="344.0" y2="470.0" stroke="#2563eb" stroke-width="2.5"/>
+<text x="352.0" y="475.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">cộng R0 + R1</text>
+<rect x="476.0" y="462.0" width="20" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="504.0" y="475.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">R0 = [k &gt;&gt; i] P</text>
+<rect x="652.0" y="462.0" width="20" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="680.0" y="475.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">R1 = R0 + P</text>
+</svg>

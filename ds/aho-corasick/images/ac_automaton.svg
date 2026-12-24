@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="600" viewBox="0 0 1040 600" role="img" aria-label="Automaton Aho-Corasick của he, she, his, hers">
+<title>Automaton Aho-Corasick của he, she, his, hers</title>
+<defs>
+<marker id="head_b45309_5" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="1039" height="599" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="520.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Automaton Aho-Corasick của he, she, his, hers</text>
+<text x="520.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Failure link trỏ tới hậu tố dài nhất cũng là tiền tố của một mẫu. Node không vẽ failure link thì trỏ về gốc</text>
+<path d="M158.0,290.0 C200.0,290.0 200.0,175.0 242.0,175.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M158.0,290.0 C200.0,290.0 200.0,410.0 242.0,410.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M338.0,175.0 C380.0,175.0 380.0,130.0 422.0,130.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M338.0,175.0 C380.0,175.0 380.0,250.0 422.0,250.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M518.0,130.0 C560.0,130.0 560.0,130.0 602.0,130.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M698.0,130.0 C740.0,130.0 740.0,130.0 782.0,130.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M518.0,250.0 C560.0,250.0 560.0,250.0 602.0,250.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M338.0,410.0 C380.0,410.0 380.0,410.0 422.0,410.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M518.0,410.0 C560.0,410.0 560.0,410.0 602.0,410.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="190.1" y="222.5" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="200.0" y="232.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">h</text>
+<rect x="190.1" y="340.0" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="200.0" y="350.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">s</text>
+<rect x="370.1" y="142.5" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="380.0" y="152.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">e</text>
+<rect x="370.1" y="202.5" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="380.0" y="212.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">i</text>
+<rect x="550.1" y="120.0" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="560.0" y="130.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">r</text>
+<rect x="730.1" y="120.0" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="740.0" y="130.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">s</text>
+<rect x="550.1" y="240.0" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="560.0" y="250.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">s</text>
+<rect x="370.1" y="400.0" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="380.0" y="410.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">h</text>
+<rect x="550.1" y="400.0" width="19.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="560.0" y="410.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">e</text>
+<path d="M455,388 C440,330 330,250 310,198" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#head_b45309_5)"/>
+<path d="M632,388 C612,318 585,230 492,153" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#head_b45309_5)"/>
+<path d="M626,270 C560,330 380,360 318,388" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#head_b45309_5)"/>
+<path d="M830,152 L830,460 C830,500 800,505 760,505 L330,505 C300,505 290,490 290,435" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#head_b45309_5)"/>
+<rect x="360.3" y="258.0" width="55.4" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="388.0" y="268.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#b45309" text-anchor="middle" font-weight="400" dominant-baseline="middle">sh → h</text>
+<rect x="489.2" y="190.0" width="221.5" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="600.0" y="200.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#b45309" text-anchor="middle" font-weight="400" dominant-baseline="middle">she → he, cũng là output link</text>
+<rect x="468.7" y="320.0" width="62.6" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="330.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#b45309" text-anchor="middle" font-weight="400" dominant-baseline="middle">his → s</text>
+<rect x="525.1" y="495.0" width="69.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="560.0" y="505.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#b45309" text-anchor="middle" font-weight="400" dominant-baseline="middle">hers → s</text>
+<rect x="62.0" y="268.0" width="96.0" height="44.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="110.0" y="290.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">gốc</text>
+<rect x="242.0" y="153.0" width="96.0" height="44.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="290.0" y="175.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">h</text>
+<rect x="422.0" y="108.0" width="96.0" height="44.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="470.0" y="130.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">he</text>
+<rect x="422.0" y="228.0" width="96.0" height="44.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="470.0" y="250.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">hi</text>
+<rect x="602.0" y="108.0" width="96.0" height="44.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="650.0" y="130.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">her</text>
+<rect x="782.0" y="108.0" width="96.0" height="44.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="830.0" y="130.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">hers</text>
+<rect x="602.0" y="228.0" width="96.0" height="44.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="650.0" y="250.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">his</text>
+<rect x="242.0" y="388.0" width="96.0" height="44.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="290.0" y="410.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">s</text>
+<rect x="422.0" y="388.0" width="96.0" height="44.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="470.0" y="410.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">sh</text>
+<rect x="602.0" y="388.0" width="96.0" height="44.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="650.0" y="410.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">she</text>
+<path d="M211.2,568.0 L237.2,568.0" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<text x="245.2" y="568.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">cạnh của trie</text>
+<path d="M361.2,568.0 L387.2,568.0" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="395.2" y="568.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">failure link</text>
+<circle cx="499.7" cy="568" r="5" fill="#6ee7b7"/>
+<text x="514.7" y="568.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">node kết thúc một mẫu</text>
+<circle cx="700.8" cy="568" r="5" fill="#93c5fd"/>
+<text x="715.8" y="568.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">node chỉ là tiền tố</text>
+</svg>

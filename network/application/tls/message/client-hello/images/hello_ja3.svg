@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="627" viewBox="0 0 1000 627" role="img" aria-label="JA3 của curl trong Wireshark">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>JA3 của curl trong Wireshark</title></defs>
+<rect x="0.5" y="0.5" width="999" height="626" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">JA3 của curl trong Wireshark</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Frame 4 của hello.pcap; ẩn các lớp dưới TLS và các dòng type, version, random, session ID, độ dài của Client Hello; extension thu gọn</text>
+<rect x="30.0" y="84.0" width="940.0" height="28.0" rx="6" fill="#e9e9ed" stroke="#c7c7cc" stroke-width="1.5"/>
+<text x="42.0" y="98.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">Frame 4: Client Hello, 583 byte trên dây</text>
+<text x="958.0" y="98.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6e7781" text-anchor="end" font-weight="normal" dominant-baseline="middle">Wireshark 3.6</text>
+<rect x="30.0" y="112.0" width="940.0" height="491.0" rx="0" fill="#ffffff" stroke="#c7c7cc" stroke-width="1.5"/>
+<path d="M42.0,123.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="56.0" y="127.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Transport Layer Security</text>
+<path d="M60.0,144.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="74.0" y="148.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">TLSv1.3 Record Layer: Handshake Protocol: Client Hello</text>
+<text x="92.0" y="169.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Content Type: Handshake (22)</text>
+<text x="92.0" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Version: TLS 1.0 (0x0301)</text>
+<text x="92.0" y="211.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Length: 512</text>
+<path d="M78.0,228.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="92.0" y="232.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Handshake Protocol: Client Hello</text>
+<path d="M97.5,248.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="253.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Cipher Suites (31 suites)</text>
+<path d="M97.5,269.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="274.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Compression Methods (1 method)</text>
+<path d="M97.5,290.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="295.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: server_name (len=20)</text>
+<path d="M97.5,311.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="316.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: ec_point_formats (len=4)</text>
+<path d="M97.5,332.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="337.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: supported_groups (len=22)</text>
+<path d="M97.5,353.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="358.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: next_protocol_negotiation (len=0)</text>
+<path d="M97.5,374.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="379.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: application_layer_protocol_negotiation (len=14)</text>
+<path d="M97.5,395.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="400.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: encrypt_then_mac (len=0)</text>
+<path d="M97.5,416.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="421.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: extended_master_secret (len=0)</text>
+<path d="M97.5,437.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="442.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: post_handshake_auth (len=0)</text>
+<path d="M97.5,458.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="463.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: signature_algorithms (len=42)</text>
+<path d="M97.5,479.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="484.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: supported_versions (len=5)</text>
+<path d="M97.5,500.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="505.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: psk_key_exchange_modes (len=2)</text>
+<path d="M97.5,521.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="526.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: key_share (len=38)</text>
+<path d="M97.5,542.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="110.0" y="547.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Extension: padding (len=174)</text>
+<text x="110.0" y="568.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">[JA3 Fullstring [truncated]: 771,4866-4867-4865-49196-49200-159-52393-52392-52394-49195-49199-158-49188-49192-107-49187-4919…</text>
+<text x="110.0" y="589.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">[JA3: 4ea056e63b7910cbf543f0c095064dfe]</text>
+</svg>

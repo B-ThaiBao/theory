@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" role="img" aria-label="Ba tầng Makefile do CMake sinh ra">
+<title>Ba tầng Makefile do CMake sinh ra</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="head_78350f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#78350f"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="529" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Ba tầng Makefile do CMake sinh ra</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Ví dụ: gõ make mdd trong thư mục build của MDD. Tầng trên gọi tầng dưới bằng $(MAKE).</text>
+<rect x="60" y="96" width="440" height="86" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="280.0" y="120.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Makefile</text>
+<text x="280.0" y="139.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Cổng vào: all, mdd, npm, vpack, install, package</text>
+<text x="280.0" y="158.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd: $(MAKE) -f CMakeFiles/Makefile2 mdd</text>
+<rect x="60" y="226" width="440" height="86" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="280.0" y="250.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">CMakeFiles/Makefile2</text>
+<text x="280.0" y="269.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Thứ tự giữa các target</text>
+<text x="280.0" y="288.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd.dir/all: yaml-cpp, mdd-hwid, MDProxy</text>
+<rect x="60" y="356" width="440" height="86" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="280.0" y="380.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">CMakeFiles/mdd.dir/build.make</text>
+<text x="280.0" y="399.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Rule cho từng file .o và lệnh link</text>
+<text x="280.0" y="418.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Engine.cpp.o: Engine.cpp compiler_depend.ts</text>
+<path d="M280,182 V224" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="292.0" y="203.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">$(MAKE)</text>
+<path d="M280,312 V354" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="292.0" y="333.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">$(MAKE)</text>
+<rect x="590" y="226" width="350" height="86" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="765.0" y="259.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">build.make của target khác</text>
+<text x="765.0" y="278.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">yaml-cpp, mdd-hwid, MDProxy chạy trước mdd</text>
+<path d="M500,269 H588" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#head_334155)"/>
+<text x="544.0" y="258.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trước</text>
+<rect x="590" y="334" width="350" height="40" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="765.0" y="354.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">flags.make: CXX_FLAGS, CXX_INCLUDES</text>
+<rect x="590" y="380" width="350" height="40" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="765.0" y="400.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">compiler_depend.make: header của từng file .o</text>
+<rect x="590" y="426" width="350" height="40" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="765.0" y="446.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">link.txt: lệnh link của mdd</text>
+<path d="M588,354 C545,354 545,380 502,380" fill="none" stroke="#78350f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<path d="M588,400 H502" fill="none" stroke="#78350f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<path d="M588,446 C545,446 545,420 502,420" fill="none" stroke="#78350f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<rect x="200.7" y="492" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="234.7" y="501.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Makefile make chạy theo</text>
+<rect x="431.1" y="492" width="22" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="465.1" y="501.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Target chạy trước</text>
+<rect x="612.4" y="492" width="22" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="646.4" y="501.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">File build.make đọc vào</text>
+</svg>

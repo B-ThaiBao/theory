@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="748" viewBox="0 0 1000 748" role="img" aria-label="Ca (a): nginx chuyển kết nối sang giao thức echo sau 101">
+<defs><marker id="m_0369a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker><marker id="m_7c3aed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m_059669" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="m_b45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Ca (a): nginx chuyển kết nối sang giao thức echo sau 101</title></defs>
+<rect x="0.5" y="0.5" width="999" height="747" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<line x1="110" y1="140" x2="110" y2="680" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="520" y1="140" x2="520" y2="680" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="890" y1="140" x2="890" y2="680" stroke="#cbd5e1" stroke-width="2"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Ca (a): nginx chuyển kết nối sang giao thức echo sau 101</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Frame theo capture ở laptop, số byte theo debug log của nginx. Không vẽ bắt tay TCP và các ACK.</text>
+<text x="110.0" y="116.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">client</text>
+<text x="110.0" y="131.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">laptop</text>
+<text x="520.0" y="116.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">nginx</text>
+<text x="520.0" y="131.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">web server, port 80</text>
+<text x="890.0" y="116.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">backend</text>
+<text x="890.0" y="131.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">127.0.0.1:8080</text>
+<line x1="110.0" y1="154.0" x2="520.0" y2="168.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="200.1" y="153.0" width="229.8" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 4: GET /chat, Upgrade: echo, 81 byte</text>
+<line x1="520.0" y1="184.0" x2="890.0" y2="198.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="619.5" y="183.0" width="171.1" height="16.0" rx="3" fill="#ffffff"/>
+<text x="705.0" y="191.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">request 80 byte, Upgrade: echo</text>
+<line x1="890.0" y1="224.0" x2="520.0" y2="238.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<rect x="626.0" y="223.0" width="158.1" height="16.0" rx="3" fill="#ffffff"/>
+<text x="705.0" y="231.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="middle" font-weight="normal" dominant-baseline="middle">101 + READY\r\n, một lần ghi</text>
+<text x="532.0" y="258.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">một lần recv được 79 byte,</text>
+<text x="532.0" y="274.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">parse tới dòng trống;</text>
+<text x="532.0" y="290.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">READY\r\n nằm lại trong buffer</text>
+<line x1="520.0" y1="312.0" x2="110.0" y2="326.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<rect x="202.3" y="311.0" width="225.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="319.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 6: phần đầu 101 của nginx, 131 byte</text>
+<line x1="520.0" y1="382.0" x2="110.0" y2="396.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="211.0" y="381.0" width="207.9" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="389.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 8: READY\r\n, 7 byte, send riêng</text>
+<text x="532.0" y="376.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">vòng chép bắt đầu,</text>
+<text x="532.0" y="392.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không parse nữa</text>
+<line x1="110.0" y1="428.0" x2="520.0" y2="442.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="245.2" y="427.0" width="139.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="435.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 10: hello\r\n</text>
+<line x1="520.0" y1="444.0" x2="890.0" y2="458.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="669.8" y="443.0" width="70.3" height="16.0" rx="3" fill="#ffffff"/>
+<text x="705.0" y="451.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hello\r\n</text>
+<line x1="890.0" y1="474.0" x2="520.0" y2="488.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="669.8" y="473.0" width="70.3" height="16.0" rx="3" fill="#ffffff"/>
+<text x="705.0" y="481.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">HELLO\r\n</text>
+<line x1="520.0" y1="490.0" x2="110.0" y2="504.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="245.2" y="489.0" width="139.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="497.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 11: HELLO\r\n</text>
+<line x1="110.0" y1="520.0" x2="520.0" y2="534.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="252.1" y="519.0" width="125.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="527.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 12: bye\r\n</text>
+<line x1="520.0" y1="536.0" x2="890.0" y2="550.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="676.8" y="535.0" width="56.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="705.0" y="543.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bye\r\n</text>
+<line x1="890.0" y1="566.0" x2="520.0" y2="580.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="676.8" y="565.0" width="56.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="705.0" y="573.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">BYE\r\n</text>
+<line x1="520.0" y1="582.0" x2="110.0" y2="596.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="252.1" y="581.0" width="125.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="589.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 13: BYE\r\n</text>
+<line x1="110.0" y1="616.0" x2="520.0" y2="630.0" stroke="#b45309" stroke-width="2" marker-end="url(#m_b45309)"/>
+<rect x="276.0" y="615.0" width="78.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="623.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 14: FIN</text>
+<line x1="520.0" y1="650.0" x2="110.0" y2="664.0" stroke="#b45309" stroke-width="2" marker-end="url(#m_b45309)"/>
+<rect x="276.0" y="649.0" width="78.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="315.0" y="657.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="normal" dominant-baseline="middle">frame 15: FIN</text>
+<line x1="520.0" y1="650.0" x2="890.0" y2="664.0" stroke="#b45309" stroke-width="2" marker-end="url(#m_b45309)"/>
+<rect x="637.5" y="649.0" width="134.9" height="16.0" rx="3" fill="#ffffff"/>
+<text x="705.0" y="657.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="normal" dominant-baseline="middle">nginx đóng cả hai kết nối</text>
+<line x1="80.0" y1="356.0" x2="550.0" y2="356.0" stroke="#be123c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="122.0" y="337.0" width="296.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="126.0" y="345.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">trên: HTTP, byte cuối là LF của dòng trống trong frame 6</text>
+<rect x="122.0" y="359.0" width="245.9" height="16.0" rx="3" fill="#ffffff"/>
+<text x="126.0" y="367.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">dưới: giao thức echo, byte đầu là R của frame 8</text>
+<line x1="40.0" y1="714.0" x2="66.0" y2="714.0" stroke="#0369a1" stroke-width="2.5"/>
+<text x="74.0" y="714.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">request HTTP</text>
+<line x1="187.7" y1="714.0" x2="213.7" y2="714.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="221.7" y="714.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">phần đầu 101</text>
+<line x1="333.3" y1="714.0" x2="359.3" y2="714.0" stroke="#059669" stroke-width="2.5"/>
+<text x="367.3" y="714.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">byte của giao thức echo</text>
+<line x1="534.6" y1="714.0" x2="560.6" y2="714.0" stroke="#b45309" stroke-width="2.5"/>
+<text x="568.6" y="714.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">FIN</text>
+</svg>

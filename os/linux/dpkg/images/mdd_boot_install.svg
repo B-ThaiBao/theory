@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-label="Cài MDD lúc boot">
+<title>Cài MDD lúc boot</title>
+<defs><marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="639" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cài MDD lúc boot</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mdd-startup gọi dpkg ba lần. Mỗi lần, dpkg so version của gói với version ghi trong cơ sở dữ liệu.</text>
+<rect x="40.0" y="115.0" width="370.0" height="70.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="86.0" y="139.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">/os/current/pkg/fs/data/updates/</text>
+<text x="86.0" y="162.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">deb trong gói nâng cấp OS đã áp dụng</text>
+<circle cx="64" cy="150" r="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="64.0" y="151.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<rect x="40.0" y="205.0" width="370.0" height="70.0" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="86.0" y="229.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">/os/updates/pkg/fs/data/updates/</text>
+<text x="86.0" y="252.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">đường dẫn của bố cục OS cũ, thường không có</text>
+<circle cx="64" cy="240" r="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="64.0" y="241.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">2</text>
+<rect x="40.0" y="295.0" width="370.0" height="70.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="86.0" y="319.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">/data/updates/</text>
+<text x="86.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">deb chép vào phân vùng NTFS lúc tạo USB</text>
+<circle cx="64" cy="330" r="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="64.0" y="331.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">3</text>
+<text x="225.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Thư mục chứa deb, theo thứ tự gọi</text>
+<rect x="470.0" y="115.0" width="220.0" height="250.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="580.0" y="142.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">dpkg -i</text>
+<text x="580.0" y="166.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">--refuse-downgrade</text>
+<text x="580.0" y="184.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">--skip-same-version</text>
+<text x="490.0" y="228.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">mới hơn bản đã cài</text>
+<text x="670.0" y="228.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="end" font-weight="700" dominant-baseline="middle">cài</text>
+<text x="490.0" y="254.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bằng bản đã cài</text>
+<text x="670.0" y="254.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="end" font-weight="700" dominant-baseline="middle">bỏ qua</text>
+<text x="490.0" y="280.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">cũ hơn bản đã cài</text>
+<text x="670.0" y="280.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="end" font-weight="700" dominant-baseline="middle">từ chối</text>
+<text x="580.0" y="324.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ls -v | tail -n 1</text>
+<text x="580.0" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chọn một deb trong mỗi thư mục</text>
+<path d="M414,150 H464" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<path d="M414,240 H464" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<path d="M414,330 H464" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="850.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Root filesystem là overlay</text>
+<rect x="740.0" y="115.0" width="220.0" height="130.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="850.0" y="136.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">/os/rw, lớp ghi được</text>
+<text x="850.0" y="166.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">var/lib/dpkg/status</text>
+<text x="850.0" y="188.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">var/lib/dpkg/info/</text>
+<text x="850.0" y="210.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">opt/ometadefender-drive/</text>
+<rect x="740.0" y="265.0" width="220.0" height="100.0" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="850.0" y="292.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">filesystem.squashfs</text>
+<text x="850.0" y="316.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chỉ đọc, dpkg status</text>
+<text x="850.0" y="336.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không có ometadefender-drive</text>
+<path d="M694,170 H734" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<text x="715.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ghi</text>
+<rect x="40.0" y="430.0" width="920.0" height="92.0" rx="10" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="500.0" y="456.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="700" dominant-baseline="middle">Data reset, áp bản nâng cấp OS và factory reset xoá /os/rw</text>
+<text x="500.0" y="482.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Cơ sở dữ liệu dpkg và file của gói MDD trong lớp đó mất theo, lớp squashfs lộ ra.</text>
+<text x="500.0" y="502.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lần boot sau, ba lệnh dpkg -i cài lại bản mới nhất trong ba thư mục.</text>
+<rect x="158.6" y="573.0" width="22.0" height="18.0" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="192.6" y="582.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Nguồn deb</text>
+<rect x="293.7" y="573.0" width="22.0" height="18.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="327.7" y="582.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">dpkg</text>
+<rect x="389.9" y="573.0" width="22.0" height="18.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="423.9" y="582.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Lớp ghi được</text>
+<rect x="537.4" y="573.0" width="22.0" height="18.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="571.4" y="582.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Lớp chỉ đọc</text>
+<rect x="675.4" y="573.0" width="22.0" height="18.0" rx="4" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.2"/>
+<text x="709.4" y="582.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Thao tác xoá lớp ghi</text>
+</svg>

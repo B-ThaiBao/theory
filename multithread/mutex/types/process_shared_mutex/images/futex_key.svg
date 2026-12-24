@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="1" y="1" width="978" height="558" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="490.0" y="40" font-size="21" font-weight="bold" fill="#0f172a" text-anchor="middle">Futex key của hai process</text>
+<text x="490.0" y="64" font-size="13" font-weight="normal" fill="#64748b" text-anchor="middle">Ca B1 và B2 ở mục 4.1: cùng một page MAP_SHARED | MAP_ANONYMOUS, cùng địa chỉ ảo 0x70866c2a1000</text>
+<rect x="30" y="86" width="450" height="406" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="255" y="112" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Op có FUTEX_PRIVATE_FLAG (ca B1)</text>
+<rect x="500" y="86" width="450" height="406" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="725" y="112" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Op không có FUTEX_PRIVATE_FLAG (ca B2)</text>
+<rect x="45" y="130" width="205" height="64" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="147.5" y="156" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Process con</text>
+<text x="147.5" y="178" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">FUTEX_WAIT_PRIVATE</text>
+<rect x="260" y="130" width="205" height="64" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="362.5" y="156" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Process cha</text>
+<text x="362.5" y="178" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">FUTEX_WAKE_PRIVATE</text>
+<line x1="147.5" y1="196" x2="147.5" y2="292" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="362.5" y1="196" x2="362.5" y2="292" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="155.5" y="250" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">không tra page</text>
+<rect x="45" y="296" width="205" height="70" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2"/>
+<text x="147.5" y="324" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">key = (mm của con,</text>
+<text x="147.5" y="346" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">0x70866c2a1000)</text>
+<rect x="260" y="296" width="205" height="70" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2"/>
+<text x="362.5" y="324" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">key = (mm của cha,</text>
+<text x="362.5" y="346" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">0x70866c2a1000)</text>
+<text x="255" y="412" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Hai key khác nhau vì khác mm</text>
+<text x="255" y="438" font-size="14" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">FUTEX_WAKE_PRIVATE</tspan><tspan> trả 0, con ngủ mãi</tspan></text>
+<rect x="515" y="130" width="205" height="64" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="617.5" y="156" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Process con</text>
+<text x="617.5" y="178" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">FUTEX_WAIT</text>
+<rect x="730" y="130" width="205" height="64" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="832.5" y="156" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Process cha</text>
+<text x="832.5" y="178" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle" font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">FUTEX_WAKE</text>
+<line x1="617.5" y1="196" x2="680" y2="224" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="832.5" y1="196" x2="770" y2="224" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="545" y="228" width="360" height="58" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="2"/>
+<text x="725" y="252" font-size="13.5" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">get_user_pages_fast()</tspan><tspan>: page của</tspan></text>
+<text x="725" y="274" font-size="13.5" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">/dev/zero (deleted)</tspan><tspan>, inode 10448</tspan></text>
+<line x1="725" y1="288" x2="725" y2="330" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="580" y="334" width="290" height="52" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2"/>
+<text x="725" y="357" font-size="13.5" fill="#334155" text-anchor="middle"><tspan>key = (</tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">i_sequence</tspan><tspan> của inode 10448,</tspan></text>
+<text x="725" y="377" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">page 0, offset 0)</text>
+<text x="725" y="412" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Cả hai process ra cùng một key</text>
+<text x="725" y="438" font-size="14" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">FUTEX_WAKE</tspan><tspan> trả 1, con thức dậy</tspan></text>
+<rect x="212.8" y="514" width="18" height="18" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="238.8" y="528" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Process cha</text>
+<rect x="346.0" y="514" width="18" height="18" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="372.0" y="528" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Process con</text>
+<rect x="479.2" y="514" width="18" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="2"/>
+<text x="505.2" y="528" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Page trong shmem</text>
+<rect x="648.4" y="514" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2"/>
+<text x="674.4" y="528" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Futex key</text>
+</svg>

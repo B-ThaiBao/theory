@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="Tám quy tắc tính độ dài body">
+<defs><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><title>Tám quy tắc tính độ dài body</title></defs>
+<rect x="0.5" y="0.5" width="999" height="699" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Tám quy tắc tính độ dài body</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">RFC 9112 mục 6.3: bên nhận xét từ trên xuống và dùng nhánh đầu tiên khớp</text>
+<rect x="40.0" y="104.0" width="370.0" height="52.0" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text x="56.0" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Response cho HEAD, hay mã 1xx, 204, 304?</text>
+<rect x="347.4" y="122.0" width="52.6" height="16.0" rx="3" fill="#f1f5f9"/>
+<text x="396.0" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">quy tắc 1</text>
+<line x1="410.0" y1="130.0" x2="494.0" y2="130.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="445.0" y="111.0" width="20.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="455.0" y="119.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có</text>
+<rect x="500.0" y="104.0" width="460.0" height="52.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="514.0" y="122.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Không có body</text>
+<text x="514.0" y="140.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">kết thúc ở dòng trống, mọi field bị bỏ qua (mục 5.3)</text>
+<line x1="100.0" y1="156.0" x2="100.0" y2="186.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="118.0" y="166.0" width="40.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="122.0" y="174.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không</text>
+<rect x="40.0" y="192.0" width="370.0" height="52.0" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text x="56.0" y="218.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Response 2xx cho CONNECT?</text>
+<rect x="347.4" y="210.0" width="52.6" height="16.0" rx="3" fill="#f1f5f9"/>
+<text x="396.0" y="218.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">quy tắc 2</text>
+<line x1="410.0" y1="218.0" x2="494.0" y2="218.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="445.0" y="199.0" width="20.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="455.0" y="207.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có</text>
+<rect x="500.0" y="192.0" width="460.0" height="52.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="514.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Tunnel ngay sau dòng trống</text>
+<text x="514.0" y="228.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bỏ qua Content-Length và Transfer-Encoding (mục 8.2)</text>
+<line x1="100.0" y1="244.0" x2="100.0" y2="274.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="118.0" y="254.0" width="40.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="122.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không</text>
+<rect x="40.0" y="280.0" width="370.0" height="52.0" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text x="56.0" y="306.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Có Transfer-Encoding?</text>
+<rect x="336.0" y="298.0" width="64.0" height="16.0" rx="3" fill="#f1f5f9"/>
+<text x="396.0" y="306.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">quy tắc 3, 4</text>
+<line x1="410.0" y1="306.0" x2="494.0" y2="306.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="445.0" y="287.0" width="20.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="455.0" y="295.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có</text>
+<rect x="500.0" y="280.0" width="460.0" height="52.0" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text x="514.0" y="306.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">chunked là mã hóa cuối cùng?</text>
+<text x="946.0" y="306.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">Transfer-Encoding thắng Content-Length</text>
+<line x1="612.5" y1="332.0" x2="612.5" y2="356.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="620.5" y="339.0" width="20.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="624.5" y="347.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">có</text>
+<line x1="847.5" y1="332.0" x2="847.5" y2="356.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="855.5" y="339.0" width="40.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="859.5" y="347.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không</text>
+<rect x="500.0" y="362.0" width="225.0" height="52.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="514.0" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Đọc tới chunk cuối</text>
+<text x="514.0" y="398.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">và dòng trống sau trailer (mục 5.4)</text>
+<rect x="735.0" y="362.0" width="225.0" height="52.0" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="749.0" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Response: tới khi đóng kết nối</text>
+<text x="749.0" y="398.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">Request: 400 rồi đóng (mục 5.2)</text>
+<line x1="100.0" y1="332.0" x2="100.0" y2="362.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="118.0" y="342.0" width="40.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="122.0" y="350.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không</text>
+<rect x="40.0" y="368.0" width="370.0" height="52.0" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text x="56.0" y="394.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Có Content-Length?</text>
+<rect x="336.0" y="386.0" width="64.0" height="16.0" rx="3" fill="#f1f5f9"/>
+<text x="396.0" y="394.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">quy tắc 5, 6</text>
+<line x1="410.0" y1="394.0" x2="450.0" y2="394.0" stroke="#334155" stroke-width="2"/>
+<rect x="420.0" y="375.0" width="20.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="430.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có</text>
+<path d="M450.0,394.0 L450.0,466.0" fill="none" stroke="#334155" stroke-width="2"/>
+<line x1="450.0" y1="466.0" x2="494.0" y2="466.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="500.0" y="440.0" width="460.0" height="52.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="514.0" y="458.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Hợp lệ: đọc đúng chừng ấy byte</text>
+<text x="514.0" y="476.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">thiếu byte khi kết nối đóng thì thông điệp chưa đủ (mục 5.2, 5.3)</text>
+<path d="M450.0,466.0 L450.0,532.0" fill="none" stroke="#334155" stroke-width="2"/>
+<line x1="450.0" y1="532.0" x2="494.0" y2="532.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="500.0" y="506.0" width="460.0" height="52.0" rx="10" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="514.0" y="524.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Không hợp lệ: lỗi đóng khung, không thể sửa</text>
+<text x="514.0" y="542.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">request: 400 rồi đóng; proxy: 502; user agent: bỏ response (mục 5.2, 5.3)</text>
+<line x1="100.0" y1="420.0" x2="100.0" y2="450.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="118.0" y="430.0" width="40.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="122.0" y="438.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không</text>
+<line x1="100.0" y1="450.0" x2="100.0" y2="572.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="40.0" y="578.0" width="370.0" height="52.0" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text x="56.0" y="604.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Không có field đóng khung nào</text>
+<rect x="336.0" y="596.0" width="64.0" height="16.0" rx="3" fill="#f1f5f9"/>
+<text x="396.0" y="604.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">quy tắc 7, 8</text>
+<line x1="410.0" y1="604.0" x2="494.0" y2="604.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="500.0" y="578.0" width="225.0" height="52.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="514.0" y="596.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Request: body dài 0 (mục 5.2)</text>
+<text x="514.0" y="614.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">byte sau phần đầu thuộc request sau</text>
+<rect x="735.0" y="578.0" width="225.0" height="52.0" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="749.0" y="596.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Response: tới khi đóng</text>
+<text x="749.0" y="614.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">giống response bị đứt (mục 5.3, 5.7)</text>
+<rect x="40.0" y="659.0" width="22.0" height="14.0" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="70.0" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">độ dài tự xác định</text>
+<rect x="206.1" y="659.0" width="22.0" height="14.0" rx="3" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="236.1" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">đọc tới khi đóng kết nối</text>
+<rect x="400.8" y="659.0" width="22.0" height="14.0" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="430.8" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không còn là HTTP</text>
+<rect x="571.9" y="659.0" width="22.0" height="14.0" rx="3" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="601.9" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">lỗi đóng khung</text>
+</svg>

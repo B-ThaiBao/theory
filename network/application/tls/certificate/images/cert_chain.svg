@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="506" viewBox="0 0 1000 506" role="img" aria-label="Chuỗi tin cậy của www.example.net">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Chuỗi tin cậy của www.example.net</title></defs>
+<rect x="0.5" y="0.5" width="999" height="505" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Chuỗi tin cậy của www.example.net</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Tên issuer chỉ để tìm chứng chỉ cha; chữ ký mới là bằng chứng, kiểm bằng khóa trong chứng chỉ cha</text>
+<rect x="40.0" y="112.0" width="264.0" height="236.0" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="172.0" y="134.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">www.example.net</text>
+<text x="172.0" y="154.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">CA:FALSE, 90 ngày</text>
+<rect x="52.0" y="176.0" width="240.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="172.0" y="191.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Subject: CN=www.example.net</text>
+<rect x="52.0" y="216.0" width="240.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="172.0" y="231.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Issuer: Example Issuing CA 1</text>
+<rect x="52.0" y="256.0" width="240.0" height="30.0" rx="5" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<text x="172.0" y="271.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">khóa của www.example.net</text>
+<rect x="52.0" y="296.0" width="240.0" height="30.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.2"/>
+<text x="172.0" y="311.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chữ ký của Issuing CA 1</text>
+<rect x="368.0" y="112.0" width="264.0" height="236.0" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="500.0" y="134.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Example Issuing CA 1</text>
+<text x="500.0" y="154.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">CA:TRUE, pathlen:0, 5 năm</text>
+<rect x="380.0" y="176.0" width="240.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="500.0" y="191.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Subject: Example Issuing CA 1</text>
+<rect x="380.0" y="216.0" width="240.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="500.0" y="231.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Issuer: Example Root CA</text>
+<rect x="380.0" y="256.0" width="240.0" height="30.0" rx="5" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<text x="500.0" y="271.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">khóa của Issuing CA 1</text>
+<rect x="380.0" y="296.0" width="240.0" height="30.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.2"/>
+<text x="500.0" y="311.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chữ ký của Root CA</text>
+<rect x="696.0" y="112.0" width="264.0" height="236.0" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="828.0" y="134.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Example Root CA</text>
+<text x="828.0" y="154.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">CA:TRUE, 10 năm</text>
+<rect x="708.0" y="176.0" width="240.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="828.0" y="191.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Subject: Example Root CA</text>
+<rect x="708.0" y="216.0" width="240.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="828.0" y="231.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Issuer: Example Root CA</text>
+<rect x="708.0" y="256.0" width="240.0" height="30.0" rx="5" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<text x="828.0" y="271.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">khóa của Root CA</text>
+<rect x="708.0" y="296.0" width="240.0" height="30.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.2"/>
+<text x="828.0" y="311.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chữ ký của chính nó</text>
+<line x1="292.0" y1="231.0" x2="380.0" y2="191.0" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m_muted)"/>
+<text x="336.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tìm</text>
+<line x1="380.0" y1="271.0" x2="292.0" y2="311.0" stroke="#047857" stroke-width="2" marker-end="url(#m_green)"/>
+<text x="336.0" y="326.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kiểm</text>
+<line x1="620.0" y1="231.0" x2="708.0" y2="191.0" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m_muted)"/>
+<text x="664.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tìm</text>
+<line x1="708.0" y1="271.0" x2="620.0" y2="311.0" stroke="#047857" stroke-width="2" marker-end="url(#m_green)"/>
+<text x="664.0" y="326.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kiểm</text>
+<path d="M948.0,271.0 C978.0,271.0 978.0,311.0 952.0,311.0" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#m_green)"/>
+<line x1="40.0" y1="366.0" x2="632.0" y2="366.0" stroke="#334155" stroke-width="1.5"/>
+<line x1="40.0" y1="360.0" x2="40.0" y2="366.0" stroke="#334155" stroke-width="1.5"/>
+<line x1="632.0" y1="360.0" x2="632.0" y2="366.0" stroke="#334155" stroke-width="1.5"/>
+<text x="336.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">server gửi trong thông điệp Certificate, leaf trước</text>
+<line x1="696.0" y1="366.0" x2="960.0" y2="366.0" stroke="#334155" stroke-width="1.5"/>
+<line x1="696.0" y1="360.0" x2="696.0" y2="366.0" stroke="#334155" stroke-width="1.5"/>
+<line x1="960.0" y1="360.0" x2="960.0" y2="366.0" stroke="#334155" stroke-width="1.5"/>
+<text x="828.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">laptop có sẵn trong trust store</text>
+<text x="40.0" y="418.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">• Leaf, intermediate, root: chỉ root được tin vô điều kiện; server không cần gửi nó, và gửi kèm cũng không làm laptop tin nó</text>
+<text x="40.0" y="440.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">• Ai cũng tạo được chứng chỉ ghi "Issuer: Example Issuing CA 1", nhưng không ai ký được thay nếu không có khóa riêng của CA đó</text>
+
+<rect x="160.0" y="469.5" width="26.0" height="16.0" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+<text x="194.0" y="478.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">khóa công khai</text>
+<rect x="320.0" y="469.5" width="26.0" height="16.0" rx="4" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="354.0" y="478.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chữ ký</text>
+<line x1="430.0" y1="478.0" x2="466.0" y2="478.0" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m_muted)"/>
+<text x="474.0" y="478.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">tìm cha theo tên issuer</text>
+<line x1="650.0" y1="478.0" x2="686.0" y2="478.0" stroke="#047857" stroke-width="2" marker-end="url(#m_green)"/>
+<text x="694.0" y="478.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">kiểm chữ ký bằng khóa</text>
+</svg>

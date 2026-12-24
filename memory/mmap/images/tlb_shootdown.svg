@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Một lần munmap() và các CPU nhận IPI">
+<title>Một lần munmap() và các CPU nhận IPI</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="headm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="headr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="559" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Một lần munmap() và các CPU nhận IPI</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">x86, Linux v6.8: IPI chỉ tới CPU trong mm_cpumask(mm), CPU lazy chỉ nhận khi có page table bị trả</text>
+<rect x="40.0" y="100.0" width="280.0" height="250.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="180.0" y="124.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">CPU 1</text>
+<text x="180.0" y="146.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan>thread gọi </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">munmap()</tspan></text>
+<text x="60.0" y="184.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle"><tspan>1. xóa PTE (</tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">zap_pte_range()</tspan><tspan>)</tspan></text>
+<text x="60.0" y="216.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle"><tspan>2. gửi IPI cho mọi CPU đích một lượt</tspan></text>
+<text x="60.0" y="248.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle"><tspan>3. flush TLB của chính nó</tspan></text>
+<text x="60.0" y="280.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle"><tspan>4. chờ các CPU đích flush xong</tspan></text>
+<text x="60.0" y="312.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle"><tspan>5. trả page và page table</tspan></text>
+<rect x="40.0" y="372.0" width="280.0" height="104.0" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="180.0" y="394.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">mm_cpumask(mm)</text>
+<text x="78.0" y="418.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" dominant-baseline="middle">CPU 1</text>
+<rect x="56.0" y="430.0" width="44.0" height="30.0" rx="5" fill="#ddd6fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="78.0" y="445.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">1</text>
+<text x="128.0" y="418.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" dominant-baseline="middle">CPU 3</text>
+<rect x="106.0" y="430.0" width="44.0" height="30.0" rx="5" fill="#ddd6fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="128.0" y="445.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">1</text>
+<text x="178.0" y="418.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" dominant-baseline="middle">CPU 6</text>
+<rect x="156.0" y="430.0" width="44.0" height="30.0" rx="5" fill="#ddd6fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="178.0" y="445.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">1</text>
+<text x="228.0" y="418.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" dominant-baseline="middle">CPU 8</text>
+<rect x="206.0" y="430.0" width="44.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="228.0" y="445.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#64748b" text-anchor="middle" dominant-baseline="middle" font-weight="700">0</text>
+<text x="278.0" y="418.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" dominant-baseline="middle">CPU 10</text>
+<rect x="256.0" y="430.0" width="44.0" height="30.0" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="278.0" y="445.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#64748b" text-anchor="middle" dominant-baseline="middle" font-weight="700">0</text>
+<rect x="520.0" y="100.0" width="440.0" height="84.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="538.0" y="122.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">CPU 3: chạy thread của process ở user space</text>
+<text x="538.0" y="145.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">trong mask, nhận IPI, flush TLB rồi báo xong</text>
+<rect x="520.0" y="196.0" width="440.0" height="84.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="538.0" y="218.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">CPU 6: lazy TLB (kernel thread hay idle nông)</text>
+<text x="538.0" y="241.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">vẫn giữ page table của process, vẫn trong mask</text>
+<text x="538.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>chỉ nhận IPI khi </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">munmap()</tspan><tspan> trả page table</tspan></text>
+<rect x="520.0" y="292.0" width="440.0" height="84.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="538.0" y="314.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">CPU 8: idle sâu C6 hay C10</text>
+<text x="538.0" y="337.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">leave_mm()</tspan><tspan> chạy trước khi vào, CPU ra khỏi mask</tspan></text>
+<text x="538.0" y="358.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" dominant-baseline="middle">không nhận IPI</text>
+<rect x="520.0" y="388.0" width="440.0" height="84.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="538.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">CPU 10: chạy process khác</text>
+<text x="538.0" y="433.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">switch_mm_irqs_off()</tspan><tspan> đã xóa CPU khỏi mask</tspan></text>
+<text x="538.0" y="454.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" dominant-baseline="middle">không nhận IPI</text>
+<line x1="322.0" y1="212.0" x2="516.0" y2="142.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="410.0" y="158.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle" font-weight="700">IPI</text>
+<line x1="322.0" y1="220.0" x2="516.0" y2="238.0" stroke="#334155" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#head)"/>
+<text x="420.0" y="252.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">chỉ khi trả page table</text>
+<rect x="113.0" y="518.0" width="20.0" height="16.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="141.0" y="526.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">chạy thread của process</text>
+<rect x="332.6" y="518.0" width="20.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="360.6" y="526.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">không chạy process</text>
+<rect x="516.2" y="518.0" width="20.0" height="16.0" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="544.2" y="526.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">mm_cpumask</text>
+<line x1="642.2" y1="526.0" x2="662.2" y2="526.0" stroke="#334155" stroke-width="2"/>
+<text x="670.2" y="526.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">IPI</text>
+<line x1="717.8" y1="526.0" x2="737.8" y2="526.0" stroke="#334155" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="745.8" y="526.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">IPI có điều kiện</text>
+</svg>

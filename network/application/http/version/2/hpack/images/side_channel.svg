@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="526" viewBox="0 0 1000 526" role="img" aria-label="Độ dài khối theo từng lần đoán cookie">
+<defs><title>Độ dài khối theo từng lần đoán cookie</title></defs>
+<rect x="0.5" y="0.5" width="999" height="525" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Độ dài khối theo từng lần đoán cookie</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mô hình offline của mục 10, bí mật sid=7f3a9c2e. Mỗi chấm là một lần thử (probe), đặt ở độ dài sau khi nén của request mang phần đoán.</text>
+<text x="66.0" y="414.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">0</text>
+<text x="66.0" y="339.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">5</text>
+<text x="66.0" y="264.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">10</text>
+<text x="66.0" y="189.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">15</text>
+<text x="30.0" y="279.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">byte</text>
+<text x="260.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">DEFLATE</text>
+<text x="260.0" y="119.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ký tự đoán ở vị trí đầu</text>
+<line x1="80.0" y1="339.0" x2="440.0" y2="339.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80.0" y1="264.0" x2="440.0" y2="264.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80.0" y1="189.0" x2="440.0" y2="189.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80.0" y1="414.0" x2="440.0" y2="414.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="91.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<circle cx="91.2" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="113.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+<circle cx="113.8" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="136.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+<circle cx="136.2" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="158.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+<circle cx="158.8" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="181.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+<circle cx="181.2" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="203.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+<circle cx="203.8" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="226.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+<circle cx="226.2" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="248.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+<circle cx="248.8" cy="189.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<rect x="223.6" y="203.0" width="50.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="248.8" y="211.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">15 byte</text>
+<text x="271.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+<circle cx="271.2" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="293.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9</text>
+<circle cx="293.8" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="316.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">a</text>
+<circle cx="316.2" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="338.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">b</text>
+<circle cx="338.8" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="361.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c</text>
+<circle cx="361.2" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="383.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">d</text>
+<circle cx="383.8" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="406.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">e</text>
+<circle cx="406.2" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="428.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">f</text>
+<circle cx="428.8" cy="174.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="260.0" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ký tự đoán</text>
+<rect x="89.5" y="148.0" width="48.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="113.8" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">16 byte</text>
+<text x="590.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">HPACK, cookie gửi bằng</text>
+<text x="590.0" y="119.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">literal có đánh index</text>
+<line x1="480.0" y1="339.0" x2="700.0" y2="339.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="480.0" y1="264.0" x2="700.0" y2="264.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="480.0" y1="189.0" x2="700.0" y2="189.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="480.0" y1="414.0" x2="700.0" y2="414.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="492.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<circle cx="492.2" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="516.7" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+<circle cx="516.7" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="541.1" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+<circle cx="541.1" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="565.6" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+<circle cx="565.6" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="590.0" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+<circle cx="590.0" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="614.4" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+<circle cx="614.4" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="638.9" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+<circle cx="638.9" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="663.3" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+<circle cx="663.3" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="687.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+<circle cx="687.8" cy="339.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<rect x="666.1" y="311.0" width="43.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="687.8" y="319.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">5 byte</text>
+<text x="590.0" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">k: số ký tự đầu đoán đúng</text>
+<rect x="492.4" y="163.0" width="48.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="516.7" y="171.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">15 byte</text>
+<text x="850.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">HPACK, cookie gửi bằng</text>
+<text x="850.0" y="119.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">literal không bao giờ đánh index</text>
+<line x1="740.0" y1="339.0" x2="960.0" y2="339.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="740.0" y1="264.0" x2="960.0" y2="264.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="740.0" y1="189.0" x2="960.0" y2="189.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="740.0" y1="414.0" x2="960.0" y2="414.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="752.2" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<circle cx="752.2" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="776.7" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+<circle cx="776.7" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="801.1" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+<circle cx="801.1" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="825.6" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+<circle cx="825.6" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="850.0" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+<circle cx="850.0" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="874.4" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+<circle cx="874.4" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="898.9" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+<circle cx="898.9" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="923.3" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+<circle cx="923.3" cy="189.0" r="5.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<text x="947.8" y="430.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+<circle cx="947.8" cy="189.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<rect x="922.7" y="203.0" width="50.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="947.8" y="211.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">15 byte</text>
+<text x="850.0" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">k: số ký tự đầu đoán đúng</text>
+<rect x="752.4" y="163.0" width="48.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="776.7" y="171.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">15 byte</text>
+<circle cx="266.2" cy="488.0" r="5.5" fill="#0369a1"/>
+<text x="278.2" y="488.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">lần thử sai</text>
+<circle cx="392.5" cy="488.0" r="5.5" fill="#ea580c"/>
+<text x="404.5" y="488.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">lần thử đúng (ký tự đúng với DEFLATE, cả 8 ký tự với HPACK)</text>
+</svg>

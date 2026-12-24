@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="649" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <text x="500" y="40" text-anchor="middle" font-size="21" font-weight="bold" fill="#0f172a">Salt chỉ tác động tới PRK qua khóa K0</text>
+  <text x="500" y="62" text-anchor="middle" font-size="13" fill="#64748b">HKDF-Extract với SHA-256 (block 64 byte) và IKM 22 byte 0b của ca A.1. Hai salt cho cùng K0 thì cho cùng PRK.</text>
+
+  <text x="165" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Salt</text>
+  <text x="525" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">K0, 64 byte</text>
+  <text x="850" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">PRK, 8 byte đầu</text>
+
+  <!-- group A: zero salts up to one block -->
+  <rect x="30" y="105" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="127" text-anchor="middle" font-size="13" fill="#0f172a">không có salt: thay bằng 32 byte 00</text>
+  <rect x="30" y="147" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="169" text-anchor="middle" font-size="13" fill="#0f172a">salt rỗng, 0 byte</text>
+  <rect x="30" y="189" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="211" text-anchor="middle" font-size="13" fill="#0f172a">32 byte 00</text>
+  <rect x="30" y="231" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="253" text-anchor="middle" font-size="13" fill="#0f172a">64 byte 00</text>
+  <path d="M300,122 H350 M300,164 H350 M300,206 H350 M300,248 H350 M350,122 V248" fill="none" stroke="#334155" stroke-width="2"/>
+  <line x1="350" y1="185" x2="399" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="400" y="157" width="250" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="525" y="181" text-anchor="middle" font-size="13" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">64 byte 00</text>
+  <text x="525" y="201" text-anchor="middle" font-size="12" fill="#334155">salt được đệm 00 tới đủ 64 byte</text>
+  <line x1="650" y1="185" x2="749" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="750" y="163" width="200" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="850" y="190" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">19ef24a32c717b16</text>
+
+  <line x1="30" y1="280" x2="970" y2="280" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- group B: zero salt one byte longer than the block -->
+  <rect x="30" y="298" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="320" text-anchor="middle" font-size="13" fill="#0f172a">65 byte 00</text>
+  <line x1="300" y1="315" x2="399" y2="315" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="400" y="287" width="250" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="525" y="311" text-anchor="middle" font-size="12" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">SHA256(salt) | 32 byte 00</text>
+  <text x="525" y="331" text-anchor="middle" font-size="12" fill="#334155">salt dài hơn 64 byte nên bị băm</text>
+  <line x1="650" y1="315" x2="749" y2="315" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="750" y="293" width="200" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="850" y="320" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">5a29d697f98416e4</text>
+
+  <line x1="30" y1="358" x2="970" y2="358" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- group C: S longer than the block and SHA256(S) -->
+  <rect x="30" y="376" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="398" text-anchor="middle" font-size="13" fill="#0f172a">S, 80 byte (salt của A.2)</text>
+  <rect x="30" y="418" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="440" text-anchor="middle" font-size="13" fill="#0f172a">SHA256(S), 32 byte</text>
+  <path d="M300,393 H350 M300,435 H350 M350,393 V435" fill="none" stroke="#334155" stroke-width="2"/>
+  <line x1="350" y1="414" x2="399" y2="414" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="400" y="386" width="250" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="525" y="410" text-anchor="middle" font-size="12" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">SHA256(S) | 32 byte 00</text>
+  <text x="525" y="430" text-anchor="middle" font-size="12" fill="#334155">S bị băm, SHA256(S) được đệm</text>
+  <line x1="650" y1="414" x2="749" y2="414" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="750" y="392" width="200" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="850" y="419" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">910bca1aa6586452</text>
+
+  <line x1="30" y1="467" x2="970" y2="467" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- group D: S of exactly one block is used as it is -->
+  <rect x="30" y="482" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="504" text-anchor="middle" font-size="13" fill="#0f172a">S, 64 byte 00 01 ... 3f</text>
+  <line x1="300" y1="499" x2="399" y2="499" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="400" y="482" width="250" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="525" y="504" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">S, dùng nguyên</text>
+  <line x1="650" y1="499" x2="749" y2="499" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="750" y="482" width="200" height="34" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="850" y="504" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">4aae8adc0ad51887</text>
+
+  <rect x="30" y="526" width="270" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165" y="548" text-anchor="middle" font-size="13" fill="#0f172a">SHA256(S), 32 byte</text>
+  <line x1="300" y1="543" x2="399" y2="543" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="400" y="526" width="250" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="525" y="548" text-anchor="middle" font-size="12" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">SHA256(S) | 32 byte 00</text>
+  <line x1="650" y1="543" x2="749" y2="543" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="750" y="526" width="200" height="34" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="850" y="548" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">e8fa0c8a68aa4dcb</text>
+
+  <!-- legend -->
+  <rect x="190" y="602" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="214" y="615" font-size="13" fill="#334155">salt, công khai</text>
+  <rect x="380" y="602" width="16" height="16" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="404" y="615" font-size="13" fill="#334155">khóa K0 của HMAC</text>
+  <rect x="620" y="602" width="16" height="16" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="644" y="615" font-size="13" fill="#334155">PRK, bí mật</text>
+</svg>

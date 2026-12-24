@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="556" viewBox="0 0 1000 556" role="img" aria-label="mprotect() tách rồi gộp VMA">
+<title>mprotect() tách rồi gộp VMA</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="headm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="555" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">mprotect() tách rồi gộp VMA</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Ba page liền nhau của một mapping anonymous, map_count đổi theo số VMA</text>
+<rect x="183.0" y="100.0" width="444.0" height="56.0" fill="#dbeafe" rx="7" stroke="#334155" stroke-width="3"/>
+<line x1="330.0" y1="104.0" x2="330.0" y2="152.0" stroke="#93c5fd" stroke-width="1.5"/>
+<line x1="480.0" y1="104.0" x2="480.0" y2="152.0" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="405.0" y="128.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">rw-p</text>
+<line x1="180.0" y1="159.0" x2="180.0" y2="165.0" stroke="#64748b" stroke-width="1"/>
+<text x="180.0" y="175.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x0000</text>
+<line x1="330.0" y1="159.0" x2="330.0" y2="165.0" stroke="#64748b" stroke-width="1"/>
+<text x="330.0" y="175.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x1000</text>
+<line x1="480.0" y1="159.0" x2="480.0" y2="165.0" stroke="#64748b" stroke-width="1"/>
+<text x="480.0" y="175.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x2000</text>
+<line x1="630.0" y1="159.0" x2="630.0" y2="165.0" stroke="#64748b" stroke-width="1"/>
+<text x="630.0" y="175.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x3000</text>
+<text x="670.0" y="128.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">map_count = n</text>
+<line x1="405.0" y1="164.0" x2="405.0" y2="251.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="421.0" y="196.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">mprotect(+0x1000, 4096, PROT_READ)</text>
+<text x="421.0" y="217.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>__split_vma()</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b"> hai lần</tspan></text>
+<rect x="183.0" y="258.0" width="144.0" height="56.0" fill="#dbeafe" rx="7" stroke="#334155" stroke-width="3"/>
+<text x="255.0" y="286.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">rw-p</text>
+<rect x="333.0" y="258.0" width="144.0" height="56.0" fill="#eef2ff" rx="7" stroke="#334155" stroke-width="3"/>
+<text x="405.0" y="286.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">r--p</text>
+<rect x="483.0" y="258.0" width="144.0" height="56.0" fill="#dbeafe" rx="7" stroke="#334155" stroke-width="3"/>
+<text x="555.0" y="286.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">rw-p</text>
+<line x1="180.0" y1="317.0" x2="180.0" y2="323.0" stroke="#64748b" stroke-width="1"/>
+<text x="180.0" y="333.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x0000</text>
+<line x1="330.0" y1="317.0" x2="330.0" y2="323.0" stroke="#64748b" stroke-width="1"/>
+<text x="330.0" y="333.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x1000</text>
+<line x1="480.0" y1="317.0" x2="480.0" y2="323.0" stroke="#64748b" stroke-width="1"/>
+<text x="480.0" y="333.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x2000</text>
+<line x1="630.0" y1="317.0" x2="630.0" y2="323.0" stroke="#64748b" stroke-width="1"/>
+<text x="630.0" y="333.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x3000</text>
+<text x="670.0" y="286.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">map_count = n + 2</text>
+<line x1="405.0" y1="322.0" x2="405.0" y2="409.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="421.0" y="354.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">mprotect(+0x1000, 4096, PROT_READ | PROT_WRITE)</text>
+<text x="421.0" y="375.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>vma_merge()</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b">: cờ giống nhau, </tspan><tspan>vm_pgoff</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b"> liền nhau, </tspan><tspan>anon_vma</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b"> tương thích</tspan></text>
+<rect x="183.0" y="416.0" width="444.0" height="56.0" fill="#dbeafe" rx="7" stroke="#334155" stroke-width="3"/>
+<line x1="330.0" y1="420.0" x2="330.0" y2="468.0" stroke="#93c5fd" stroke-width="1.5"/>
+<line x1="480.0" y1="420.0" x2="480.0" y2="468.0" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="405.0" y="444.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">rw-p</text>
+<line x1="180.0" y1="475.0" x2="180.0" y2="481.0" stroke="#64748b" stroke-width="1"/>
+<text x="180.0" y="491.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x0000</text>
+<line x1="330.0" y1="475.0" x2="330.0" y2="481.0" stroke="#64748b" stroke-width="1"/>
+<text x="330.0" y="491.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x1000</text>
+<line x1="480.0" y1="475.0" x2="480.0" y2="481.0" stroke="#64748b" stroke-width="1"/>
+<text x="480.0" y="491.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x2000</text>
+<line x1="630.0" y1="475.0" x2="630.0" y2="481.0" stroke="#64748b" stroke-width="1"/>
+<text x="630.0" y="491.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">+0x3000</text>
+<text x="670.0" y="444.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">map_count = n</text>
+<rect x="293.0" y="513.0" width="22.0" height="18.0" fill="#dbeafe" rx="3" stroke="#93c5fd" stroke-width="1"/>
+<text x="323.0" y="522.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">rw-p</text>
+<rect x="390.3" y="513.0" width="22.0" height="18.0" fill="#eef2ff" rx="3" stroke="#a5b4fc" stroke-width="1"/>
+<text x="420.3" y="522.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">r--p</text>
+<rect x="487.6" y="513.0" width="22.0" height="18.0" fill="#ffffff" rx="3" stroke="#334155" stroke-width="2.5"/>
+<text x="517.6" y="522.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">viền đậm: ranh giới một VMA</text>
+</svg>

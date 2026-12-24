@@ -1,0 +1,698 @@
+[
+{
+    "description":"IS’Vision",
+    "company_name":"IS’Vision",
+    "pattern":".*IS’Vision.*",
+    "coo":"China"
+},
+{
+    "description":"Intellifusion",
+    "company_name":"Intellifusion",
+    "pattern":".*Intellifusion.*",
+    "coo":"China"
+},
+{
+    "description":"SenseNets",
+    "company_name":"SenseNets",
+    "pattern":".*SenseNets.*",
+    "coo":"China"
+},
+{
+    "description":"NetPosa",
+    "company_name":"NetPosa",
+    "pattern":".*NetPosa.*",
+    "coo":"China"
+},
+{
+    "description":"FiberHome Technologies Group and the subsidiary Nanjing FiberHome Starrysky Communication Development",
+    "company_name":"FiberHome Technologies Group and the subsidiary Nanjing FiberHome Starrysky Communication Development",
+    "pattern":".*FiberHome.*",
+    "coo":"China"
+},
+{
+    "description":"CloudWalk Technology",
+    "company_name":"CloudWalk Technology",
+    "pattern":".*CloudWalk.*",
+    "coo":"China"
+},
+{
+    "description":"Weixin - WeChat",
+    "company_name":"WeChat",
+    "pattern":".*WeChat.*",
+    "coo":"China"
+},
+{
+    "description":"Weixin - WeChat",
+    "company_name":"Weixin - WeChat",
+    "pattern":".*Weixin.*",
+    "coo":"China"
+},
+{
+    "description":"Kaspersky Antivirus",
+    "company_name":"Kaspersky Antivirus",
+    "pattern":".*Kaspersky.*",
+    "coo":"Russia"
+},
+{
+    "description":"Avast Antivirus",
+    "company_name":"Avast Antivirus",
+    "pattern":".*Avast.*",
+    "coo":"Czech Republic"
+},
+{
+    "description":"Avira",
+    "company_name":"Avira Inc.",
+    "pattern":".*Avira.*",
+    "coo":"United States"
+},
+{
+    "description":"Tencent",
+    "company_name":"Tencent Inc.",
+    "pattern":".*Tencent.*",
+    "coo":"China"
+},
+{
+    "description":"Google",
+    "company_name":"Google",
+    "pattern":".*Google.*",
+    "coo":"United States"
+},
+{
+    "description":"Mozilla",
+    "company_name":"Mozilla",
+    "pattern":".*Mozilla.*",
+    "coo":"United States"
+},
+{
+    "description":"Huawei Tech Co.",
+    "company_name":"Huawei Tech Co.",
+    "pattern":".*Huawei.*",
+    "coo":"China"
+},
+{
+    "description":"Apple Computer Hardware",
+    "company_name":"Apple",
+    "pattern":".*Apple.*",
+    "coo":"United States"
+},
+{
+    "description":"Microsoft Software & Programming",
+    "company_name":"Microsoft",
+    "pattern":".*Microsoft.*",
+    "coo":"United States"
+},
+{
+    "description":"Samsung Electronics Semiconductors",
+    "company_name":"Samsung",
+    "pattern":".*Samsung.*",
+    "coo":"South Korea"
+},
+{
+    "description":"Alphabet Computer Services",
+    "company_name":"Alphabet",
+    "pattern":".*Alphabet.*",
+    "coo":"United States"
+},
+{
+    "description":"Google Computer Services",
+    "company_name":"Google",
+    "pattern":".*Google.*",
+    "coo":"United States"
+},
+{
+    "description":"AT&T Telecommunications services",
+    "company_name":"AT&T",
+    "pattern":".*AT&T.*",
+    "coo":"United States"
+},
+{
+    "description":"Amazon Internet & Catalog Retail",
+    "company_name":"Amazon",
+    "pattern":".*Amazon.*",
+    "coo":"United States"
+},
+{
+    "description":"China Mobile Telecommunications services",
+    "company_name":"China Mobile",
+    "pattern":".*China Mobile.*",
+    "coo":"Hong Kong"
+},
+{
+    "description":"Walt Disney Broadcasting & Cable",
+    "company_name":"Disney",
+    "pattern":".*Disney.*",
+    "coo":"United States"
+},
+{
+    "description":"Facebook Computer Services",
+    "company_name":"Facebook",
+    "pattern":".*Facebook.*",
+    "coo":"United States"
+},
+{
+    "description":"Alibaba Internet & Catalog Retail",
+    "company_name":"Alibaba",
+    "pattern":".*Alibaba.*",
+    "coo":"China"
+},
+{
+    "description":"Intel Semiconductors",
+    "company_name":"Intel",
+    "pattern":".*Intel.*",
+    "coo":"United States"
+},
+{
+    "description":"Softbank Telecommunications services",
+    "company_name":"Softbank",
+    "pattern":".*Softbank.*",
+    "coo":"Japan"
+},
+{
+    "description":"IBM Computer Services",
+    "company_name":"IBM",
+    "pattern":".*IBM.*",
+    "coo":"United States"
+},
+{
+    "description":"Tencent Holdings Computer Services",
+    "company_name":"Tencent",
+    "pattern":".*Tencent.*",
+    "coo":"China"
+},
+{
+    "description":"Softbank Telecommunications services",
+    "company_name":"Softbank",
+    "pattern":".*Softbank.*",
+    "coo":"Japan"
+},
+{
+    "description":"Nippon Telegraph & Tel Telecommunications services",
+    "company_name":"Nippon Telegraph",
+    "pattern":".*Nippon.*",
+    "coo":"Japan"
+},
+{
+    "description":"Cisco Systems Communications Equipment",
+    "company_name":"Cisco",
+    "pattern":".*Cisco.*",
+    "coo":"United States"
+},
+{
+    "description":"Oracle Software & Programming",
+    "company_name":"Oracle",
+    "pattern":".*Oracle.*",
+    "coo":"United States"
+},
+{
+    "description":"Deutsche Telekom Telecommunications services",
+    "company_name":"Deutsche Telekom",
+    "pattern":".*Deutsche Telekom.*",
+    "coo":"Germany"
+},
+{
+    "description":"Taiwan Semiconductor Semiconductors",
+    "company_name":"Taiwan Semiconductor",
+    "pattern":".*Taiwan Semiconductor.*",
+    "coo":"Taiwan"
+},
+{
+    "description":"KDDI Telecommunications services",
+    "company_name":"KDDI",
+    "pattern":".*KDDI.*",
+    "coo":"Japan"
+},
+{
+    "description":"SAP Software & Programming",
+    "company_name":"SAP",
+    "pattern":".*SAP.*",
+    "coo":"Germany"
+},
+{
+    "description":"Telefónica Telecommunications services",
+    "company_name":"Telefónica",
+    "pattern":".*Telefónica.*",
+    "coo":"Spain"
+},
+{
+    "description":"América Móvil Telecommunications services",
+    "company_name":"América Móvil",
+    "pattern":".*América Móvil.*",
+    "coo":"Mexico"
+},
+{
+    "description":"Hon Hai Precision Electronics",
+    "company_name":"Hon Hai",
+    "pattern":".*Hon Hai.*",
+    "coo":"Taiwan"
+},
+{
+    "description":"Dell Technologies Computer Hardware",
+    "company_name":"Dell",
+    "pattern":".*Dell.*",
+    "coo":"United States"
+},
+{
+    "description":"Orange Telecommunications services",
+    "company_name":"Orange",
+    "pattern":".*Orange.*",
+    "coo":"France"
+},
+{
+    "description":"China Telecom Telecommunications services",
+    "company_name":"China Telecom",
+    "pattern":".*China Telecom.*",
+    "coo":"China"
+},
+{
+    "description":"SK Hynix Semiconductors",
+    "company_name":"SK Hynix",
+    "pattern":".*SK Hynix.*",
+    "coo":"South Korea"
+},
+{
+    "description":"Accenture Computer Services",
+    "company_name":"Accenture",
+    "pattern":".*Accenture.*",
+    "coo":"Ireland"
+},
+{
+    "description":"Broadcom Semiconductors",
+    "company_name":"Broadcom",
+    "pattern":".*Broadcom.*",
+    "coo":"United States"
+},
+{
+    "description":"Micron Technology Semiconductors",
+    "company_name":"Micron Technology",
+    "pattern":".*Micron.*",
+    "coo":"United States"
+},
+{
+    "description":"Qualcomm Semiconductors",
+    "company_name":"Qualcomm",
+    "pattern":".*Qualcomm.*",
+    "coo":"United States"
+},
+{
+    "description":"PayPal Consumer Financial Services",
+    "company_name":"PayPal",
+    "pattern":".*PayPal.*",
+    "coo":"United States"
+},
+{
+    "description":"China Unicom Telecommunications services",
+    "company_name":"China Unicom",
+    "pattern":".*China Unicom.*",
+    "coo":"Hong Kong"
+},
+{
+    "description":"HP Computer Hardware",
+    "company_name":"HP",
+    "pattern":".*HP.*",
+    "coo":"United States"
+},
+{
+    "description":"BCE Telecommunications services",
+    "company_name":"BCE",
+    "pattern":".*BCE.*",
+    "coo":"Canada"
+},
+{
+    "description":"Tata Consultancy Services Computer Services",
+    "company_name":"Tata Consultancy",
+    "pattern":".*Tata.*",
+    "coo":"India"
+},
+{
+    "description":"Automatic Data Processing Business & Personal Services",
+    "company_name":"ADP",
+    "pattern":".*ADP.*",
+    "coo":"United States"
+},
+{
+    "description":"BT Group Telecommunications services",
+    "company_name":"BT Group",
+    "pattern":".*BT Group.*",
+    "coo":"United Kingdom"
+},
+{
+    "description":"Mitsubishi Electric Electrical Equipment",
+    "company_name":"Mitsubishi",
+    "pattern":".*Mitsubishi.*",
+    "coo":"Japan"
+},
+{
+    "description":"Canon Business Products & Supplies",
+    "company_name":"Canon",
+    "pattern":".*Canon.*",
+    "coo":"Japan"
+},
+{
+    "description":"Booking Holdings Business & Personal Services",
+    "company_name":"Booking Holdings",
+    "pattern":".*Booking Holdings.*",
+    "coo":"United States"
+},
+{
+    "description":"Saudi Telecom Telecommunications services",
+    "company_name":"Saudi Telecom",
+    "pattern":".*Saudi Telecom.*",
+    "coo":"Saudi Arabia"
+},
+{
+    "description":"JD.com Internet & Catalog Retail",
+    "company_name":"JD.com",
+    "pattern":".*JD\\.com.*",
+    "coo":"China"
+},
+{
+    "description":"Texas Instruments Semiconductors",
+    "company_name":"Texas Instruments",
+    "pattern":".*Texas Instruments.*",
+    "coo":"United States"
+},
+{
+    "description":"Netflix Internet & Catalog Retail",
+    "company_name":"Netflix",
+    "pattern":".*Netflix.*",
+    "coo":"United States"
+},
+{
+    "description":"Philips Health Care Equipment & Svcs",
+    "company_name":"Philips",
+    "pattern":".*Philips.*",
+    "coo":"Netherlands"
+},
+{
+    "description":"Etisalat Telecommunications services",
+    "company_name":"Etisalat",
+    "pattern":".*Etisalat.*",
+    "coo":"United Arab Emirates"
+},
+{
+    "description":"Baidu Computer Services",
+    "company_name":"Baidu",
+    "pattern":".*Baidu.*",
+    "coo":"China"
+},
+{
+    "description":"ASML Holding Semiconductors",
+    "company_name":"ASML Holding",
+    "pattern":".*ASML.*",
+    "coo":"Netherlands"
+},
+{
+    "description":"Salesforce.com Software & Programming",
+    "company_name":"Salesforce",
+    "pattern":".*Salesforce.*",
+    "coo":"United States"
+},
+{
+    "description":"Applied Materials Semiconductors",
+    "company_name":"Applied Materials",
+    "pattern":".*Applied Materials.*",
+    "coo":"United States"
+},
+{
+    "description":"Recruit Holdings Business & Personal Services",
+    "company_name":"Recruit Holdings",
+    "pattern":".*Recruit Holdings.*",
+    "coo":"Japan"
+},
+{
+    "description":"SingTel Telecommunications services",
+    "company_name":"SingTel",
+    "pattern":".*SingTel.*",
+    "coo":"Singapore"
+},
+{
+    "description":"Adobe Software & Programming",
+    "company_name":"Adobe",
+    "pattern":".*Adobe.*",
+    "coo":"United States"
+},
+{
+    "description":"Xiaomi",
+    "company_name":"Xiaomi",
+    "pattern":".*Xiaomi.*",
+    "coo":"China"
+},
+{
+    "description":"Telstra Telecommunications services",
+    "company_name":"Telstra",
+    "pattern":".*Telstra.*",
+    "coo":"Australia"
+},
+{
+    "description":"VMware Software & Programming",
+    "company_name":"VMWare",
+    "pattern":".*VMware.*",
+    "coo":"United States"
+},
+{
+    "description":"TE Connectivity Electronics",
+    "company_name":"TE Connectivity",
+    "pattern":".*TE Connectivity.*",
+    "coo":"Switzerland"
+},
+{
+    "description":"SK Holdings Oil & Gas Operations",
+    "company_name":"SK Holdings",
+    "pattern":".*SK Holdings.*",
+    "coo":"South Korea"
+},
+{
+    "description":"Murata Manufacturing Electronics",
+    "company_name":"Murata Manufacturing",
+    "pattern":".*Murata.*",
+    "coo":"Japan"
+},
+{
+    "description":"Cognizant Computer Services",
+    "company_name":"Cognizant",
+    "pattern":".*Cognizant.*",
+    "coo":"United States"
+},
+{
+    "description":"NVIDIA Semiconductors",
+    "company_name":"NVIDIA",
+    "pattern":".*NVIDIA.*",
+    "coo":"United States"
+},
+{
+    "description":"eBay Internet & Catalog Retail",
+    "company_name":"eBay",
+    "pattern":".*eBay.*",
+    "coo":"United States"
+},
+{
+    "description":"Telenor Telecommunications services",
+    "company_name":"Telenor",
+    "pattern":".*Telenor.*",
+    "coo":"Norway"
+},
+{
+    "description":"Vodafone Telecommunications services",
+    "company_name":"Vodafone",
+    "pattern":".*Vodafone.*",
+    "coo":"United Kingdom"
+},
+{
+    "description":"SK Telecom Telecommunications services",
+    "company_name":"SK Telecom",
+    "pattern":".*SK Telecom.*",
+    "coo":"South Korea"
+},
+{
+    "description":"Vivendi Telecommunications services",
+    "company_name":"Vivendi",
+    "pattern":".*Vivendi.*",
+    "coo":"France"
+},
+{
+    "description":"Naspers Broadcasting & Cable",
+    "company_name":"Naspers",
+    "pattern":".*Naspers.*",
+    "coo":"South Africa"
+},
+{
+    "description":"Infosys Computer Services",
+    "company_name":"Infosys",
+    "pattern":".*Infosys.*",
+    "coo":"India"
+},
+{
+    "description":"China Tower Corp.",
+    "company_name":"China Tower Corp.",
+    "pattern":".*China Tower.*",
+    "coo":"China"
+},
+{
+    "description":"Swisscom Telecommunications services",
+    "company_name":"Swisscom",
+    "pattern":".*Swisscom.*",
+    "coo":"Switzerland"
+},
+{
+    "description":"Corning Communications Equipment",
+    "company_name":"Corning",
+    "pattern":".*Corning.*",
+    "coo":"United States"
+},
+{
+    "description":"Fidelity National Information Business & Personal Services",
+    "company_name":"Fidelity",
+    "pattern":".*Fidelity.*",
+    "coo":"United States"
+},
+{
+    "description":"Rogers Communications Telecommunications services",
+    "company_name":"Rogers",
+    "pattern":".*Rogers Communications.*",
+    "coo":"Canada"
+},
+{
+    "description":"Nintendo Recreational Products",
+    "company_name":"Nintendo",
+    "pattern":".*Nintendo.*",
+    "coo":"Japan"
+},
+{
+    "description":"Kyocera Electronics",
+    "company_name":"Kyocera",
+    "pattern":".*Kyocera.*",
+    "coo":"Japan"
+},
+{
+    "description":"NXP Semiconductors Semiconductors",
+    "company_name":"NXP",
+    "pattern":".*NXP.*",
+    "coo":"Netherlands"
+},
+{
+    "description":"DISH Network Broadcasting & Cable",
+    "company_name":"DISH Network",
+    "pattern":".*DISH.*",
+    "coo":"United States"
+},
+{
+    "description":"Rakuten Internet & Catalog Retail",
+    "company_name":"Rakuten",
+    "pattern":".*Rakuten.*",
+    "coo":"Japan"
+},
+{
+    "description":"Altice Europe Broadcasting & Cable",
+    "company_name":"Altice",
+    "pattern":".*Altice.*",
+    "coo":"Netherlands"
+},
+{
+    "description":"TELUS Telecommunications services",
+    "company_name":"TELUS",
+    "pattern":".*TELUS.*",
+    "coo":"Canada"
+},
+{
+    "description":"Capgemini Computer Services",
+    "company_name":"Capgemini",
+    "pattern":".*Capgemini.*",
+    "coo":"France"
+},
+{
+    "description":"Activision Blizzard Recreational Products",
+    "company_name":"Activision",
+    "pattern":".*Activision.*",
+    "coo":"United States"
+},
+{
+    "description":"Analog Devices Semiconductors",
+    "company_name":"Analog Devices",
+    "pattern":".*Analog Devices.*",
+    "coo":"United States"
+},
+{
+    "description":"Lam Research Semiconductors",
+    "company_name":"Lam Research",
+    "pattern":".*Lam Research.*",
+    "coo":"United States"
+},
+{
+    "description":"DXC Technology Business & Personal Services",
+    "company_name":"DXC Technology",
+    "pattern":".*DXC Technology.*",
+    "coo":"United States"
+},
+{
+    "description":"Legend Holding Computer Hardware",
+    "company_name":"Legend Holding",
+    "pattern":".*Legend Holding.*",
+    "coo":"China"
+},
+{
+    "description":"Lenovo Group Computer Hardware",
+    "company_name":"Lenovo Group",
+    "pattern":".*Lenovo Group.*",
+    "coo":"Hong Kong"
+},
+{
+    "description":"NetEase Computer Services",
+    "company_name":"NetEase",
+    "pattern":".*NetEase.*",
+    "coo":"China"
+},
+{
+    "description":"Tokyo Electron Semiconductors",
+    "company_name":"Tokyo Electron",
+    "pattern":".*Tokyo Electron.*",
+    "coo":"Japan"
+},
+{
+    "description":"Keyence Electronics",
+    "company_name":"Keyence",
+    "pattern":".*Keyence.*",
+    "coo":"Japan"
+},
+{
+    "description":"Telkom Indonesia Telecommunications services",
+    "company_name":"Telkom Indonesia",
+    "pattern":".*Telkom.*",
+    "coo":"Indonesia"
+},
+{
+    "description":"Nokia Communications Equipment",
+    "company_name":"Nokia",
+    "pattern":".*Nokia.*",
+    "coo":"Finland"
+},
+{
+    "description":"Fortive Electrical Equipment",
+    "company_name":"Fortive",
+    "pattern":".*Fortive.*",
+    "coo":"United States"
+},
+{
+    "description":"Ericsson Communications Equipment",
+    "company_name":"Ericsson",
+    "pattern":".*Ericsson.*",
+    "coo":"Sweden"
+},
+{
+    "description":"Fiserv Software & Programming",
+    "company_name":"Fiserv",
+    "pattern":".*Fiserv.*",
+    "coo":"United States"
+},
+{
+    "description":"Fujitsu Computer Hardware",
+    "company_name":"Fujitsu",
+    "pattern":".*Fujitsu.*",
+    "coo":"Japan"
+},
+{
+    "description":"Hewlett Packard Enterprise Computer Hardware",
+    "company_name":"HPE",
+    "pattern":".*HPE.*",
+    "coo":"United States"
+}
+]

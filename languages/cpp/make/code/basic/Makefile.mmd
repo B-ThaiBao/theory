@@ -1,0 +1,14 @@
+CXX = g++
+CXXFLAGS = -O2 -MMD -MP
+OBJS = main.o util.o
+
+app: $(OBJS)
+	$(CXX) -o $@ $^
+
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $<
+
+clean:
+	rm -f app *.o *.d
+
+-include $(OBJS:.o=.d)

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Hard link và symlink khi đổi tên file đích">
+<title>Hard link và symlink khi đổi tên file đích</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Hard link và symlink khi đổi tên file đích</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lab ở mục 9.2: hard là hard link của orig, soft là symlink trỏ tới tên orig. Sau đó mv orig moved.</text>
+<text x="30.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Trước mv orig moved</text>
+<text x="30.0" y="128.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">Entry trong thư mục</text>
+<rect x="30.0" y="140.0" width="110.0" height="50.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="85.0" y="165.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">orig</text>
+<rect x="30.0" y="210.0" width="110.0" height="50.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="85.0" y="235.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hard</text>
+<rect x="30.0" y="280.0" width="110.0" height="50.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="85.0" y="305.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">soft</text>
+<rect x="250.0" y="150.0" width="200.0" height="76.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="350.0" y="171.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode của file</text>
+<text x="350.0" y="188.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">links 2</text>
+<text x="350.0" y="205.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">nội dung: hello</text>
+<rect x="250.0" y="270.0" width="200.0" height="76.0" rx="0" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="350.0" y="291.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode của symlink</text>
+<text x="350.0" y="308.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">i_block = "orig"</text>
+<text x="350.0" y="325.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">i_size 4</text>
+<path d="M 142.0 165.0 L 246.0 180.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 142.0 235.0 L 246.0 200.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 142.0 305.0 L 246.0 305.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 350 346 L 350 372 L 16 372 L 16 165 L 27 165" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="220.0" y="388.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đi lại đường dẫn: tìm tên orig</text>
+<text x="520.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Sau mv orig moved</text>
+<text x="520.0" y="128.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">Entry trong thư mục</text>
+<rect x="520.0" y="140.0" width="110.0" height="50.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="575.0" y="165.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">moved</text>
+<rect x="520.0" y="210.0" width="110.0" height="50.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="575.0" y="235.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hard</text>
+<rect x="520.0" y="280.0" width="110.0" height="50.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="575.0" y="305.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">soft</text>
+<rect x="740.0" y="150.0" width="200.0" height="76.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="840.0" y="171.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode của file</text>
+<text x="840.0" y="188.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">links 2</text>
+<text x="840.0" y="205.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">nội dung: hello</text>
+<rect x="740.0" y="270.0" width="200.0" height="76.0" rx="0" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="840.0" y="291.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode của symlink</text>
+<text x="840.0" y="308.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">i_block = "orig"</text>
+<text x="840.0" y="325.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">i_size 4</text>
+<path d="M 632.0 165.0 L 736.0 180.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 632.0 235.0 L 736.0 200.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 632.0 305.0 L 736.0 305.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 840 346 L 840 372 L 710 372" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="640.0" y="372.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="end" font-weight="normal" dominant-baseline="middle">orig: không có</text>
+<text x="710.0" y="400.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cat: soft: No such file or directory</text>
+<text x="500.0" y="424.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Hard link là thêm một tên cho cùng inode. Symlink là một inode riêng chứa chuỗi đường dẫn.</text>
+<rect x="304.6" y="442.0" width="18.0" height="16.0" rx="3" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="328.6" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">entry thư mục</text>
+<rect x="435.8" y="442.0" width="18.0" height="16.0" rx="3" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="459.8" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">inode của file</text>
+<rect x="562.6" y="442.0" width="18.0" height="16.0" rx="3" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="586.6" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">inode của symlink</text>
+</svg>

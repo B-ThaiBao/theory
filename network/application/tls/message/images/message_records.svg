@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Thông điệp handshake trong record">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Thông điệp handshake trong record</title></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Thông điệp handshake trong record</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Flight của server ở lab mục 2. Hàng trên là dòng byte thông điệp, mỗi hàng dưới là một cách cắt dòng byte đó vào record</text>
+<text x="36.0" y="128.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Dòng byte thông điệp</text>
+<text x="36.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">độ dài kể cả header</text>
+<rect x="256.5" y="112.0" width="112.0" height="50.0" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="257.5" y="113.0" width="10.0" height="48.0" rx="0" fill="#bfdbfe"/>
+<text x="317.5" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ServerHello</text>
+<text x="317.5" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">122 byte</text>
+<rect x="371.5" y="112.0" width="122.0" height="50.0" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="372.5" y="113.0" width="10.0" height="48.0" rx="0" fill="#bfdbfe"/>
+<text x="437.5" y="123.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Encrypted</text>
+<text x="437.5" y="137.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Extensions</text>
+<text x="437.5" y="151.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6 byte</text>
+<rect x="496.5" y="112.0" width="247.0" height="50.0" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="497.5" y="113.0" width="10.0" height="48.0" rx="0" fill="#bfdbfe"/>
+<text x="625.0" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Certificate</text>
+<text x="625.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1031 byte</text>
+<rect x="746.5" y="112.0" width="117.0" height="50.0" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="747.5" y="113.0" width="10.0" height="48.0" rx="0" fill="#bfdbfe"/>
+<text x="810.0" y="123.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Certificate</text>
+<text x="810.0" y="137.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Verify</text>
+<text x="810.0" y="151.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">79 byte</text>
+<rect x="866.5" y="112.0" width="92.0" height="50.0" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="867.5" y="113.0" width="10.0" height="48.0" rx="0" fill="#bfdbfe"/>
+<text x="917.5" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Finished</text>
+<text x="917.5" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">52 byte</text>
+<line x1="370.0" y1="96.0" x2="370.0" y2="400.0" stroke="#e11d48" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="376.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#e11d48" text-anchor="start" font-weight="normal" dominant-baseline="middle">đổi khóa: sau ServerHello là khóa handshake</text>
+<text x="36.0" y="198.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Mặc định của OpenSSL</text>
+<text x="36.0" y="214.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">mỗi thông điệp một record</text>
+<rect x="256.5" y="190.0" width="112.0" height="30.0" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="312.5" y="205.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">122</text>
+<rect x="371.5" y="190.0" width="122.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="432.5" y="205.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">23</text>
+<rect x="496.5" y="190.0" width="247.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="620.0" y="205.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1048</text>
+<rect x="746.5" y="190.0" width="117.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="805.0" y="205.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">96</text>
+<rect x="866.5" y="190.0" width="92.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="912.5" y="205.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">69</text>
+<text x="36.0" y="250.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">-max_send_frag 512</text>
+<text x="36.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">Certificate cắt làm ba</text>
+<rect x="256.5" y="242.0" width="112.0" height="30.0" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="312.5" y="257.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">122</text>
+<rect x="371.5" y="242.0" width="122.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="432.5" y="257.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">23</text>
+<rect x="496.5" y="242.0" width="107.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="550.0" y="257.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">529</text>
+<rect x="606.5" y="242.0" width="107.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="660.0" y="257.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">529</text>
+<rect x="716.5" y="242.0" width="27.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="730.0" y="257.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">24</text>
+<rect x="746.5" y="242.0" width="117.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="805.0" y="257.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">96</text>
+<rect x="866.5" y="242.0" width="92.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="912.5" y="257.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">69</text>
+<text x="36.0" y="302.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Gộp nhiều thông điệp</text>
+<text x="36.0" y="318.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">RFC cho phép; mục 3.4 thử với TLS 1.2</text>
+<rect x="256.5" y="294.0" width="112.0" height="30.0" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="312.5" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">122</text>
+<rect x="371.5" y="294.0" width="587.0" height="30.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="665.0" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">một record mã hóa chở bốn thông điệp</text>
+<text x="36.0" y="354.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Vắt qua chỗ đổi khóa</text>
+<text x="36.0" y="370.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">bên nhận từ chối</text>
+<rect x="256.5" y="346.0" width="237.0" height="30.0" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+<text x="375.0" y="361.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">unexpected_message</text>
+<text x="607.0" y="400.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Số trong ô record là trường độ dài của header record, theo output ở mục 2</text>
+<rect x="142.5" y="443.5" width="26.0" height="16.0" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="176.5" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">thông điệp</text>
+<rect x="274.6" y="443.5" width="26.0" height="16.0" rx="4" fill="#bfdbfe"/>
+<text x="308.6" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">header handshake</text>
+<rect x="457.2" y="443.5" width="26.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="491.2" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">record bản rõ</text>
+<rect x="606.5" y="443.5" width="26.0" height="16.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="640.5" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">record mã hóa</text>
+<rect x="763.1" y="443.5" width="26.0" height="16.0" rx="4" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+<text x="797.1" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bị từ chối</text>
+</svg>

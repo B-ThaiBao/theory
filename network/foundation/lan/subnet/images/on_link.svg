@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Gửi thẳng và gửi qua gateway">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Gửi thẳng và gửi qua gateway</title></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Gửi thẳng và gửi qua gateway</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Laptop có 192.168.1.10/24. Nó tra route trước, rồi mới hỏi ARP</text>
+<line x1="70.0" y1="170.0" x2="640.0" y2="170.0" stroke="#94a3b8" stroke-width="3"/>
+<text x="76.0" y="186.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">LAN 192.168.1.0/24</text>
+<rect x="84.0" y="96.0" width="132.0" height="50.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="150.0" y="112.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">laptop</text>
+<text x="150.0" y="131.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<line x1="150.0" y1="146.0" x2="150.0" y2="170.0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="274.0" y="96.0" width="132.0" height="50.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="340.0" y="112.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">máy in</text>
+<text x="340.0" y="131.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.1.200</text>
+<line x1="340.0" y1="146.0" x2="340.0" y2="170.0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="494.0" y="96.0" width="132.0" height="50.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="560.0" y="112.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">router</text>
+<text x="560.0" y="131.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.1.1</text>
+<line x1="560.0" y1="146.0" x2="560.0" y2="170.0" stroke="#94a3b8" stroke-width="2"/>
+<line x1="626.0" y1="121.0" x2="756.0" y2="121.0" stroke="#94a3b8" stroke-width="3"/>
+<text x="691.0" y="108.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.2.0/24</text>
+<rect x="756.0" y="96.0" width="132.0" height="50.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="822.0" y="112.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">server</text>
+<text x="822.0" y="131.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.2.20</text>
+<text x="91.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">Đích</text>
+<text x="296.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">Route khớp dài nhất</text>
+<text x="529.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">Hỏi ARP</text>
+<text x="814.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">Frame gửi đi</text>
+<rect x="21.0" y="256.0" width="140.0" height="50.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="91.0" y="281.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.1.200</text>
+<rect x="183.0" y="256.0" width="226.0" height="50.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="296.0" y="281.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.1.0/24 dev eth0</text>
+<line x1="165.0" y1="281.0" x2="179.0" y2="281.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="431.0" y="256.0" width="196.0" height="50.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="529.0" y="281.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">who-has 192.168.1.200</text>
+<line x1="413.0" y1="281.0" x2="427.0" y2="281.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="649.0" y="256.0" width="330.0" height="50.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="814.0" y="281.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tới MAC của máy in, IP đích 192.168.1.200</text>
+<line x1="631.0" y1="281.0" x2="645.0" y2="281.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="21.0" y="336.0" width="140.0" height="50.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="91.0" y="361.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.2.20</text>
+<rect x="183.0" y="336.0" width="226.0" height="50.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="296.0" y="361.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">default via 192.168.1.1</text>
+<line x1="165.0" y1="361.0" x2="179.0" y2="361.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="431.0" y="336.0" width="196.0" height="50.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="529.0" y="361.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">who-has 192.168.1.1</text>
+<line x1="413.0" y1="361.0" x2="427.0" y2="361.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<rect x="649.0" y="336.0" width="330.0" height="50.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="814.0" y="361.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tới MAC của router, IP đích 192.168.2.20</text>
+<line x1="631.0" y1="361.0" x2="645.0" y2="361.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_ink)"/>
+<text x="500.0" y="418.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">IP đích không đổi. Chỉ MAC đích của frame cho biết máy kế tiếp là ai</text>
+<rect x="277.2" y="438.0" width="26" height="16" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="311.2" y="446.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Cùng subnet: gửi thẳng</text>
+<rect x="492.3" y="438.0" width="26" height="16" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="526.3" y="446.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Khác subnet: gửi cho gateway</text>
+</svg>

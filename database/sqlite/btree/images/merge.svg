@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="500" viewBox="0 0 1040 500" role="img" aria-label="Cây co lại khi xoá">
+<title>Cây co lại khi xoá</title>
+<defs>
+<marker id="h0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="1039.0" height="499.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="520.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cây co lại khi xoá</text>
+<text x="520.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Hai lần xoá gọi balance_nonroot với ít page hơn. Với auto_vacuum mặc định, page thừa vào freelist và file không nhỏ đi</text>
+<text x="265.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Gộp ba page lá thành hai</text>
+<text x="265.0" y="122.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">xoá id 118, bảng 200 row</text>
+<rect x="40.0" y="145.0" width="140.0" height="50.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="110.0" y="160.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 4</text>
+<text x="110.0" y="179.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">31 cell</text>
+<rect x="195.0" y="145.0" width="140.0" height="50.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="265.0" y="160.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 5</text>
+<text x="265.0" y="179.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">12 cell</text>
+<rect x="350.0" y="145.0" width="140.0" height="50.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="420.0" y="160.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 6</text>
+<text x="420.0" y="179.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">24 cell</text>
+<path d="M265.0,203.0 L265.0,263.0" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h0)"/>
+<rect x="272.0" y="224.0" width="200.4" height="18.0" fill="#ffffff"/>
+<text x="275.0" y="233.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b45309" text-anchor="start" font-weight="400" dominant-baseline="middle" font-style="italic">67 cell, 7257 byte: vừa hai page</text>
+<rect x="40.0" y="270.0" width="140.0" height="50.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="110.0" y="285.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 4</text>
+<text x="110.0" y="304.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">34 cell</text>
+<rect x="195.0" y="270.0" width="140.0" height="50.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="265.0" y="285.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 5</text>
+<text x="265.0" y="304.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">33 cell</text>
+<rect x="350.0" y="270.0" width="140.0" height="50.0" rx="8" fill="#fee2e2" stroke="#f87171" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="420.0" y="285.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#991b1b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 6</text>
+<text x="420.0" y="304.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">vào freelist</text>
+<text x="265.0" y="360.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">freelist_count 0 lên 1, file vẫn 32768 byte</text>
+<path d="M520.0,95.0 L520.0,420.0" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="780.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Page gốc nhận nội dung page con</text>
+<text x="780.0" y="122.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">xoá id 25, bảng 60 row</text>
+<rect x="705.0" y="140.0" width="150.0" height="44.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="780.0" y="152.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 2, page gốc</text>
+<text x="780.0" y="171.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">1 khoá chia</text>
+<path d="M750.0,184.0 L670.0,206.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M810.0,184.0 L890.0,206.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="595.0" y="206.0" width="150.0" height="44.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="670.0" y="218.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 3</text>
+<text x="670.0" y="237.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">12 cell</text>
+<rect x="815.0" y="206.0" width="150.0" height="44.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="890.0" y="218.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 4</text>
+<text x="890.0" y="237.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">23 cell</text>
+<path d="M780.0,258.0 L780.0,300.0" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h0)"/>
+<rect x="787.0" y="270.0" width="133.0" height="18.0" fill="#ffffff"/>
+<text x="790.0" y="279.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b45309" text-anchor="start" font-weight="400" dominant-baseline="middle" font-style="italic">35 cell vừa một page</text>
+<rect x="700.0" y="306.0" width="160.0" height="44.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="780.0" y="318.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 2, page lá</text>
+<text x="780.0" y="337.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">35 cell</text>
+<rect x="595.0" y="306.0" width="90.0" height="44.0" rx="8" fill="#fee2e2" stroke="#f87171" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="640.0" y="318.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#991b1b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 3</text>
+<text x="640.0" y="337.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">freelist</text>
+<rect x="875.0" y="306.0" width="90.0" height="44.0" rx="8" fill="#fee2e2" stroke="#f87171" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="920.0" y="318.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#991b1b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 4</text>
+<text x="920.0" y="337.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">freelist</text>
+<text x="780.0" y="390.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">cây từ 2 tầng còn 1 tầng, page gốc vẫn là 2</text>
+<circle cx="273.6" cy="465" r="5.5" fill="#f59e0b"/>
+<text x="289.6" y="465.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">page dưới một phần ba đầy</text>
+<circle cx="500.4" cy="465" r="5.5" fill="#93c5fd"/>
+<text x="516.4" y="465.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">page của bảng</text>
+<circle cx="647.5" cy="465" r="5.5" fill="#f87171"/>
+<text x="663.5" y="465.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">page vào freelist</text>
+</svg>

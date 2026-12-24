@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="B+tree của bảng rowid 1 triệu row">
+<title>B+tree của bảng rowid 1 triệu row</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="head_g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker>
+<marker id="head_a_s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">B+tree của bảng rowid 1 triệu row</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Page nhánh chỉ giữ rowid để chỉ đường, row nằm ở page lá. Tìm một rowid đọc đúng 3 page.</text>
+<rect x="395.0" y="96" width="210" height="58" rx="8" fill="#dbeafe" stroke="#b45309" stroke-width="2.5"/>
+<text x="500" y="116.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page gốc</text>
+<text x="500" y="136.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">7 con, khoá là rowid</text>
+<path d="M500,154 C500,180.0 150,180.0 150,200" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="75.0" y="206" width="150" height="58" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="150" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page nhánh</text>
+<text x="150" y="246.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~418 con</text>
+<path d="M500,154 C500,180.0 360,180.0 360,200" fill="none" stroke="#b45309" stroke-width="3" stroke-linecap="round" marker-end="url(#head_a_s)"/>
+<rect x="285.0" y="206" width="150" height="58" rx="8" fill="#dbeafe" stroke="#b45309" stroke-width="2.5"/>
+<text x="360" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page nhánh</text>
+<text x="360" y="246.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~418 con</text>
+<path d="M500,154 C500,180.0 570,180.0 570,200" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="495.0" y="206" width="150" height="58" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="570" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page nhánh</text>
+<text x="570" y="246.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~418 con</text>
+<path d="M500,154 C500,180.0 850,180.0 850,200" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="775.0" y="206" width="150" height="58" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="850" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page nhánh</text>
+<text x="850" y="246.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~418 con</text>
+<text x="710" y="235" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">· · ·</text>
+<path d="M150,264 C150,295.0 95,295.0 95,320" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="47.0" y="326" width="96" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="95" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page lá</text>
+<text x="95" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~341 row</text>
+<path d="M150,264 C150,295.0 205,295.0 205,320" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="157.0" y="326" width="96" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="205" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page lá</text>
+<text x="205" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~341 row</text>
+<path d="M360,264 C360,295.0 310,295.0 310,320" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="262.0" y="326" width="96" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="310" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page lá</text>
+<text x="310" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~341 row</text>
+<path d="M360,264 C360,295.0 410,295.0 410,320" fill="none" stroke="#b45309" stroke-width="3" stroke-linecap="round" marker-end="url(#head_a_s)"/>
+<rect x="362.0" y="326" width="96" height="54" rx="8" fill="#d1fae5" stroke="#b45309" stroke-width="2.5"/>
+<text x="410" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page lá</text>
+<text x="410" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~341 row</text>
+<path d="M570,264 C570,295.0 520,295.0 520,320" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="472.0" y="326" width="96" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="520" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page lá</text>
+<text x="520" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~341 row</text>
+<path d="M570,264 C570,295.0 620,295.0 620,320" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="572.0" y="326" width="96" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="620" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page lá</text>
+<text x="620" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~341 row</text>
+<path d="M850,264 C850,295.0 800,295.0 800,320" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="752.0" y="326" width="96" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="800" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page lá</text>
+<text x="800" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~341 row</text>
+<path d="M850,264 C850,295.0 900,295.0 900,320" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="852.0" y="326" width="96" height="54" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="900" y="344.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">page lá</text>
+<text x="900" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">~341 row</text>
+<text x="710" y="353" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">· · ·</text>
+<text x="410" y="404" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#b45309" text-anchor="middle" font-weight="400" font-style="italic" dominant-baseline="middle">đường tìm một rowid: gốc, nhánh, lá</text>
+<text x="500.0" y="432" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">1 page gốc · 7 page nhánh · 2930 page lá, đo bằng dbstat, page 4096 byte</text>
+<circle cx="209.1" cy="468" r="5" fill="#93c5fd"/>
+<text x="222.1171875" y="468" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">page nhánh: rowid và số page con</text>
+<circle cx="478.2" cy="468" r="5" fill="#6ee7b7"/>
+<text x="491.2265625" y="468" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">page lá: chứa row</text>
+<circle cx="647.4" cy="468" r="5" fill="#b45309"/>
+<text x="660.3984375" y="468" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">đường tìm một rowid</text>
+</svg>

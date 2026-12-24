@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750" role="img" aria-label="User space, kernel space và card mạng">
+<defs><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><title>User space, kernel space và card mạng</title></defs>
+<rect x="0.5" y="0.5" width="999" height="749" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">User space, kernel space và card mạng</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Request HTTP của mục 3.1 trên Linux: đường gửi đi xuống bên trái, đường nhận đi lên bên phải.</text>
+<rect x="16" y="86" width="968" height="164" rx="10" fill="#faf5ff" stroke="#ede9fe" stroke-width="1.5"/>
+<text x="30" y="108" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">User space</text>
+<text x="30" y="128" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">process curl</text>
+<rect x="16" y="280" width="968" height="296" rx="10" fill="#f0f9ff" stroke="#e0f2fe" stroke-width="1.5"/>
+<text x="30" y="302" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Kernel space</text>
+<text x="30" y="322" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">chung cho mọi process</text>
+<rect x="16" y="604" width="968" height="86" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="30" y="626" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Card mạng</text>
+<text x="30" y="646" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">phần cứng</text>
+<rect x="250" y="98" width="380" height="60" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="440" y="119.562" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">Ứng dụng: HTTP</text>
+<text x="440" y="137.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dựng request 68 B</text>
+<text x="674" y="128" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">tầng 7</text>
+<rect x="250" y="178" width="380" height="60" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="440" y="199.562" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#312e81" text-anchor="middle" font-weight="600" dominant-baseline="middle">Thư viện TLS: OpenSSL</text>
+<text x="440" y="217.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chỉ khi HTTPS: mã hóa thành record TLS</text>
+<text x="674" y="208" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">tầng 5, 6</text>
+<rect x="250" y="292" width="380" height="64" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="440" y="307.125" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<text x="440" y="325.012" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tcp_sendmsg, __tcp_transmit_skb</text>
+<text x="440" y="341.887" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">header 32 B, segment 100 B</text>
+<text x="674" y="324" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">tầng 4</text>
+<rect x="250" y="362" width="380" height="64" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="440" y="377.125" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IPv4</text>
+<text x="440" y="395.012" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">__ip_queue_xmit</text>
+<text x="440" y="411.887" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">header 20 B, packet 120 B</text>
+<text x="674" y="394" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">tầng 3</text>
+<rect x="250" y="432" width="380" height="64" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="440" y="447.125" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">Neighbour và Ethernet</text>
+<text x="440" y="465.012" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">neigh_output</text>
+<text x="440" y="481.887" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ARP, header 14 B, frame 134 B</text>
+<text x="674" y="464" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">tầng 2</text>
+<rect x="250" y="502" width="380" height="64" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="440" y="517.125" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">Qdisc và driver</text>
+<text x="440" y="535.013" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">__dev_queue_xmit, ndo_start_xmit</text>
+<text x="440" y="551.888" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">xếp hàng, giao frame cho card mạng</text>
+<text x="674" y="534" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">tầng 2</text>
+<rect x="250" y="616" width="380" height="64" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="440" y="631.125" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">MAC và PHY</text>
+<text x="440" y="649.013" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">thêm FCS 4 B, tính checksum, cắt TSO</text>
+<text x="440" y="665.888" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">phát tín hiệu lên dây</text>
+<text x="674" y="648" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">tầng 1, 2</text>
+<path d="M226,104 L226,672" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<path d="M654,672 L654,104" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mg)"/>
+<path d="M16,265 L984,265" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="600.53" y="255" width="381.47" height="20" rx="4" fill="#ffffff"/>
+<text x="974" y="265" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="600" dominant-baseline="middle">system call: connect(), sendto(), write(), recvfrom()</text>
+<path d="M16,590 L984,590" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="867.062" y="580" width="114.938" height="20" rx="4" fill="#ffffff"/>
+<text x="974" y="590" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="600" dominant-baseline="middle">DMA qua PCIe</text>
+<rect x="191.374" y="709" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="217.374" y="718" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP</text>
+<rect x="270.64" y="709" width="18" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="296.64" y="718" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">TLS</text>
+<rect x="340.074" y="709" width="18" height="18" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="366.074" y="718" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">TCP</text>
+<rect x="410.168" y="709" width="18" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="436.168" y="718" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">IPv4</text>
+<rect x="483.805" y="709" width="18" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="509.805" y="718" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Ethernet</text>
+<rect x="585.804" y="709" width="18" height="18" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="611.804" y="718" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Qdisc, driver</text>
+<rect x="714.334" y="709" width="18" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="740.334" y="718" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Phần cứng</text>
+</svg>

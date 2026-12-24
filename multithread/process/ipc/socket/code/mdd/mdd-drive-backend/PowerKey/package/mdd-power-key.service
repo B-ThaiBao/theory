@@ -1,0 +1,17 @@
+[Unit]
+Description=MetaDefender Drive power button
+Documentation=file:///opt/ometadefender-drive/docs/power-button.md
+After=systemd-logind.service dbus.socket
+Wants=systemd-logind.service
+# Never give up: a service that is not running means logind powers off on the button.
+StartLimitIntervalSec=0
+
+[Service]
+Type=notify
+ExecStart=/opt/ometadefender-drive/mdd-power-key
+Restart=always
+RestartSec=1
+TimeoutStopSec=5
+
+[Install]
+WantedBy=multi-user.target

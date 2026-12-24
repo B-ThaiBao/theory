@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="738" viewBox="0 0 1000 738" role="img" aria-label="Một request HTTP/1.1 trên kết nối mới">
+<defs><marker id="m_64748b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_94a3b8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="m_059669" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><title>Một request HTTP/1.1 trên kết nối mới</title></defs>
+<rect x="0.5" y="0.5" width="999" height="737" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Một request HTTP/1.1 trên kết nối mới</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Vẽ từ arch.pcap bắt ở laptop: mỗi mũi tên là một segment, ACK thuần nét đứt. Phía web server suy ra từ độ trễ 10 ms mỗi chiều; segment cách nhau dưới 0.2 ms</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">được vẽ lệch nhau vài pixel.</text>
+<text x="330.0" y="116.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Laptop</text>
+<text x="330.0" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192.168.1.10, curl</text>
+<line x1="330.0" y1="138.0" x2="330.0" y2="708.0" stroke="#cbd5e1" stroke-width="2"/>
+<text x="760.0" y="116.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Web server</text>
+<text x="760.0" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">198.51.100.10, nginx</text>
+<line x1="760.0" y1="138.0" x2="760.0" y2="708.0" stroke="#cbd5e1" stroke-width="2"/>
+<text x="280.0" y="138.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0 ms</text>
+<text x="280.0" y="218.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10 ms</text>
+<text x="280.0" y="298.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">20 ms</text>
+<text x="280.0" y="378.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">30 ms</text>
+<text x="280.0" y="458.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">40 ms</text>
+<text x="280.0" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">50 ms</text>
+<text x="280.0" y="618.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">60 ms</text>
+<text x="280.0" y="698.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">70 ms</text>
+<line x1="330.0" y1="138.0" x2="760.0" y2="218.0" stroke="#64748b" stroke-width="2" marker-end="url(#m_64748b)"/>
+<rect x="524.4" y="170.0" width="41.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="545.0" y="178.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1  SYN</text>
+<line x1="760.0" y1="218.9" x2="330.0" y2="298.9" stroke="#64748b" stroke-width="2" marker-end="url(#m_64748b)"/>
+<rect x="511.8" y="250.9" width="66.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="545.0" y="258.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2  SYN-ACK</text>
+<line x1="330.0" y1="299.1" x2="760.0" y2="379.1" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#m_94a3b8)"/>
+<rect x="416.7" y="311.1" width="41.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="437.5" y="319.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3  ACK</text>
+<line x1="330.0" y1="308.8" x2="760.0" y2="388.8" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="525.3" y="350.4" width="142.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="596.6" y="358.4" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4  GET / HTTP/1.1, 79 byte</text>
+<line x1="760.0" y1="380.1" x2="330.0" y2="460.1" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#m_94a3b8)"/>
+<rect x="631.7" y="392.1" width="41.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="652.5" y="400.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5  ACK</text>
+<line x1="760.0" y1="390.5" x2="330.0" y2="470.5" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<rect x="410.3" y="432.1" width="166.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="493.4" y="440.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6  HTTP/1.1 200 OK, 1362 byte</text>
+<line x1="330.0" y1="461.5" x2="760.0" y2="541.5" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#m_94a3b8)"/>
+<rect x="416.7" y="473.5" width="41.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="437.5" y="481.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7  ACK</text>
+<line x1="330.0" y1="471.6" x2="760.0" y2="551.6" stroke="#64748b" stroke-width="2" marker-end="url(#m_64748b)"/>
+<rect x="577.9" y="513.2" width="37.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="596.6" y="521.2" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8  FIN</text>
+<line x1="760.0" y1="543.1" x2="330.0" y2="623.1" stroke="#64748b" stroke-width="2" marker-end="url(#m_64748b)"/>
+<rect x="470.7" y="583.1" width="62.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="502.0" y="591.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9  FIN-ACK</text>
+<line x1="330.0" y1="631.1" x2="760.0" y2="711.1" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#m_94a3b8)"/>
+<rect x="435.0" y="647.1" width="48.1" height="16.0" rx="3" fill="#ffffff"/>
+<text x="459.0" y="655.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10  ACK</text>
+<path d="M232.0,138.0 l-8,0 l0,160.9 l8,0" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+<text x="218.0" y="210.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="end" font-weight="bold" dominant-baseline="middle">pha tcp</text>
+<text x="218.0" y="227.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">1 RTT</text>
+<path d="M232.0,299.8 l-8,0 l0,161.7 l8,0" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+<text x="218.0" y="372.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="end" font-weight="bold" dominant-baseline="middle">pha request</text>
+<text x="218.0" y="389.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">1 RTT</text>
+<path d="M232.0,462.6 l-8,0 l0,160.5 l8,0" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+<text x="218.0" y="534.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="end" font-weight="bold" dominant-baseline="middle">đóng kết nối</text>
+<text x="218.0" y="551.9" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">1 RTT</text>
+<text x="790.0" y="376.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">kernel ACK ngay (quickack),</text>
+<text x="790.0" y="392.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">nginx ghi response sau 0.17 ms</text>
+<text x="790.0" y="545.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">nginx đọc EOF rồi đóng</text>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" role="img" aria-label="Cây FileData và file clean_file_1">
+<title>Cây FileData và file clean_file_1</title>
+<rect x="0.5" y="0.5" width="979" height="559" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="490.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cây FileData và file clean_file_1</text>
+<text x="490.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Save() đi DFS: vào thư mục ghi PUSH, gặp file ghi FILE, ra khỏi thư mục ghi POP. Mỗi tên chỉ ghi một lần</text>
+<text x="60.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Cây trong RAM</text>
+<text x="430.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Nội dung clean_file_1, từng dòng</text>
+<path d="M40.0,156.0 L940.0,156.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,188.0 L940.0,188.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,220.0 L940.0,220.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,252.0 L940.0,252.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,284.0 L940.0,284.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,316.0 L940.0,316.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,348.0 L940.0,348.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,380.0 L940.0,380.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,412.0 L940.0,412.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,444.0 L940.0,444.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<path d="M40.0,476.0 L940.0,476.0" fill="none" stroke="#f1f5f9" stroke-width="1" stroke-linecap="round"/>
+<rect x="60.0" y="128.0" width="47.9" height="24.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="84.0" y="140.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">gốc</text>
+<path d="M72.0,152.0 L72.0,172.0 L94.0,172.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="94.0" y="160.0" width="92.4" height="24.0" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="140.2" y="172.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">1234-ABCD</text>
+<path d="M106.0,184.0 L106.0,204.0 L128.0,204.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="128.0" y="192.0" width="45.5" height="24.0" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="150.7" y="204.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">etc</text>
+<path d="M140.0,216.0 L140.0,236.0 L162.0,236.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="162.0" y="224.0" width="116.5" height="24.0" rx="6" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="173.0" y="236.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">hosts</text>
+<text x="222.1" y="236.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">2b2b2b</text>
+<path d="M140.0,216.0 L140.0,268.0 L162.0,268.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="162.0" y="256.0" width="124.3" height="24.0" rx="6" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="173.0" y="268.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">passwd</text>
+<text x="230.0" y="268.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">3c3c3c</text>
+<path d="M106.0,184.0 L106.0,332.0 L128.0,332.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="128.0" y="320.0" width="45.5" height="24.0" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="150.7" y="332.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">tmp</text>
+<path d="M140.0,344.0 L140.0,364.0 L162.0,364.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="162.0" y="352.0" width="132.1" height="24.0" rx="6" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="173.0" y="364.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">evil.sh</text>
+<text x="237.8" y="364.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">5e5e5e</text>
+<text x="430.0" y="140.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="start" font-weight="700" dominant-baseline="middle">PUSH ␣</text>
+<text x="498.6" y="140.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" font-style="italic" dominant-baseline="middle">tên của gốc là chuỗi rỗng, nên dòng đầu là PUSH và một dấu cách</text>
+<text x="430.0" y="172.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="start" font-weight="700" dominant-baseline="middle">PUSH 1234-ABCD</text>
+<text x="430.0" y="204.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="start" font-weight="700" dominant-baseline="middle">PUSH etc</text>
+<text x="430.0" y="236.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">FILE hosts 2b2b2b</text>
+<text x="430.0" y="268.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">FILE passwd 3c3c3c</text>
+<text x="430.0" y="300.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">POP</text>
+<text x="473.3" y="300.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" font-style="italic" dominant-baseline="middle">ra khỏi etc</text>
+<text x="430.0" y="332.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="start" font-weight="700" dominant-baseline="middle">PUSH tmp</text>
+<text x="430.0" y="364.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">FILE evil.sh 5e5e5e</text>
+<text x="430.0" y="396.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">POP</text>
+<text x="473.3" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" font-style="italic" dominant-baseline="middle">ra khỏi tmp</text>
+<text x="430.0" y="428.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">POP</text>
+<text x="473.3" y="428.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" font-style="italic" dominant-baseline="middle">ra khỏi 1234-ABCD</text>
+<text x="430.0" y="460.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">POP</text>
+<text x="473.3" y="460.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" font-style="italic" dominant-baseline="middle">ra khỏi gốc, dòng cuối</text>
+<circle cx="216.2" cy="520" r="5" fill="#93c5fd"/>
+<text x="231.2" y="520.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">thư mục, ghi PUSH khi vào và POP khi ra</text>
+<circle cx="523.8" cy="520" r="5" fill="#6ee7b7"/>
+<text x="538.8" y="520.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">file, ghi FILE tên và hash</text>
+<circle cx="731.3" cy="520" r="5" fill="#cbd5e1"/>
+<text x="746.3" y="520.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">gốc</text>
+</svg>

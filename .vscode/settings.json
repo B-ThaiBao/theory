@@ -1,0 +1,6 @@
+{
+    "cmake.sourceDirectory": "${workspaceFolder}/network/foundation/mstack-cpp",
+    "markdown.styles": [
+        ".vscode/markdown-preview.css"
+    ]
+}

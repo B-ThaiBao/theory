@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" role="img" aria-label="Tìm 3 gợi ý cho tiền tố w">
+<title>Tìm 3 gợi ý cho tiền tố w</title>
+<rect x="0.5" y="0.5" width="1079" height="639" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="540.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Tìm 3 gợi ý cho tiền tố w</text>
+<text x="540.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Mỗi node ghi điểm cao nhất của cây con (max). Luôn mở node có max cao nhất, bỏ nhánh có max thấp hơn ứng viên thứ 3</text>
+<path d="M540.0,151.0 C540.0,175.0 135.0,175.0 135.0,199.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M540.0,151.0 C540.0,175.0 392.0,175.0 392.0,199.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M540.0,151.0 C540.0,175.0 652.0,175.0 652.0,199.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M540.0,151.0 C540.0,175.0 915.0,175.0 915.0,199.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M135.0,257.0 C135.0,289.5 75.0,289.5 75.0,322.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M135.0,257.0 C135.0,289.5 195.0,289.5 195.0,322.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M392.0,257.0 C392.0,282.5 330.0,282.5 330.0,308.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M392.0,257.0 C392.0,289.5 455.0,289.5 455.0,322.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M652.0,257.0 C652.0,282.5 590.0,282.5 590.0,308.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M652.0,257.0 C652.0,289.5 715.0,289.5 715.0,322.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M915.0,257.0 C915.0,289.5 850.0,289.5 850.0,322.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M915.0,257.0 C915.0,289.5 980.0,289.5 980.0,322.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M330.0,384.0 C330.0,415.0 330.0,415.0 330.0,446.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M590.0,384.0 C590.0,415.0 590.0,415.0 590.0,446.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="478.0" y="93.0" width="124.0" height="58.0" rx="8" fill="#dbeafe" stroke="#b45309" stroke-width="2.5"/>
+<text x="540.0" y="113.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">w</text>
+<text x="540.0" y="131.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">max 99</text>
+<circle cx="478.0" cy="93.0" r="11" fill="#b45309"/>
+<text x="478.0" y="94.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<rect x="73.0" y="199.0" width="124.0" height="58.0" rx="8" fill="#dbeafe" stroke="#b45309" stroke-width="2.5"/>
+<text x="135.0" y="219.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">wal</text>
+<text x="135.0" y="237.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">max 99</text>
+<circle cx="73.0" cy="199.0" r="11" fill="#b45309"/>
+<text x="73.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" dominant-baseline="middle">2</text>
+<rect x="330.0" y="199.0" width="124.0" height="58.0" rx="8" fill="#dbeafe" stroke="#b45309" stroke-width="2.5"/>
+<text x="392.0" y="219.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">wor</text>
+<text x="392.0" y="237.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">max 97</text>
+<circle cx="330.0" cy="199.0" r="11" fill="#b45309"/>
+<text x="330.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" dominant-baseline="middle">3</text>
+<rect x="590.0" y="199.0" width="124.0" height="58.0" rx="8" fill="#dbeafe" stroke="#b45309" stroke-width="2.5"/>
+<text x="652.0" y="219.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">we</text>
+<text x="652.0" y="237.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">max 95</text>
+<circle cx="590.0" cy="199.0" r="11" fill="#b45309"/>
+<text x="590.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" dominant-baseline="middle">5</text>
+<rect x="853.0" y="199.0" width="124.0" height="58.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="915.0" y="219.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#94a3b8" text-anchor="middle" font-weight="700" dominant-baseline="middle">wi</text>
+<text x="915.0" y="237.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="400" dominant-baseline="middle">max 85</text>
+<rect x="268.0" y="308.0" width="124.0" height="76.0" rx="8" fill="#dbeafe" stroke="#b45309" stroke-width="2.5"/>
+<text x="330.0" y="328.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">word</text>
+<text x="330.0" y="346.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">max 97</text>
+<text x="330.0" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">query 60</text>
+<circle cx="268.0" cy="308.0" r="11" fill="#b45309"/>
+<text x="268.0" y="309.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" dominant-baseline="middle">4</text>
+<rect x="528.0" y="308.0" width="124.0" height="76.0" rx="8" fill="#d1fae5" stroke="#b45309" stroke-width="2.5"/>
+<text x="590.0" y="328.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">weather</text>
+<text x="590.0" y="346.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">max 95</text>
+<text x="590.0" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">query 95</text>
+<circle cx="528.0" cy="308.0" r="11" fill="#b45309"/>
+<text x="528.0" y="309.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" dominant-baseline="middle">6</text>
+<rect x="19.0" y="322.0" width="112.0" height="48.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="75.0" y="337.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">walmart</text>
+<text x="75.0" y="355.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">điểm 99</text>
+<rect x="139.0" y="322.0" width="112.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="195.0" y="337.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">walgreens</text>
+<text x="195.0" y="355.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">điểm 72</text>
+<rect x="399.0" y="322.0" width="112.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="455.0" y="337.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">world cup</text>
+<text x="455.0" y="355.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">điểm 55</text>
+<rect x="659.0" y="322.0" width="112.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="715.0" y="337.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">wells fargo</text>
+<text x="715.0" y="355.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">điểm 80</text>
+<rect x="794.0" y="322.0" width="112.0" height="48.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="850.0" y="337.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#94a3b8" text-anchor="middle" font-weight="700" dominant-baseline="middle">wikipedia</text>
+<text x="850.0" y="355.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="400" dominant-baseline="middle">điểm 85</text>
+<rect x="924.0" y="322.0" width="112.0" height="48.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="980.0" y="337.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#94a3b8" text-anchor="middle" font-weight="700" dominant-baseline="middle">windows 11</text>
+<text x="980.0" y="355.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="400" dominant-baseline="middle">điểm 50</text>
+<rect x="274.0" y="446.0" width="112.0" height="48.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="330.0" y="461.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">wordle</text>
+<text x="330.0" y="479.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">điểm 97</text>
+<rect x="534.0" y="446.0" width="112.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="590.0" y="461.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">weather radar</text>
+<text x="590.0" y="479.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">điểm 70</text>
+<text x="915.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" font-style="italic" dominant-baseline="middle">85 thấp hơn 95, nên cây con này</text>
+<text x="915.0" y="428.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" font-style="italic" dominant-baseline="middle">không bao giờ được đọc</text>
+<text x="540.0" y="545.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Kết quả sau 6 lần đọc node: walmart 99, wordle 97, weather 95</text>
+<circle cx="204.7" cy="600" r="5" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="219.7" y="600.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">node đã đọc, số là thứ tự mở</text>
+<circle cx="438.5" cy="600" r="5" fill="#6ee7b7"/>
+<text x="453.5" y="600.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">query trong top 3</text>
+<circle cx="602.2" cy="600" r="5" fill="#cbd5e1"/>
+<text x="617.2" y="600.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">query bị loại</text>
+<rect x="728.9" y="594" width="26" height="12" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="762.9" y="600.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">cây con không đọc</text>
+</svg>

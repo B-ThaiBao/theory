@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-label="nginx đọc một dòng field từng byte">
+<defs><marker id="m_be123c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="m_b45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m_059669" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><title>nginx đọc một dòng field từng byte</title></defs>
+<rect x="0.5" y="0.5" width="999" height="679" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">nginx đọc một dòng field từng byte</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Các trạng thái của ngx_http_parse_header_line trong nginx 1.30.9. Đỏ: trả 400 ngay. Cam: dòng bị bỏ hoặc giữ sai. Số trong ngoặc là ca của lab ở mục 3.2 và</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3.3.</text>
+<rect x="50.0" y="114.0" width="470.0" height="58.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="66.0" y="134.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">sw_start</text>
+<text x="66.0" y="155.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">byte đầu tiên của dòng</text>
+<rect x="590.0" y="130.0" width="370.0" height="26.0" rx="6" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="600.0" y="143.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">SP hoặc HTAB ở đầu dòng (obs-fold): 400 (7a, 7b)</text>
+<path d="M520.0,143.0 C550.0,143.0 560.0,143.0 590.0,143.0" fill="none" stroke="#be123c" stroke-width="1.8" marker-end="url(#m_be123c)"/>
+<line x1="285.0" y1="172.0" x2="285.0" y2="212.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="293.0" y="184.0" width="91.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="297.0" y="192.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">chữ cái, chữ số, -</text>
+<rect x="50.0" y="212.0" width="470.0" height="58.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="66.0" y="232.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">sw_name</text>
+<text x="66.0" y="253.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">đổi từng byte sang chữ thường và cộng vào hash</text>
+<rect x="590.0" y="212.0" width="370.0" height="26.0" rx="6" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="600.0" y="225.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">byte từ 0x20 trở xuống, như SP trước dấu hai chấm: 400 (5a)</text>
+<path d="M520.0,241.0 C550.0,241.0 560.0,225.0 590.0,225.0" fill="none" stroke="#be123c" stroke-width="1.8" marker-end="url(#m_be123c)"/>
+<rect x="590.0" y="244.0" width="370.0" height="26.0" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="600.0" y="257.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="start" font-weight="normal" dominant-baseline="middle">_, @ hay byte UTF-8: bật cờ invalid_header, dòng bị bỏ (4a, 5b, 5d)</text>
+<path d="M520.0,241.0 C550.0,241.0 560.0,257.0 590.0,257.0" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#m_b45309)"/>
+<line x1="285.0" y1="270.0" x2="285.0" y2="310.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="293.0" y="282.0" width="15.2" height="16.0" rx="3" fill="#ffffff"/>
+<text x="297.0" y="290.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">:</text>
+<rect x="50.0" y="310.0" width="470.0" height="58.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="66.0" y="330.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">sw_space_before_value</text>
+<text x="66.0" y="351.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bỏ qua SP</text>
+<rect x="590.0" y="326.0" width="370.0" height="26.0" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="600.0" y="339.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTAB không được bỏ qua, thành byte đầu của giá trị (3b)</text>
+<path d="M520.0,339.0 C550.0,339.0 560.0,339.0 590.0,339.0" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#m_b45309)"/>
+<line x1="285.0" y1="368.0" x2="285.0" y2="408.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="293.0" y="380.0" width="76.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="297.0" y="388.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">byte khác SP</text>
+<rect x="50.0" y="408.0" width="470.0" height="58.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="66.0" y="428.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">sw_value</text>
+<text x="66.0" y="449.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">SP sang sw_space_after_value, gặp byte khác SP thì quay lại (3a)</text>
+<rect x="590.0" y="408.0" width="370.0" height="26.0" rx="6" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="600.0" y="421.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">NUL: 400 (6a)</text>
+<path d="M520.0,437.0 C550.0,437.0 560.0,421.0 590.0,421.0" fill="none" stroke="#be123c" stroke-width="1.8" marker-end="url(#m_be123c)"/>
+<rect x="590.0" y="440.0" width="370.0" height="26.0" rx="6" fill="#dcfce7" stroke="#047857" stroke-width="1.5"/>
+<text x="600.0" y="453.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#059669" text-anchor="start" font-weight="normal" dominant-baseline="middle">LF đứng riêng: xong dòng (6d)</text>
+<path d="M520.0,437.0 C550.0,437.0 560.0,453.0 590.0,453.0" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#m_059669)"/>
+<line x1="285.0" y1="466.0" x2="285.0" y2="506.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="293.0" y="478.0" width="23.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="297.0" y="486.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">CR</text>
+<rect x="50.0" y="506.0" width="470.0" height="58.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="66.0" y="526.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">sw_almost_done</text>
+<text x="66.0" y="547.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bỏ qua CR thừa (6c)</text>
+<rect x="590.0" y="522.0" width="370.0" height="26.0" rx="6" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="600.0" y="535.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">byte khác CR và LF, tức CR đứng riêng: 400 (6b)</text>
+<path d="M520.0,535.0 C550.0,535.0 560.0,535.0 590.0,535.0" fill="none" stroke="#be123c" stroke-width="1.8" marker-end="url(#m_be123c)"/>
+<line x1="285.0" y1="564.0" x2="285.0" y2="604.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="293.0" y="576.0" width="20.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="297.0" y="584.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">LF</text>
+<rect x="50.0" y="604.0" width="470.0" height="46.0" rx="8" fill="#dcfce7" stroke="#047857" stroke-width="1.5"/>
+<text x="285.0" y="627.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Xong một dòng: tên và giá trị vào danh sách field của request</text>
+</svg>

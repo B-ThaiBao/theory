@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="712" viewBox="0 0 1000 712" role="img" aria-label="Bốn segment mất trong cùng một RTT">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Bốn segment mất trong cùng một RTT</title></defs>
+<rect x="0.5" y="0.5" width="999" height="711" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Bốn segment mất trong cùng một RTT</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lab ở mục 2: segment 80, 90, 100, 110 bị bỏ. Trục dọc là số thứ tự segment, trục ngang là ms từ lúc gửi SYN</text>
+<text x="110.0" y="96.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Có SACK: tải xong sau 149 ms</text>
+<line x1="110.0" y1="322.0" x2="950.0" y2="322.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="322.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">0</text>
+<line x1="110.0" y1="269.5" x2="950.0" y2="269.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="269.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">50</text>
+<line x1="110.0" y1="217.0" x2="950.0" y2="217.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="217.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">100</text>
+<line x1="110.0" y1="164.5" x2="950.0" y2="164.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="164.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">150</text>
+<line x1="110.0" y1="112.0" x2="950.0" y2="112.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">200</text>
+<line x1="110.0" y1="322.0" x2="110.0" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="110.0" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<line x1="203.3" y1="322.0" x2="203.3" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="203.3" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">20</text>
+<line x1="296.7" y1="322.0" x2="296.7" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="296.7" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">40</text>
+<line x1="390.0" y1="322.0" x2="390.0" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="390.0" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">60</text>
+<line x1="483.3" y1="322.0" x2="483.3" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="483.3" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">80</text>
+<line x1="576.7" y1="322.0" x2="576.7" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="576.7" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">100</text>
+<line x1="670.0" y1="322.0" x2="670.0" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="670.0" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">120</text>
+<line x1="763.3" y1="322.0" x2="763.3" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="763.3" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">140</text>
+<line x1="856.7" y1="322.0" x2="856.7" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="856.7" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">160</text>
+<line x1="950.0" y1="322.0" x2="950.0" y2="327.0" stroke="#64748b" stroke-width="1"/>
+<text x="950.0" y="340.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">180</text>
+<line x1="110.0" y1="322.0" x2="950.0" y2="322.0" stroke="#334155" stroke-width="1.2"/>
+<path d="M110.0,322.0 H203.9 V322.0 H299.6 V320.9 H299.8 V319.9 H299.8 V318.9 H299.8 V317.8 H299.9 V316.8 H299.9 V315.7 H299.9 V314.6 H299.9 V313.6 H299.9 V312.6 H299.9 V311.5 H393.8 V310.4 H394.0 V309.4 H394.0 V308.4 H394.0 V307.3 H394.0 V306.2 H394.1 V305.2 H394.1 V303.1 H394.1 V301.0 H394.1 V298.9 H394.1 V296.8 H394.2 V290.5 H488.4 V289.4 H488.4 V269.5 H488.7 V268.4 H488.7 V248.5 H582.4 V247.4 H582.4 V244.3 H582.6 V243.2 H582.7 V242.2 H582.7 V239.1 H676.0 V228.6 H676.1 V218.1 H676.3 V207.6 H676.3 V136.2 H676.4 V133.0 H676.5 V131.9 H676.5 V130.9 H676.6 V129.8 H676.6 V128.8 H676.7 V127.8 H676.7 V126.7 H676.8 V125.7 H676.8 V124.6 H677.0 V123.6 H677.0 V122.5 H677.1 V121.4 H677.2 V120.4 H677.2 V116.2 H677.2 V115.2 H677.2 V114.1 H677.2 V112.0 H950.0" fill="none" stroke="#047857" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="205.9" cy="320.9" r="1.8" fill="#0369a1"/>
+<circle cx="205.9" cy="319.9" r="1.8" fill="#0369a1"/>
+<circle cx="206.0" cy="318.9" r="1.8" fill="#0369a1"/>
+<circle cx="206.0" cy="317.8" r="1.8" fill="#0369a1"/>
+<circle cx="206.0" cy="316.8" r="1.8" fill="#0369a1"/>
+<circle cx="206.0" cy="315.7" r="1.8" fill="#0369a1"/>
+<circle cx="206.4" cy="314.6" r="1.8" fill="#0369a1"/>
+<circle cx="206.4" cy="313.6" r="1.8" fill="#0369a1"/>
+<circle cx="206.4" cy="312.6" r="1.8" fill="#0369a1"/>
+<circle cx="206.4" cy="311.5" r="1.8" fill="#0369a1"/>
+<circle cx="299.6" cy="310.4" r="1.8" fill="#0369a1"/>
+<circle cx="299.8" cy="309.4" r="1.8" fill="#0369a1"/>
+<circle cx="299.9" cy="308.4" r="1.8" fill="#0369a1"/>
+<circle cx="299.9" cy="307.3" r="1.8" fill="#0369a1"/>
+<circle cx="299.9" cy="306.2" r="1.8" fill="#0369a1"/>
+<circle cx="299.9" cy="305.2" r="1.8" fill="#0369a1"/>
+<circle cx="300.0" cy="304.1" r="1.8" fill="#0369a1"/>
+<circle cx="300.0" cy="303.1" r="1.8" fill="#0369a1"/>
+<circle cx="300.1" cy="302.1" r="1.8" fill="#0369a1"/>
+<circle cx="300.1" cy="301.0" r="1.8" fill="#0369a1"/>
+<circle cx="300.1" cy="299.9" r="1.8" fill="#0369a1"/>
+<circle cx="300.2" cy="298.9" r="1.8" fill="#0369a1"/>
+<circle cx="300.2" cy="297.9" r="1.8" fill="#0369a1"/>
+<circle cx="300.2" cy="296.8" r="1.8" fill="#0369a1"/>
+<circle cx="300.2" cy="295.8" r="1.8" fill="#0369a1"/>
+<circle cx="300.2" cy="294.7" r="1.8" fill="#0369a1"/>
+<circle cx="300.3" cy="293.6" r="1.8" fill="#0369a1"/>
+<circle cx="300.3" cy="292.6" r="1.8" fill="#0369a1"/>
+<circle cx="300.3" cy="291.6" r="1.8" fill="#0369a1"/>
+<circle cx="300.3" cy="290.5" r="1.8" fill="#0369a1"/>
+<circle cx="393.8" cy="289.4" r="1.8" fill="#0369a1"/>
+<circle cx="393.8" cy="288.4" r="1.8" fill="#0369a1"/>
+<circle cx="394.0" cy="287.4" r="1.8" fill="#0369a1"/>
+<circle cx="394.1" cy="286.3" r="1.8" fill="#0369a1"/>
+<circle cx="394.1" cy="285.2" r="1.8" fill="#0369a1"/>
+<circle cx="394.1" cy="284.2" r="1.8" fill="#0369a1"/>
+<circle cx="394.1" cy="283.1" r="1.8" fill="#0369a1"/>
+<circle cx="394.2" cy="282.1" r="1.8" fill="#0369a1"/>
+<circle cx="394.2" cy="281.1" r="1.8" fill="#0369a1"/>
+<circle cx="394.2" cy="280.0" r="1.8" fill="#0369a1"/>
+<circle cx="394.2" cy="278.9" r="1.8" fill="#0369a1"/>
+<circle cx="394.2" cy="277.9" r="1.8" fill="#0369a1"/>
+<circle cx="394.3" cy="276.9" r="1.8" fill="#0369a1"/>
+<circle cx="394.4" cy="275.8" r="1.8" fill="#0369a1"/>
+<circle cx="394.4" cy="274.8" r="1.8" fill="#0369a1"/>
+<circle cx="394.4" cy="273.7" r="1.8" fill="#0369a1"/>
+<circle cx="394.4" cy="272.6" r="1.8" fill="#0369a1"/>
+<circle cx="394.5" cy="271.6" r="1.8" fill="#0369a1"/>
+<circle cx="394.5" cy="270.6" r="1.8" fill="#0369a1"/>
+<circle cx="394.5" cy="269.5" r="1.8" fill="#0369a1"/>
+<circle cx="394.5" cy="268.4" r="1.8" fill="#0369a1"/>
+<circle cx="394.5" cy="267.4" r="1.8" fill="#0369a1"/>
+<circle cx="394.5" cy="266.4" r="1.8" fill="#0369a1"/>
+<circle cx="394.6" cy="265.3" r="1.8" fill="#0369a1"/>
+<circle cx="394.6" cy="264.2" r="1.8" fill="#0369a1"/>
+<circle cx="394.6" cy="263.2" r="1.8" fill="#0369a1"/>
+<circle cx="394.6" cy="262.1" r="1.8" fill="#0369a1"/>
+<circle cx="394.6" cy="261.1" r="1.8" fill="#0369a1"/>
+<circle cx="394.7" cy="260.1" r="1.8" fill="#0369a1"/>
+<circle cx="394.8" cy="259.0" r="1.8" fill="#0369a1"/>
+<circle cx="394.8" cy="257.9" r="1.8" fill="#0369a1"/>
+<circle cx="394.8" cy="256.9" r="1.8" fill="#0369a1"/>
+<circle cx="394.8" cy="255.8" r="1.8" fill="#0369a1"/>
+<circle cx="394.9" cy="254.8" r="1.8" fill="#0369a1"/>
+<circle cx="394.9" cy="253.8" r="1.8" fill="#0369a1"/>
+<circle cx="394.9" cy="252.7" r="1.8" fill="#0369a1"/>
+<circle cx="395.0" cy="251.7" r="1.8" fill="#0369a1"/>
+<circle cx="395.0" cy="250.6" r="1.8" fill="#0369a1"/>
+<circle cx="395.0" cy="249.6" r="1.8" fill="#0369a1"/>
+<circle cx="395.1" cy="248.5" r="1.8" fill="#0369a1"/>
+<circle cx="488.4" cy="247.4" r="1.8" fill="#0369a1"/>
+<circle cx="488.4" cy="246.4" r="1.8" fill="#0369a1"/>
+<circle cx="488.4" cy="245.3" r="1.8" fill="#0369a1"/>
+<circle cx="488.4" cy="244.3" r="1.8" fill="#0369a1"/>
+<circle cx="488.7" cy="243.2" r="1.8" fill="#0369a1"/>
+<circle cx="488.7" cy="242.2" r="1.8" fill="#0369a1"/>
+<circle cx="488.7" cy="241.2" r="1.8" fill="#0369a1"/>
+<circle cx="488.7" cy="240.1" r="1.8" fill="#0369a1"/>
+<circle cx="488.7" cy="239.1" r="1.8" fill="#0369a1"/>
+<circle cx="488.9" cy="238.0" r="1.8" fill="#0369a1"/>
+<circle cx="488.9" cy="236.9" r="1.8" fill="#0369a1"/>
+<circle cx="488.9" cy="235.9" r="1.8" fill="#0369a1"/>
+<circle cx="488.9" cy="234.8" r="1.8" fill="#0369a1"/>
+<circle cx="488.9" cy="233.8" r="1.8" fill="#0369a1"/>
+<circle cx="489.0" cy="232.8" r="1.8" fill="#0369a1"/>
+<circle cx="489.0" cy="231.7" r="1.8" fill="#0369a1"/>
+<circle cx="489.0" cy="230.7" r="1.8" fill="#0369a1"/>
+<circle cx="489.0" cy="229.6" r="1.8" fill="#0369a1"/>
+<circle cx="489.0" cy="228.6" r="1.8" fill="#0369a1"/>
+<circle cx="489.1" cy="227.5" r="1.8" fill="#0369a1"/>
+<circle cx="489.2" cy="226.4" r="1.8" fill="#0369a1"/>
+<circle cx="489.2" cy="225.4" r="1.8" fill="#0369a1"/>
+<circle cx="489.2" cy="224.3" r="1.8" fill="#0369a1"/>
+<circle cx="489.2" cy="223.3" r="1.8" fill="#0369a1"/>
+<circle cx="489.2" cy="222.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.3" cy="221.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.3" cy="220.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.3" cy="219.1" r="1.8" fill="#0369a1"/>
+<circle cx="489.3" cy="218.1" r="1.8" fill="#0369a1"/>
+<circle cx="489.3" cy="217.0" r="1.8" fill="#0369a1"/>
+<circle cx="489.3" cy="215.9" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="214.9" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="213.8" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="212.8" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="211.8" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="210.7" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="209.7" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="208.6" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="207.6" r="1.8" fill="#0369a1"/>
+<circle cx="489.4" cy="206.5" r="1.8" fill="#0369a1"/>
+<circle cx="489.5" cy="205.4" r="1.8" fill="#0369a1"/>
+<circle cx="489.5" cy="204.4" r="1.8" fill="#0369a1"/>
+<circle cx="489.5" cy="203.3" r="1.8" fill="#0369a1"/>
+<circle cx="489.5" cy="202.3" r="1.8" fill="#0369a1"/>
+<circle cx="489.5" cy="201.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.5" cy="200.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.5" cy="199.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.6" cy="198.1" r="1.8" fill="#0369a1"/>
+<circle cx="489.6" cy="197.1" r="1.8" fill="#0369a1"/>
+<circle cx="489.6" cy="196.0" r="1.8" fill="#0369a1"/>
+<circle cx="489.6" cy="194.9" r="1.8" fill="#0369a1"/>
+<circle cx="489.6" cy="193.9" r="1.8" fill="#0369a1"/>
+<circle cx="489.7" cy="192.8" r="1.8" fill="#0369a1"/>
+<circle cx="489.7" cy="191.8" r="1.8" fill="#0369a1"/>
+<circle cx="489.7" cy="190.8" r="1.8" fill="#0369a1"/>
+<circle cx="489.7" cy="189.7" r="1.8" fill="#0369a1"/>
+<circle cx="489.7" cy="188.7" r="1.8" fill="#0369a1"/>
+<circle cx="489.7" cy="187.6" r="1.8" fill="#0369a1"/>
+<circle cx="489.7" cy="186.6" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="185.5" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="184.4" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="183.4" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="182.3" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="181.3" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="180.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="179.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="178.2" r="1.8" fill="#0369a1"/>
+<circle cx="489.8" cy="177.1" r="1.8" fill="#0369a1"/>
+<circle cx="489.9" cy="176.1" r="1.8" fill="#0369a1"/>
+<circle cx="489.9" cy="175.0" r="1.8" fill="#0369a1"/>
+<circle cx="489.9" cy="173.9" r="1.8" fill="#0369a1"/>
+<circle cx="489.9" cy="172.9" r="1.8" fill="#0369a1"/>
+<circle cx="489.9" cy="171.8" r="1.8" fill="#0369a1"/>
+<circle cx="490.0" cy="170.8" r="1.8" fill="#0369a1"/>
+<circle cx="490.0" cy="169.8" r="1.8" fill="#0369a1"/>
+<circle cx="490.0" cy="168.7" r="1.8" fill="#0369a1"/>
+<circle cx="490.0" cy="167.7" r="1.8" fill="#0369a1"/>
+<circle cx="490.0" cy="166.6" r="1.8" fill="#0369a1"/>
+<circle cx="490.0" cy="165.6" r="1.8" fill="#0369a1"/>
+<circle cx="490.0" cy="164.5" r="1.8" fill="#0369a1"/>
+<circle cx="582.4" cy="163.4" r="1.8" fill="#0369a1"/>
+<circle cx="582.4" cy="162.4" r="1.8" fill="#0369a1"/>
+<circle cx="582.4" cy="161.3" r="1.8" fill="#0369a1"/>
+<circle cx="582.4" cy="160.3" r="1.8" fill="#0369a1"/>
+<circle cx="582.6" cy="159.2" r="1.8" fill="#0369a1"/>
+<circle cx="582.6" cy="158.2" r="1.8" fill="#0369a1"/>
+<circle cx="582.6" cy="157.2" r="1.8" fill="#0369a1"/>
+<circle cx="582.6" cy="156.1" r="1.8" fill="#0369a1"/>
+<circle cx="582.6" cy="155.1" r="1.8" fill="#0369a1"/>
+<circle cx="582.7" cy="154.0" r="1.8" fill="#0369a1"/>
+<circle cx="582.7" cy="152.9" r="1.8" fill="#0369a1"/>
+<circle cx="582.7" cy="151.9" r="1.8" fill="#0369a1"/>
+<circle cx="582.7" cy="150.8" r="1.8" fill="#0369a1"/>
+<circle cx="582.8" cy="149.8" r="1.8" fill="#0369a1"/>
+<circle cx="582.8" cy="148.8" r="1.8" fill="#0369a1"/>
+<circle cx="582.8" cy="147.7" r="1.8" fill="#0369a1"/>
+<circle cx="582.8" cy="146.7" r="1.8" fill="#0369a1"/>
+<circle cx="582.8" cy="145.6" r="1.8" fill="#0369a1"/>
+<circle cx="582.8" cy="144.6" r="1.8" fill="#0369a1"/>
+<circle cx="582.9" cy="143.5" r="1.8" fill="#0369a1"/>
+<circle cx="582.9" cy="142.4" r="1.8" fill="#0369a1"/>
+<circle cx="583.1" cy="141.4" r="1.8" fill="#0369a1"/>
+<circle cx="583.1" cy="140.3" r="1.8" fill="#0369a1"/>
+<circle cx="583.1" cy="139.3" r="1.8" fill="#0369a1"/>
+<circle cx="583.1" cy="138.2" r="1.8" fill="#0369a1"/>
+<circle cx="583.1" cy="137.2" r="1.8" fill="#0369a1"/>
+<circle cx="583.2" cy="136.2" r="1.8" fill="#0369a1"/>
+<circle cx="583.3" cy="135.1" r="1.8" fill="#0369a1"/>
+<circle cx="583.3" cy="134.1" r="1.8" fill="#0369a1"/>
+<circle cx="583.3" cy="133.0" r="1.8" fill="#0369a1"/>
+<circle cx="583.3" cy="131.9" r="1.8" fill="#0369a1"/>
+<circle cx="583.3" cy="130.9" r="1.8" fill="#0369a1"/>
+<circle cx="583.4" cy="129.8" r="1.8" fill="#0369a1"/>
+<circle cx="583.4" cy="128.8" r="1.8" fill="#0369a1"/>
+<circle cx="583.4" cy="127.8" r="1.8" fill="#0369a1"/>
+<circle cx="583.5" cy="126.7" r="1.8" fill="#0369a1"/>
+<circle cx="583.5" cy="125.7" r="1.8" fill="#0369a1"/>
+<circle cx="583.5" cy="124.6" r="1.8" fill="#0369a1"/>
+<circle cx="583.5" cy="123.6" r="1.8" fill="#0369a1"/>
+<circle cx="583.5" cy="122.5" r="1.8" fill="#0369a1"/>
+<circle cx="583.6" cy="121.4" r="1.8" fill="#0369a1"/>
+<circle cx="583.6" cy="120.4" r="1.8" fill="#0369a1"/>
+<circle cx="583.6" cy="119.3" r="1.8" fill="#0369a1"/>
+<circle cx="583.7" cy="118.3" r="1.8" fill="#0369a1"/>
+<circle cx="583.8" cy="117.2" r="1.8" fill="#0369a1"/>
+<circle cx="583.8" cy="116.2" r="1.8" fill="#0369a1"/>
+<circle cx="583.8" cy="115.2" r="1.8" fill="#0369a1"/>
+<circle cx="583.8" cy="114.1" r="1.8" fill="#0369a1"/>
+<circle cx="583.8" cy="113.1" r="1.8" fill="#0369a1"/>
+<circle cx="583.9" cy="112.0" r="1.8" fill="#0369a1"/>
+<circle cx="582.7" cy="238.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="582.7" cy="227.5" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="582.9" cy="217.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="583.3" cy="206.5" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="596.7" y="268.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#ea580c" text-anchor="start" font-weight="600" dominant-baseline="middle">cả 4 gửi lại cùng lúc, 20 ms sau bản gốc</text>
+<text x="110.0" y="386.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Tắt SACK: mỗi RTT chỉ lấp được một lỗ, tải xong sau 188 ms</text>
+<line x1="110.0" y1="612.0" x2="950.0" y2="612.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="612.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">0</text>
+<line x1="110.0" y1="559.5" x2="950.0" y2="559.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="559.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">50</text>
+<line x1="110.0" y1="507.0" x2="950.0" y2="507.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="507.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">100</text>
+<line x1="110.0" y1="454.5" x2="950.0" y2="454.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="454.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">150</text>
+<line x1="110.0" y1="402.0" x2="950.0" y2="402.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100.0" y="402.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">200</text>
+<line x1="110.0" y1="612.0" x2="110.0" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="110.0" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<line x1="203.3" y1="612.0" x2="203.3" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="203.3" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">20</text>
+<line x1="296.7" y1="612.0" x2="296.7" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="296.7" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">40</text>
+<line x1="390.0" y1="612.0" x2="390.0" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="390.0" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">60</text>
+<line x1="483.3" y1="612.0" x2="483.3" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="483.3" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">80</text>
+<line x1="576.7" y1="612.0" x2="576.7" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="576.7" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">100</text>
+<line x1="670.0" y1="612.0" x2="670.0" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="670.0" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">120</text>
+<line x1="763.3" y1="612.0" x2="763.3" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="763.3" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">140</text>
+<line x1="856.7" y1="612.0" x2="856.7" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="856.7" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">160</text>
+<line x1="950.0" y1="612.0" x2="950.0" y2="617.0" stroke="#64748b" stroke-width="1"/>
+<text x="950.0" y="630.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">180</text>
+<line x1="110.0" y1="612.0" x2="950.0" y2="612.0" stroke="#334155" stroke-width="1.2"/>
+<path d="M110.0,612.0 H204.2 V612.0 H298.6 V611.0 H298.8 V609.9 H298.8 V608.9 H298.9 V607.8 H298.9 V606.8 H298.9 V605.7 H298.9 V604.6 H298.9 V603.6 H298.9 V602.5 H298.9 V601.5 H392.6 V600.5 H392.8 V599.4 H392.9 V598.4 H392.9 V597.3 H392.9 V596.2 H393.0 V595.2 H393.0 V593.1 H393.1 V592.0 H393.2 V580.5 H486.2 V579.5 H486.2 V578.4 H487.1 V538.5 H579.9 V537.5 H580.1 V536.4 H580.1 V535.4 H580.2 V534.3 H581.0 V533.2 H581.2 V532.2 H581.2 V529.0 H674.3 V518.5 H768.2 V508.1 H862.1 V497.6 H955.7 V405.1 H955.8 V404.1 H955.8 V403.1 H955.8 V402.0 H950.0" fill="none" stroke="#047857" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="205.0" cy="611.0" r="1.8" fill="#0369a1"/>
+<circle cx="205.0" cy="609.9" r="1.8" fill="#0369a1"/>
+<circle cx="205.0" cy="608.9" r="1.8" fill="#0369a1"/>
+<circle cx="205.0" cy="607.8" r="1.8" fill="#0369a1"/>
+<circle cx="205.0" cy="606.8" r="1.8" fill="#0369a1"/>
+<circle cx="205.0" cy="605.7" r="1.8" fill="#0369a1"/>
+<circle cx="205.2" cy="604.6" r="1.8" fill="#0369a1"/>
+<circle cx="205.2" cy="603.6" r="1.8" fill="#0369a1"/>
+<circle cx="205.3" cy="602.5" r="1.8" fill="#0369a1"/>
+<circle cx="205.3" cy="601.5" r="1.8" fill="#0369a1"/>
+<circle cx="298.6" cy="600.5" r="1.8" fill="#0369a1"/>
+<circle cx="298.8" cy="599.4" r="1.8" fill="#0369a1"/>
+<circle cx="298.8" cy="598.4" r="1.8" fill="#0369a1"/>
+<circle cx="298.8" cy="597.3" r="1.8" fill="#0369a1"/>
+<circle cx="298.8" cy="596.2" r="1.8" fill="#0369a1"/>
+<circle cx="298.8" cy="595.2" r="1.8" fill="#0369a1"/>
+<circle cx="298.9" cy="594.1" r="1.8" fill="#0369a1"/>
+<circle cx="298.9" cy="593.1" r="1.8" fill="#0369a1"/>
+<circle cx="299.0" cy="592.0" r="1.8" fill="#0369a1"/>
+<circle cx="299.0" cy="591.0" r="1.8" fill="#0369a1"/>
+<circle cx="299.0" cy="590.0" r="1.8" fill="#0369a1"/>
+<circle cx="299.1" cy="588.9" r="1.8" fill="#0369a1"/>
+<circle cx="299.1" cy="587.9" r="1.8" fill="#0369a1"/>
+<circle cx="299.1" cy="586.8" r="1.8" fill="#0369a1"/>
+<circle cx="299.1" cy="585.8" r="1.8" fill="#0369a1"/>
+<circle cx="299.1" cy="584.7" r="1.8" fill="#0369a1"/>
+<circle cx="299.1" cy="583.6" r="1.8" fill="#0369a1"/>
+<circle cx="299.2" cy="582.6" r="1.8" fill="#0369a1"/>
+<circle cx="299.2" cy="581.5" r="1.8" fill="#0369a1"/>
+<circle cx="299.2" cy="580.5" r="1.8" fill="#0369a1"/>
+<circle cx="392.6" cy="579.5" r="1.8" fill="#0369a1"/>
+<circle cx="392.6" cy="578.4" r="1.8" fill="#0369a1"/>
+<circle cx="392.8" cy="577.4" r="1.8" fill="#0369a1"/>
+<circle cx="392.8" cy="576.3" r="1.8" fill="#0369a1"/>
+<circle cx="392.9" cy="575.2" r="1.8" fill="#0369a1"/>
+<circle cx="392.9" cy="574.2" r="1.8" fill="#0369a1"/>
+<circle cx="392.9" cy="573.1" r="1.8" fill="#0369a1"/>
+<circle cx="393.0" cy="572.1" r="1.8" fill="#0369a1"/>
+<circle cx="393.0" cy="571.0" r="1.8" fill="#0369a1"/>
+<circle cx="393.0" cy="570.0" r="1.8" fill="#0369a1"/>
+<circle cx="393.0" cy="569.0" r="1.8" fill="#0369a1"/>
+<circle cx="393.0" cy="567.9" r="1.8" fill="#0369a1"/>
+<circle cx="393.1" cy="566.9" r="1.8" fill="#0369a1"/>
+<circle cx="393.1" cy="565.8" r="1.8" fill="#0369a1"/>
+<circle cx="393.1" cy="564.8" r="1.8" fill="#0369a1"/>
+<circle cx="393.1" cy="563.7" r="1.8" fill="#0369a1"/>
+<circle cx="393.1" cy="562.6" r="1.8" fill="#0369a1"/>
+<circle cx="393.1" cy="561.6" r="1.8" fill="#0369a1"/>
+<circle cx="393.2" cy="560.5" r="1.8" fill="#0369a1"/>
+<circle cx="393.2" cy="559.5" r="1.8" fill="#0369a1"/>
+<circle cx="393.2" cy="558.5" r="1.8" fill="#0369a1"/>
+<circle cx="393.2" cy="557.4" r="1.8" fill="#0369a1"/>
+<circle cx="393.2" cy="556.4" r="1.8" fill="#0369a1"/>
+<circle cx="393.3" cy="555.3" r="1.8" fill="#0369a1"/>
+<circle cx="393.3" cy="554.2" r="1.8" fill="#0369a1"/>
+<circle cx="393.3" cy="553.2" r="1.8" fill="#0369a1"/>
+<circle cx="393.3" cy="552.1" r="1.8" fill="#0369a1"/>
+<circle cx="393.3" cy="551.1" r="1.8" fill="#0369a1"/>
+<circle cx="393.4" cy="550.0" r="1.8" fill="#0369a1"/>
+<circle cx="393.4" cy="549.0" r="1.8" fill="#0369a1"/>
+<circle cx="393.4" cy="548.0" r="1.8" fill="#0369a1"/>
+<circle cx="393.4" cy="546.9" r="1.8" fill="#0369a1"/>
+<circle cx="393.4" cy="545.9" r="1.8" fill="#0369a1"/>
+<circle cx="393.4" cy="544.8" r="1.8" fill="#0369a1"/>
+<circle cx="393.5" cy="543.8" r="1.8" fill="#0369a1"/>
+<circle cx="393.5" cy="542.7" r="1.8" fill="#0369a1"/>
+<circle cx="393.5" cy="541.6" r="1.8" fill="#0369a1"/>
+<circle cx="393.5" cy="540.6" r="1.8" fill="#0369a1"/>
+<circle cx="393.5" cy="539.5" r="1.8" fill="#0369a1"/>
+<circle cx="393.6" cy="538.5" r="1.8" fill="#0369a1"/>
+<circle cx="486.2" cy="537.5" r="1.8" fill="#0369a1"/>
+<circle cx="486.2" cy="536.4" r="1.8" fill="#0369a1"/>
+<circle cx="486.2" cy="535.4" r="1.8" fill="#0369a1"/>
+<circle cx="486.2" cy="534.3" r="1.8" fill="#0369a1"/>
+<circle cx="487.2" cy="533.2" r="1.8" fill="#0369a1"/>
+<circle cx="487.2" cy="532.2" r="1.8" fill="#0369a1"/>
+<circle cx="487.2" cy="531.1" r="1.8" fill="#0369a1"/>
+<circle cx="487.2" cy="530.1" r="1.8" fill="#0369a1"/>
+<circle cx="487.2" cy="529.0" r="1.8" fill="#0369a1"/>
+<circle cx="487.4" cy="528.0" r="1.8" fill="#0369a1"/>
+<circle cx="487.4" cy="527.0" r="1.8" fill="#0369a1"/>
+<circle cx="487.4" cy="525.9" r="1.8" fill="#0369a1"/>
+<circle cx="487.4" cy="524.9" r="1.8" fill="#0369a1"/>
+<circle cx="487.5" cy="523.8" r="1.8" fill="#0369a1"/>
+<circle cx="487.5" cy="522.8" r="1.8" fill="#0369a1"/>
+<circle cx="487.6" cy="521.7" r="1.8" fill="#0369a1"/>
+<circle cx="487.6" cy="520.6" r="1.8" fill="#0369a1"/>
+<circle cx="487.6" cy="519.6" r="1.8" fill="#0369a1"/>
+<circle cx="487.6" cy="518.5" r="1.8" fill="#0369a1"/>
+<circle cx="487.6" cy="517.5" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="516.5" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="515.4" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="514.4" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="513.3" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="512.2" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="511.2" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="510.1" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="509.1" r="1.8" fill="#0369a1"/>
+<circle cx="487.8" cy="508.1" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="507.0" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="505.9" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="504.9" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="503.9" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="502.8" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="501.8" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="500.7" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="499.6" r="1.8" fill="#0369a1"/>
+<circle cx="487.9" cy="498.6" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="497.6" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="496.5" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="495.4" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="494.4" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="493.4" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="492.3" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="491.2" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="490.2" r="1.8" fill="#0369a1"/>
+<circle cx="488.0" cy="489.1" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="488.1" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="487.1" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="486.0" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="484.9" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="483.9" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="482.9" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="481.8" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="480.8" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="479.7" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="478.6" r="1.8" fill="#0369a1"/>
+<circle cx="488.1" cy="477.6" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="476.6" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="475.5" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="474.4" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="473.4" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="472.4" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="471.3" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="470.2" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="469.2" r="1.8" fill="#0369a1"/>
+<circle cx="488.2" cy="468.1" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="467.1" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="466.1" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="465.0" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="463.9" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="462.9" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="461.9" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="460.8" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="459.8" r="1.8" fill="#0369a1"/>
+<circle cx="488.3" cy="458.7" r="1.8" fill="#0369a1"/>
+<circle cx="579.9" cy="457.6" r="1.8" fill="#0369a1"/>
+<circle cx="579.9" cy="456.6" r="1.8" fill="#0369a1"/>
+<circle cx="580.0" cy="455.6" r="1.8" fill="#0369a1"/>
+<circle cx="580.1" cy="454.5" r="1.8" fill="#0369a1"/>
+<circle cx="580.1" cy="453.4" r="1.8" fill="#0369a1"/>
+<circle cx="580.1" cy="452.4" r="1.8" fill="#0369a1"/>
+<circle cx="580.1" cy="451.4" r="1.8" fill="#0369a1"/>
+<circle cx="580.1" cy="450.3" r="1.8" fill="#0369a1"/>
+<circle cx="580.1" cy="449.2" r="1.8" fill="#0369a1"/>
+<circle cx="580.2" cy="448.2" r="1.8" fill="#0369a1"/>
+<circle cx="580.2" cy="447.1" r="1.8" fill="#0369a1"/>
+<circle cx="580.2" cy="446.1" r="1.8" fill="#0369a1"/>
+<circle cx="581.1" cy="445.1" r="1.8" fill="#0369a1"/>
+<circle cx="581.2" cy="444.0" r="1.8" fill="#0369a1"/>
+<circle cx="581.2" cy="442.9" r="1.8" fill="#0369a1"/>
+<circle cx="581.2" cy="441.9" r="1.8" fill="#0369a1"/>
+<circle cx="581.2" cy="440.9" r="1.8" fill="#0369a1"/>
+<circle cx="581.2" cy="439.8" r="1.8" fill="#0369a1"/>
+<circle cx="581.2" cy="438.8" r="1.8" fill="#0369a1"/>
+<circle cx="581.3" cy="437.7" r="1.8" fill="#0369a1"/>
+<circle cx="581.3" cy="436.6" r="1.8" fill="#0369a1"/>
+<circle cx="581.3" cy="435.6" r="1.8" fill="#0369a1"/>
+<circle cx="581.3" cy="434.6" r="1.8" fill="#0369a1"/>
+<circle cx="581.3" cy="433.5" r="1.8" fill="#0369a1"/>
+<circle cx="581.4" cy="432.4" r="1.8" fill="#0369a1"/>
+<circle cx="581.4" cy="431.4" r="1.8" fill="#0369a1"/>
+<circle cx="581.4" cy="430.4" r="1.8" fill="#0369a1"/>
+<circle cx="674.3" cy="429.3" r="1.8" fill="#0369a1"/>
+<circle cx="674.4" cy="428.2" r="1.8" fill="#0369a1"/>
+<circle cx="674.4" cy="427.2" r="1.8" fill="#0369a1"/>
+<circle cx="674.5" cy="426.1" r="1.8" fill="#0369a1"/>
+<circle cx="674.5" cy="425.1" r="1.8" fill="#0369a1"/>
+<circle cx="674.5" cy="424.1" r="1.8" fill="#0369a1"/>
+<circle cx="674.5" cy="423.0" r="1.8" fill="#0369a1"/>
+<circle cx="674.5" cy="421.9" r="1.8" fill="#0369a1"/>
+<circle cx="674.5" cy="420.9" r="1.8" fill="#0369a1"/>
+<circle cx="674.5" cy="419.9" r="1.8" fill="#0369a1"/>
+<circle cx="674.5" cy="418.8" r="1.8" fill="#0369a1"/>
+<circle cx="674.6" cy="417.8" r="1.8" fill="#0369a1"/>
+<circle cx="768.2" cy="416.7" r="1.8" fill="#0369a1"/>
+<circle cx="768.2" cy="415.6" r="1.8" fill="#0369a1"/>
+<circle cx="768.2" cy="414.6" r="1.8" fill="#0369a1"/>
+<circle cx="768.2" cy="413.6" r="1.8" fill="#0369a1"/>
+<circle cx="768.3" cy="412.5" r="1.8" fill="#0369a1"/>
+<circle cx="768.4" cy="411.4" r="1.8" fill="#0369a1"/>
+<circle cx="768.4" cy="410.4" r="1.8" fill="#0369a1"/>
+<circle cx="768.4" cy="409.4" r="1.8" fill="#0369a1"/>
+<circle cx="768.4" cy="408.3" r="1.8" fill="#0369a1"/>
+<circle cx="768.4" cy="407.2" r="1.8" fill="#0369a1"/>
+<circle cx="768.4" cy="406.2" r="1.8" fill="#0369a1"/>
+<circle cx="768.4" cy="405.1" r="1.8" fill="#0369a1"/>
+<circle cx="862.2" cy="404.1" r="1.8" fill="#0369a1"/>
+<circle cx="862.3" cy="403.1" r="1.8" fill="#0369a1"/>
+<circle cx="862.3" cy="402.0" r="1.8" fill="#0369a1"/>
+<circle cx="581.4" cy="528.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="674.3" cy="517.5" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="768.2" cy="507.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="862.1" cy="496.5" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="581.4" y="512.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="600" dominant-baseline="middle">sau 20 ms</text>
+<text x="674.3" y="501.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="600" dominant-baseline="middle">sau 40 ms</text>
+<text x="768.2" y="491.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="600" dominant-baseline="middle">sau 60 ms</text>
+<text x="862.1" y="480.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="600" dominant-baseline="middle">sau 80 ms</text>
+<text x="530.0" y="652.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ms từ lúc gửi SYN</text>
+<circle cx="204.3" cy="686.0" r="4.5" fill="#0369a1"/>
+<text x="225.3" y="686.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Segment gửi lần đầu</text>
+<circle cx="401.6" cy="686.0" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="422.6" y="686.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Segment gửi lại</text>
+<line x1="552.7" y1="686.0" x2="578.7" y2="686.0" stroke="#047857" stroke-width="2.5"/>
+<text x="586.7" y="686.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">ACK cộng dồn, tính bằng segment</text>
+</svg>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-label="NET_BUFFER_LIST, NET_BUFFER và MDL">
+<defs><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><title>NET_BUFFER_LIST, NET_BUFFER và MDL</title></defs>
+<rect x="0.5" y="0.5" width="999" height="639" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">NET_BUFFER_LIST, NET_BUFFER và MDL</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Một lời gọi NDIS nhận cả chuỗi NBL. Mỗi NBL chở các NET_BUFFER dùng chung OOB. Mỗi NET_BUFFER chỉ ra phần đang dùng trên chuỗi MDL.</text>
+<rect x="30" y="104" width="330" height="74" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="195" y="124.125" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">NET_BUFFER_LIST 1</text>
+<text x="195" y="142.012" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">NetBufferListInfo[]: checksum, LSO, VLAN</text>
+<text x="195" y="158.887" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">FirstNetBuffer, Next</text>
+<rect x="430" y="104" width="330" height="74" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="595" y="124.125" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">NET_BUFFER_LIST 2</text>
+<text x="595" y="142.012" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">packet của một luồng khác</text>
+<text x="595" y="158.887" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">OOB riêng</text>
+<path d="M360,141 L428,141" fill="none" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="394" y="129" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Next</text>
+<path d="M760,141 L810,141" fill="none" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="785" y="129" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Next</text>
+<text x="816" y="141" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">NULL</text>
+<path d="M110,178 L110,228" fill="none" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="118" y="200" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">FirstNetBuffer</text>
+<rect x="30" y="230" width="330" height="96" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="195" y="252.688" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">NET_BUFFER 1</text>
+<text x="195" y="270.575" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">DataOffset = 40</text>
+<text x="195" y="287.45" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">DataLength = 1514</text>
+<text x="195" y="304.325" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">CurrentMdl = MDL a, offset 40</text>
+<rect x="430" y="230" width="330" height="96" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="595" y="261.125" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">NET_BUFFER 2</text>
+<text x="595" y="279.012" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">packet thứ hai trong NBL 1</text>
+<text x="595" y="295.887" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dùng chung OOB với NET_BUFFER 1</text>
+<path d="M360,278 L428,278" fill="none" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="394" y="266" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Next</text>
+<path d="M110,326 L110,378" fill="none" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="118" y="348" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">MdlChain</text>
+<rect x="30" y="380" width="300" height="50" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="180" y="396.562" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">MDL a</text>
+<text x="180" y="414.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">buffer 256 B</text>
+<rect x="430" y="380" width="300" height="50" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="580" y="396.562" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">MDL b</text>
+<text x="580" y="414.45" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">buffer 2048 B</text>
+<path d="M330,405 L428,405" fill="none" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="379" y="393" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Next</text>
+<rect x="30" y="452" width="46.875" height="34" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="76.875" y="452" width="253.125" height="34" rx="2" fill="#ddd6fe" stroke="#c4b5fd" stroke-width="1"/>
+<text x="203.438" y="469" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="normal" dominant-baseline="middle">216 B đang dùng</text>
+<rect x="430" y="452" width="190.137" height="34" rx="2" fill="#ddd6fe" stroke="#c4b5fd" stroke-width="1"/>
+<rect x="620.137" y="452" width="109.863" height="34" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="525.068" y="469" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1298 B đang dùng</text>
+<text x="675.068" y="469" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ngoài packet</text>
+<path d="M30,498 L30,504 L76.875,504 L76.875,498" fill="none" stroke="#334155" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="520" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">unused data space: DataOffset = 40 B</text>
+<path d="M76.875,444 L76.875,438 L620.137,438 L620.137,444" fill="none" stroke="#ea580c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="520" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">used data space: DataLength = 216 + 1298 = 1514 B</text>
+<rect x="242.44" y="597" width="18" height="18" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="268.44" y="606" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">NET_BUFFER_LIST</text>
+<rect x="411.226" y="597" width="18" height="18" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="437.226" y="606" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">NET_BUFFER</text>
+<rect x="546.243" y="597" width="18" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="572.243" y="606" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">MDL</text>
+<rect x="626.712" y="597" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="652.712" y="606" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Byte của packet</text>
+</svg>

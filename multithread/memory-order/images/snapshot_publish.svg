@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Công bố snapshot bằng một con trỏ atomic">
+<title>Công bố snapshot bằng một con trỏ atomic</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="head_064e3b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#064e3b"/></marker><marker id="head_78350f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#78350f"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="559" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Công bố snapshot bằng một con trỏ atomic</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Load() dựng bảng hash một lần mỗi job, rồi store release con trỏ. Mọi worker load acquire con trỏ đó và tra bảng mà không lấy khóa.</text>
+<rect x="40" y="88" width="420" height="340" rx="14" fill="#f8fafc" stroke="#a5b4fc" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="250.0" y="108" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Load(), một lần mỗi job</text>
+<rect x="60" y="126" width="380" height="48" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250" y="150" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Dựng HashMap mới từ SQLite</text>
+<path d="M250,174 V196" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="60" y="198" width="380" height="48" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250" y="222" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">_hasSha1.store(..., relaxed)</text>
+<path d="M250,246 V268" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="60" y="270" width="380" height="48" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250" y="294" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Cất bảng vào _retired (dưới mutex)</text>
+<path d="M250,318 V340" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="60" y="342" width="380" height="48" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="250" y="366" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">_active.store(raw, release)</text>
+<rect x="540" y="88" width="420" height="340" rx="14" fill="#f8fafc" stroke="#6ee7b7" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="750.0" y="108" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Worker, mỗi file một lần</text>
+<rect x="560" y="126" width="380" height="48" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="750" y="150" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">_active.load(acquire)</text>
+<rect x="560" y="198" width="380" height="48" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="750" y="222" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Null: danh sách rỗng, trả về ngay</text>
+<rect x="560" y="270" width="380" height="48" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="750" y="294" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Khác null: tra bảng, không khóa nào</text>
+<rect x="560" y="342" width="380" height="48" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="750" y="366" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">NeedsSha1(): đọc _hasSha1 bằng relaxed</text>
+<path d="M750,174 V196" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_064e3b)"/>
+<path d="M750,246 V268" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_064e3b)"/>
+<path d="M750,318 V340" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_064e3b)"/>
+<path d="M440,366 C500,366 500,150 558,150" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<text x="492" y="258" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="end" font-weight="700" dominant-baseline="middle">synchronizes-with</text>
+<rect x="40" y="448" width="920" height="56" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500" y="468" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">_retired giữ mọi bảng đã thay tới khi process thoát.</text>
+<text x="500" y="488" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Một worker có thể còn đang tra bảng cũ, và không có cách rẻ để biết lúc nó rời đi.</text>
+<rect x="171.3" y="523" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="205.3" y="532" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Store release</text>
+<rect x="337.5" y="523" width="22" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="371.5" y="532" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Load acquire</text>
+<rect x="496.3" y="523" width="22" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="530.3" y="532" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Việc thường</text>
+<path d="M647.7,532 H673.7" fill="none" stroke="#78350f" stroke-width="2"/>
+<text x="681.7" y="532" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Quan hệ đồng bộ</text>
+</svg>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-label="Theo dõi page dirty bằng page fault">
+<title>Theo dõi page dirty bằng page fault</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="headm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="headr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="589" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Theo dõi page dirty bằng page fault</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Một page của mapping MAP_SHARED trên ext4, theo source Linux v6.8</text>
+<rect x="40.0" y="200.0" width="160.0" height="76.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="120.0" y="220.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Chưa có PTE</text>
+<text x="120.0" y="241.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle">folio có thể đã</text>
+<text x="120.0" y="260.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle">nằm trong cache</text>
+<rect x="330.0" y="200.0" width="200.0" height="76.0" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="430.0" y="220.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">PTE chỉ đọc</text>
+<text x="430.0" y="241.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle">folio sạch</text>
+<text x="430.0" y="260.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">đọc tiếp: không fault</text>
+<rect x="760.0" y="200.0" width="200.0" height="76.0" rx="8" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="860.0" y="220.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">PTE ghi được</text>
+<text x="860.0" y="241.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" dominant-baseline="middle">folio dirty</text>
+<text x="860.0" y="260.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">ghi tiếp: không fault</text>
+<line x1="202.0" y1="238.0" x2="326.0" y2="238.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="265.0" y="224.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">fault đọc</text>
+<text x="265.0" y="254.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">do_read_fault()</text>
+<line x1="532.0" y1="238.0" x2="756.0" y2="238.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="645.0" y="224.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">fault ghi</text>
+<text x="645.0" y="254.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">do_wp_page()</text>
+<text x="645.0" y="272.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">→ do_page_mkwrite()</text>
+<path d="M120,198 V140 H860 V196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="490.0" y="126.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan>fault ghi vào page chưa có PTE: </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">do_shared_fault()</tspan><tspan> → </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">.page_mkwrite</tspan></text>
+<path d="M860,278 V330 H430 V282" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="645.0" y="346.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan>writeback: </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">folio_clear_dirty_for_io()</tspan><tspan> → </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">folio_mkclean()</tspan></text>
+<text x="645.0" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">xóa bit ghi và bit dirty của mọi PTE trỏ vào folio</text>
+<rect x="40.0" y="404.0" width="440.0" height="120.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="58.0" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">.page_mkwrite</tspan><tspan> của ext4 là </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">ext4_page_mkwrite()</tspan></text>
+<text x="58.0" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>• cập nhật mtime bằng </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">file_update_time()</tspan></text>
+<text x="58.0" y="474.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle">• giữ chỗ block cho page chưa có block (cấp phát trễ)</text>
+<text x="58.0" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle">• chờ nếu page đang được ghi xuống đĩa</text>
+<rect x="520.0" y="404.0" width="440.0" height="120.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="538.0" y="426.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">fault_dirty_shared_page()</tspan><tspan>: cuối hai đường fault ghi</tspan></text>
+<text x="538.0" y="452.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>• đánh dấu folio dirty bằng </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">folio_mark_dirty()</tspan></text>
+<text x="538.0" y="474.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>• gọi </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">balance_dirty_pages_ratelimited()</tspan></text>
+<text x="549.0" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle">hàm này bắt process ngủ khi số page dirty vượt ngưỡng dirty</text>
+<rect x="206.6" y="550.0" width="20.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="234.6" y="558.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">chưa có PTE</text>
+<rect x="339.8" y="550.0" width="20.0" height="16.0" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="367.8" y="558.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">PTE chỉ đọc, folio sạch</text>
+<rect x="559.4" y="550.0" width="20.0" height="16.0" rx="4" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="587.4" y="558.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">PTE ghi được, folio dirty</text>
+</svg>

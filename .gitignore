@@ -1,0 +1,7 @@
+# Drafts and agent working files (progress, review reports) stay local
+.drafts/
+
+# Python and OS leftovers
+__pycache__/
+*.pyc
+.DS_Store

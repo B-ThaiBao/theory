@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+</defs>
+<rect x="1" y="1" width="998" height="598" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="500.0" y="38.0" font-size="21" fill="#0f172a" font-weight="bold" text-anchor="middle">Kẻ ở giữa và khóa tạm</text>
+<text x="500.0" y="62.0" font-size="13" fill="#64748b" font-weight="normal" text-anchor="middle">Không có chữ ký, Mallory chung một bí mật với mỗi bên. Chữ ký trên A ‖ B làm Alice phát hiện</text>
+<rect x="85" y="84" width="170" height="32" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="170.0" y="104.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Alice (client)</text>
+<line x1="170" y1="116" x2="170" y2="548" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="415" y="84" width="170" height="32" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="500.0" y="104.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Mallory</text>
+<line x1="500" y1="116" x2="500" y2="548" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="745" y="84" width="170" height="32" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="830.0" y="104.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Bob (server)</text>
+<line x1="830" y1="116" x2="830" y2="548" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="40.0" y="142.0" font-size="15" fill="#0f172a" font-weight="bold" text-anchor="start">A. Không có chữ ký</text>
+<line x1="170.0" y1="172.0" x2="498.0" y2="172.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<text x="335.0" y="164.0" font-size="13" fill="#0f172a" font-weight="normal" text-anchor="middle">A = X25519(a, 9)</text>
+<line x1="500.0" y1="172.0" x2="828.0" y2="172.0" stroke="#dc2626" stroke-width="2" marker-end="url(#a-red)"/>
+<text x="665.0" y="164.0" font-size="13" fill="#b91c1c" font-weight="bold" text-anchor="middle">M1, thay cho A</text>
+<line x1="830.0" y1="208.0" x2="502.0" y2="208.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<text x="665.0" y="200.0" font-size="13" fill="#0f172a" font-weight="normal" text-anchor="middle">B = X25519(b, 9)</text>
+<line x1="500.0" y1="208.0" x2="172.0" y2="208.0" stroke="#dc2626" stroke-width="2" marker-end="url(#a-red)"/>
+<text x="335.0" y="200.0" font-size="13" fill="#b91c1c" font-weight="bold" text-anchor="middle">M2, thay cho B</text>
+<rect x="40" y="228" width="260" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="170.0" y="252.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Z_A = X25519(a, M2)</text>
+<rect x="360" y="224" width="280" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="500.0" y="243.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">X25519(m2, A) = Z_A</text>
+<text x="500.0" y="263.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">X25519(m1, B) = Z_B</text>
+<rect x="700" y="228" width="260" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="830.0" y="252.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Z_B = X25519(b, M1)</text>
+<text x="40.0" y="320.0" font-size="15" fill="#0f172a" font-weight="bold" text-anchor="start">B. Bob ký A ‖ B bằng khóa dài hạn, Alice biết khóa công khai của Bob</text>
+<line x1="170.0" y1="352.0" x2="498.0" y2="352.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<text x="335.0" y="344.0" font-size="13" fill="#0f172a" font-weight="normal" text-anchor="middle">A</text>
+<line x1="500.0" y1="352.0" x2="828.0" y2="352.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<text x="665.0" y="344.0" font-size="13" fill="#0f172a" font-weight="normal" text-anchor="middle">A</text>
+<line x1="830.0" y1="392.0" x2="502.0" y2="392.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<text x="665.0" y="384.0" font-size="13" fill="#0f172a" font-weight="normal" text-anchor="middle">B, sig = Sign(sk_Bob, A ‖ B)</text>
+<line x1="500.0" y1="432.0" x2="172.0" y2="432.0" stroke="#dc2626" stroke-width="2" marker-end="url(#a-red)"/>
+<text x="335.0" y="424.0" font-size="13" fill="#b91c1c" font-weight="bold" text-anchor="middle">M2 và sig của Bob</text>
+<rect x="40" y="452" width="330" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="205.0" y="474.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Verify(pk_Bob, A ‖ M2, sig): sai,</text>
+<text x="205.0" y="494.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Alice dừng handshake</text>
+<rect x="420" y="452" width="540" height="56" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="690.0" y="474.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Chữ ký của Bob phủ A ‖ B, không phủ A ‖ M2. Mallory ký</text>
+<text x="690.0" y="494.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">bằng khóa của mình thì cũng sai, vì Alice kiểm bằng pk_Bob</text>
+<rect x="144.0" y="564.0" width="20" height="16" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="172.0" y="577.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">người tham gia</text>
+<rect x="312.0" y="564.0" width="20" height="16" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="340.0" y="577.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">việc của Mallory</text>
+<rect x="496.0" y="564.0" width="20" height="16" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="524.0" y="577.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">bí mật chung</text>
+<rect x="648.0" y="564.0" width="20" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="676.0" y="577.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">bước kiểm của Alice</text>
+</svg>

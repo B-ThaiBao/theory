@@ -1,0 +1,5 @@
+.PHONY: good bad
+good:
+	$(MAKE) -C sub
+bad:
+	make -C sub

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Năm mức lock UNLOCKED, SHARED, RESERVED, PENDING, EXCLUSIVE với POSIX lock của từng mức và các bước chuyển">
+<title>Năm mức lock và các bước chuyển</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_7f1d1d" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7f1d1d"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Năm mức lock và các bước chuyển</text>
+<text x="500" y="60" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">P, R, S: pending byte, reserved byte và vùng shared 510 byte ở offset 1 GiB của file database (mục 3)</text>
+<rect x="26" y="190" width="132" height="96" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="92" y="228.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">UNLOCKED</text>
+<text x="92" y="247.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">không giữ lock</text>
+<rect x="230" y="190" width="132" height="96" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="296" y="228.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#14532d" text-anchor="middle" font-weight="700" dominant-baseline="middle">SHARED</text>
+<text x="296" y="247.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#14532d" text-anchor="middle" font-weight="400" dominant-baseline="middle">đọc S</text>
+<rect x="434" y="190" width="132" height="96" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="219" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">RESERVED</text>
+<text x="500" y="238" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="400" dominant-baseline="middle">đọc S</text>
+<text x="500" y="257" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="400" dominant-baseline="middle">ghi R</text>
+<rect x="638" y="190" width="132" height="96" rx="10" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="704" y="219" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7c2d12" text-anchor="middle" font-weight="700" dominant-baseline="middle">PENDING</text>
+<text x="704" y="238" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7c2d12" text-anchor="middle" font-weight="400" dominant-baseline="middle">đọc S</text>
+<text x="704" y="257" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7c2d12" text-anchor="middle" font-weight="400" dominant-baseline="middle">ghi P, R</text>
+<rect x="842" y="190" width="132" height="96" rx="10" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="908" y="228.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7f1d1d" text-anchor="middle" font-weight="700" dominant-baseline="middle">EXCLUSIVE</text>
+<text x="908" y="247.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7f1d1d" text-anchor="middle" font-weight="400" dominant-baseline="middle">ghi P, R, S</text>
+<path d="M161,252 L227,252" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="194" y="214" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">đọc</text>
+<text x="194" y="231" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">lần đầu</text>
+<path d="M365,252 L431,252" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="398" y="214" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">ghi</text>
+<text x="398" y="231" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">lần đầu</text>
+<path d="M569,252 L635,252" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="602" y="214" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">commit</text>
+<text x="602" y="231" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">hay spill</text>
+<path d="M773,252 L839,252" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="806" y="214" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">reader cũ</text>
+<text x="806" y="231" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">đã xong</text>
+<path d="M296,187 C296,108 908,108 908,187" fill="none" stroke="#7f1d1d" stroke-width="2" marker-end="url(#head_7f1d1d)"/>
+<text x="500" y="108" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7f1d1d" text-anchor="middle" font-weight="400" dominant-baseline="middle">rollback hot journal: SHARED lên thẳng EXCLUSIVE, chỉ ghi S, không qua RESERVED và PENDING</text>
+<path d="M500,289 L500,332" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M704,289 L704,332" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M908,289 L908,332" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M908,332 L316,332" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M316,332 L316,289" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#head_334155)"/>
+<text x="602" y="350" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">cuối commit, ROLLBACK hay lỗi: hạ về SHARED trước</text>
+<path d="M276,289 L276,384" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M276,384 L92,384" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M92,384 L92,289" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#head_334155)"/>
+<text x="184" y="401" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">hết transaction: về UNLOCKED</text>
+<rect x="120" y="438" width="22" height="16" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="150" y="446" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">không lock</text>
+<rect x="270" y="438" width="22" height="16" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="300" y="446" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">chỉ đọc</text>
+<rect x="400" y="438" width="22" height="16" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="430" y="446" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">sắp ghi</text>
+<rect x="530" y="438" width="22" height="16" rx="4" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="560" y="446" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">chặn reader mới</text>
+<rect x="700" y="438" width="22" height="16" rx="4" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="730" y="446" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">ghi file database</text>
+<path d="M300,476 L334,476" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="342" y="476" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">nâng mức (unixLock)</text>
+<path d="M540,476 L574,476" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#head_334155)"/>
+<text x="582" y="476" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">hạ mức (posixUnlock)</text>
+</svg>

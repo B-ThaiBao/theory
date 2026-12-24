@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Tiến độ nén support package">
+<title>Tiến độ nén support package</title>
+<defs>
+<marker id="head_zip" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#064e3b"/></marker><marker id="head_dtk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#312e81"/></marker><marker id="head_pipe" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#78350f"/></marker><marker id="head_kill" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Tiến độ nén support package</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7-Zip ghi tiến độ và lỗi vào cùng một pipe. DTK cắt output theo \r rồi đưa từng đoạn cho callback.</text>
+<rect x="40" y="90" width="250" height="300" rx="14" fill="#f8fafc" stroke="#6ee7b7" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="165" y="112" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">7z.exe (process con)</text>
+<rect x="60" y="140" width="210" height="70" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="165" y="163" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">stdout</text>
+<text x="165" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tiến độ, nhờ -bsp1</text>
+<rect x="60" y="250" width="210" height="70" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="165" y="273" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">stderr</text>
+<text x="165" y="297" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dòng ERROR, WARNING</text>
+<rect x="360" y="196" width="280" height="40" rx="20" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500" y="216" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">Một pipe ẩn danh</text>
+<path d="M270,175 H315 V210 H358" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_zip)"/>
+<path d="M270,285 H315 V222 H358" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_zip)"/>
+<text x="500" y="262" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Byte trong pipe</text>
+<text x="500" y="284" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">  5% + a.log\r     \r 12% + b.log\r</text>
+<text x="500" y="304" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ERROR: ... not enough space\r\n</text>
+<text x="500" y="330" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7-Zip ghi đè dòng tiến độ bằng \r, không xuống dòng</text>
+<rect x="700" y="90" width="260" height="300" rx="14" fill="#f8fafc" stroke="#a5b4fc" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="830" y="112" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">DTK (process cha)</text>
+<rect x="720" y="132" width="220" height="74" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="830" y="154" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">ExecuteCommand()</text>
+<text x="830" y="176" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ReadFile() tới EOF</text>
+<text x="830" y="194" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cắt theo \r</text>
+<rect x="720" y="246" width="220" height="126" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="830" y="268" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">CaptureZipOutput()</text>
+<text x="830" y="294" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có (\d+)%: thanh tiến độ 0-70%</text>
+<text x="830" y="316" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có ERROR: giữ làm lý do lỗi</text>
+<text x="830" y="338" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">người dùng hủy: trả true</text>
+<path d="M640,216 H680 V169 H718" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_pipe)"/>
+<path d="M830,206 V244" fill="none" stroke="#312e81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_dtk)"/>
+<text x="840" y="225" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">từng đoạn</text>
+<path d="M830,372 V420 H165 V392" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#head_kill)"/>
+<text x="500" y="408" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">callback trả true: TerminateProcess(), nhờ DTK giữ handle của 7z.exe</text>
+<rect x="250" y="453" width="22" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="282" y="462" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Process 7-Zip</text>
+<rect x="406" y="453" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="438" y="462" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">DTK</text>
+<rect x="482" y="453" width="22" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="514" y="462" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Pipe</text>
+<path d="M566,462 H592" fill="none" stroke="#9f1239" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="602" y="462" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Hủy giữa chừng</text>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Path MTU Discovery">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><title>Path MTU Discovery</title></defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Path MTU Discovery</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lab ở mục 6.1: c gửi ping có cờ DF tới s, chặng r tới s chỉ có MTU 1400</text>
+<rect x="90.0" y="88.0" width="160.0" height="50.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="170.0" y="104.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">c</text>
+<text x="170.0" y="123.1" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10.0.1.2</text>
+<line x1="170.0" y1="138.0" x2="170.0" y2="470.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="420.0" y="88.0" width="160.0" height="50.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500.0" y="104.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600" dominant-baseline="middle">r</text>
+<text x="500.0" y="123.1" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">router</text>
+<line x1="500.0" y1="138.0" x2="500.0" y2="470.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="750.0" y="88.0" width="160.0" height="50.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="830.0" y="104.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">s</text>
+<text x="830.0" y="123.1" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10.0.2.2</text>
+<line x1="830.0" y1="138.0" x2="830.0" y2="470.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="335.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">MTU 1500</text>
+<text x="665.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" dominant-baseline="middle">MTU 1400</text>
+<line x1="250.0" y1="113.0" x2="420.0" y2="113.0" stroke="#94a3b8" stroke-width="2"/>
+<line x1="580.0" y1="113.0" x2="750.0" y2="113.0" stroke="#fda4af" stroke-width="3"/>
+<path d="M170.0,172.0 L494.0,172.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m_ink)"/>
+<text x="335.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ping 1500 B, DF</text>
+<path d="M507,165 L521,179 M507,179 L521,165" stroke="#9f1239" stroke-width="3" stroke-linecap="round"/>
+<text x="530.0" y="172.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="start" font-weight="normal" dominant-baseline="middle">1500 B không vừa link 1400: bỏ</text>
+<path d="M500.0,222.0 L176.0,222.0" fill="none" stroke="#9f1239" stroke-width="2" stroke-linejoin="round" marker-end="url(#m_rose)"/>
+<text x="335.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#9f1239" text-anchor="middle" font-weight="bold" dominant-baseline="middle">ICMP 3/4 Frag needed, mtu = 1400</text>
+<rect x="25.0" y="252.0" width="290.0" height="52.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="170.0" y="269.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">Route cache của c</text>
+<text x="170.0" y="286.8" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10.0.2.2: mtu 1400, hết hạn sau 600 s</text>
+<rect x="25.0" y="318.0" width="290.0" height="52.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="170.0" y="335.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">ping 1500 B tiếp theo</text>
+<text x="170.0" y="352.8" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">EMSGSIZE ngay trong kernel, không gửi</text>
+<path d="M170.0,402.0 L824.0,402.0" fill="none" stroke="#047857" stroke-width="2" stroke-linejoin="round" marker-end="url(#m_green)"/>
+<text x="665.0" y="390.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#047857" text-anchor="middle" font-weight="bold" dominant-baseline="middle">ping 1400 B, DF: đi tới s</text>
+<path d="M830.0,440.0 L176.0,440.0" fill="none" stroke="#047857" stroke-width="2" stroke-linejoin="round" marker-end="url(#m_green)"/>
+<text x="665.0" y="428.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#047857" text-anchor="middle" font-weight="normal" dominant-baseline="middle">echo reply</text>
+<path d="M123.7,492.0 L141.7,492.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m_ink)"/>
+<text x="149.7" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Packet lớn hơn path MTU</text>
+<path d="M339.2,492.0 L357.2,492.0" fill="none" stroke="#9f1239" stroke-width="2" stroke-linejoin="round" marker-end="url(#m_rose)"/>
+<text x="365.2" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">ICMP báo lỗi</text>
+<path d="M472.8,492.0 L490.8,492.0" fill="none" stroke="#047857" stroke-width="2" stroke-linejoin="round" marker-end="url(#m_green)"/>
+<text x="498.8" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Packet vừa path MTU</text>
+<rect x="663.8" y="483.0" width="18.0" height="18.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="689.8" y="492.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Trạng thái trong kernel của c</text>
+</svg>

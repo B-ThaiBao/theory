@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+</defs>
+<rect x="1" y="1" width="998" height="598" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="500.0" y="38.0" font-size="21" fill="#0f172a" font-weight="bold" text-anchor="middle">Tấn công invalid-curve</text>
+<text x="500.0" y="62.0" font-size="13" fill="#64748b" font-weight="normal" text-anchor="middle">Server không kiểm khóa nên tính trên đường cong E' do kẻ tấn công chọn; mỗi vòng lộ d mod r</text>
+<text x="250.0" y="100.0" font-size="17" fill="#0f172a" font-weight="bold" text-anchor="middle">Kẻ tấn công</text>
+<text x="750.0" y="100.0" font-size="17" fill="#0f172a" font-weight="bold" text-anchor="middle">Server, khóa tĩnh d, không kiểm khóa</text>
+<line x1="500" y1="88" x2="500" y2="470" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="60" y="116" width="380" height="66" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="250.0" y="143.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">1. Chọn b' khác b, đếm N' = #E',</text>
+<text x="250.0" y="163.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">lấy một ước nguyên tố nhỏ r của N'</text>
+<rect x="60" y="202" width="380" height="66" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="250.0" y="229.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">2. Lấy điểm P' có bậc r</text>
+<text x="250.0" y="249.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">trên E': y² = x³ + ax + b'</text>
+<rect x="560" y="236" width="380" height="92" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="750.0" y="266.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">3. Tính S = d·P' bằng công thức</text>
+<text x="750.0" y="286.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">không dùng b, nên S nằm trên E'</text>
+<text x="750.0" y="306.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">và S = (d mod r)·P'</text>
+<rect x="60" y="330" width="380" height="66" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="250.0" y="357.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">4. Đoán Z = x(k·P') với k = 1, 2, ...,</text>
+<text x="250.0" y="377.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">gửi Finished dẫn từ Z đoán</text>
+<rect x="560" y="360" width="380" height="50" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="750.0" y="389.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Chấp nhận Finished khi đoán đúng</text>
+<rect x="60" y="416" width="380" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="250.0" y="445.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">5. Đúng ở k: d ≡ ±k (mod r)</text>
+<line x1="440.0" y1="235.0" x2="560.0" y2="270.0" stroke="#dc2626" stroke-width="2" marker-end="url(#a-red)"/>
+<text x="500.0" y="236.0" font-size="13" fill="#b91c1c" font-weight="bold" text-anchor="middle">gửi P'</text>
+<line x1="440.0" y1="363.0" x2="558.0" y2="380.0" stroke="#dc2626" stroke-width="2" marker-end="url(#a-red)"/>
+<line x1="560.0" y1="398.0" x2="442.0" y2="430.0" stroke="#334155" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a-ink)"/>
+<text x="500.0" y="448.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="middle">đúng / sai</text>
+<rect x="120" y="492" width="760" height="66" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="500.0" y="519.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">Lặp với các r khác nhau tới khi tích các r vượt n, ghép bằng CRT,</text>
+<text x="500.0" y="539.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">giữ ứng viên c có c·G = Q. Lab mục 8.2: 13 giá trị r, 260 handshake, n dài 62 bit</text>
+<rect x="320.0" y="570.0" width="20" height="16" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="348.0" y="583.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">kẻ tấn công</text>
+<rect x="464.0" y="570.0" width="20" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="492.0" y="583.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">server</text>
+<rect x="568.0" y="570.0" width="20" height="16" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="596.0" y="583.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">kết quả</text>
+</svg>

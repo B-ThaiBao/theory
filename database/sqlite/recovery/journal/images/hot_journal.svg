@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-label="Kiểm hot journal và rollback">
+<title>Kiểm hot journal và rollback</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="759" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Kiểm hot journal và rollback</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Đầu mỗi transaction đọc ở rollback journal mode, ngay sau khi lấy SHARED lock</text>
+<rect x="290" y="84" width="420" height="48" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500" y="99" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Lấy SHARED lock</text>
+<text x="500" y="117.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">sqlite3PagerSharedLock()</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400"> gọi </tspan><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">hasHotJournal()</tspan></text>
+<rect x="290" y="160" width="420" height="52" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.2"/>
+<text x="500" y="177" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">1. Journal tồn tại, dài hơn 0 byte?</text>
+<text x="500" y="195.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">stat()</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400">: file 0 byte coi như không có</tspan></text>
+<rect x="290" y="238" width="420" height="52" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.2"/>
+<text x="500" y="255" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">2. Không ai giữ RESERVED hay cao hơn?</text>
+<text x="500" y="273.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">fcntl(F_GETLK)</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400"> trên byte RESERVED</tspan></text>
+<rect x="290" y="316" width="420" height="52" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.2"/>
+<text x="500" y="333" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">3. File database lớn hơn 0 page?</text>
+<text x="500" y="351.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">fstat()</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400"> file database</tspan></text>
+<rect x="290" y="394" width="420" height="52" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.2"/>
+<text x="500" y="411" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">4. Byte 0 của journal khác 0?</text>
+<text x="500" y="429.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">đọc 1 byte, không mở được thì coi là có</text>
+<path d="M500,132 L500,159" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<path d="M500,212 L500,237" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="510" y="225" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle" font-style="italic">có</text>
+<path d="M500,290 L500,315" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="510" y="303" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle" font-style="italic">có</text>
+<path d="M500,368 L500,393" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="510" y="381" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle" font-style="italic">có</text>
+<rect x="770" y="160" width="200" height="286" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="870" y="285" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Không hot</text>
+<text x="870" y="304" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">đọc file database</text>
+<text x="870" y="322" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">như bình thường</text>
+<path d="M710,186 L769,186" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="740" y="175" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">không</text>
+<path d="M710,264 L769,264" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="740" y="253" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">không</text>
+<path d="M710,420 L769,420" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="740" y="409" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">không</text>
+<rect x="30" y="304" width="200" height="76" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="130" y="315" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">Xoá journal</text>
+<text x="130" y="333.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">dưới RESERVED lock,</text>
+<text x="130" y="351.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">không playback,</text>
+<text x="130" y="369.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">rồi đọc như thường</text>
+<path d="M290,342 L231,342" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="260" y="331" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">không</text>
+<path d="M500,446 L500,487" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="510" y="467" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle" font-style="italic">có: hot journal</text>
+<rect x="290" y="488" width="420" height="52" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.2"/>
+<text x="500" y="505" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Connection chỉ đọc?</text>
+<text x="500" y="523.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">không được ghi file database</text>
+<rect x="770" y="488" width="200" height="52" rx="10" fill="#ffe4e6" stroke="#fb7185" stroke-width="1.5"/>
+<text x="870" y="505" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">Trả lỗi 776</text>
+<text x="870" y="523.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#9f1239" font-weight="400">SQLITE_READONLY_ROLLBACK</tspan></text>
+<path d="M710,514 L769,514" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="740" y="503" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">có</text>
+<rect x="30" y="596" width="140" height="84" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="100" y="620" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Lấy EXCLUSIVE</text>
+<text x="100" y="638.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">thẳng từ SHARED,</text>
+<text x="100" y="656.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">bỏ qua RESERVED</text>
+<rect x="190" y="596" width="140" height="84" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="260" y="620" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">Sync journal</text>
+<text x="260" y="638.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">mở lại journal</text>
+<text x="260" y="656.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">để ghi, rồi sync</text>
+<path d="M170,638 L189,638" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="350" y="596" width="140" height="84" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="420" y="620" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cắt database</text>
+<text x="420" y="638.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">về số page ghi ở</text>
+<text x="420" y="656.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">header đầu</text>
+<path d="M330,638 L349,638" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="510" y="596" width="140" height="84" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="580" y="620" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Chép record</text>
+<text x="580" y="638.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page p về offset</text>
+<text x="580" y="656.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">(p - 1) · page size</text>
+<path d="M490,638 L509,638" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="670" y="596" width="140" height="84" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="740" y="620" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Sync database</text>
+<text x="740" y="638.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">trước khi bỏ</text>
+<text x="740" y="656.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">journal</text>
+<path d="M650,638 L669,638" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="830" y="596" width="140" height="84" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="900" y="620" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">Kết thúc journal</text>
+<text x="900" y="638.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">DELETE</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" fill="#64748b" font-weight="400">: </tspan><tspan font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#64748b" font-weight="400">unlink()</tspan></text>
+<text x="900" y="656.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">rồi về SHARED</text>
+<path d="M810,638 L829,638" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<path d="M500,540 L500,566 L100,566 L100,595" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="510" y="553" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle" font-style="italic">không</text>
+<text x="500" y="704" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Playback dừng ở record sai checksum hay header có magic bằng 0, và vẫn coi là thành công (mục 4.3)</text>
+<circle cx="321.729" cy="734" r="5.5" fill="#cbd5e1"/>
+<text x="335.729" y="734" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">lock</text>
+<circle cx="394.959" cy="734" r="5.5" fill="#fcd34d"/>
+<text x="408.959" y="734" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">journal</text>
+<circle cx="485.975" cy="734" r="5.5" fill="#93c5fd"/>
+<text x="499.975" y="734" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">file database</text>
+<circle cx="614.939" cy="734" r="5.5" fill="#fb7185"/>
+<text x="628.939" y="734" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">lỗi trả về</text>
+</svg>

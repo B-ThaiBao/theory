@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="600" viewBox="0 0 1040 600" role="img" aria-label="Bảng t và index t_name">
+<title>Bảng t và index t_name</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="head_g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker>
+<marker id="head_a_s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="head_r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="head_t" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="1039" height="599" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="520.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Bảng t và index t_name</text>
+<text x="520.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Mỗi row của bảng có đúng một entry (name, rowid) trong index. Bảng xếp theo rowid, index xếp theo name</text>
+<text x="250" y="100" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#4c1d95" text-anchor="middle" font-weight="700" dominant-baseline="middle">Index t_name</text>
+<text x="250" y="120" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">xếp theo name, rồi rowid</text>
+<text x="760" y="100" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Bảng t</text>
+<text x="760" y="120" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">xếp theo rowid</text>
+<rect x="150" y="136" width="120" height="30" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="210.0" y="151" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">name</text>
+<rect x="270" y="136" width="80" height="30" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="310.0" y="151" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">rowid</text>
+<rect x="150" y="166" width="120" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="210.0" y="181" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0000</text>
+<rect x="270" y="166" width="80" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="310.0" y="181" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">1000</text>
+<rect x="150" y="196" width="120" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="210.0" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0001</text>
+<rect x="270" y="196" width="80" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="310.0" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">679</text>
+<rect x="150" y="226" width="120" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="210.0" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0002</text>
+<rect x="270" y="226" width="80" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="310.0" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">358</text>
+<rect x="150" y="256" width="120" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="210.0" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0003</text>
+<rect x="270" y="256" width="80" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="310.0" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">37</text>
+<text x="250.0" y="298" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">...</text>
+<rect x="150" y="310" width="120" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="210.0" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0999</text>
+<rect x="270" y="310" width="80" height="30" rx="0" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="310.0" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4c1d95" text-anchor="middle" font-weight="400" dominant-baseline="middle">321</text>
+<rect x="620" y="136" width="80" height="30" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="660.0" y="151" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">rowid</text>
+<rect x="700" y="136" width="120" height="30" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="760.0" y="151" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">name</text>
+<rect x="820" y="136" width="80" height="30" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="860.0" y="151" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">v</text>
+<rect x="620" y="166" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="660.0" y="181" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">1</text>
+<rect x="700" y="166" width="120" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="760.0" y="181" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0919</text>
+<rect x="820" y="166" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="860.0" y="181" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">10</text>
+<rect x="620" y="196" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="660.0" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">2</text>
+<rect x="700" y="196" width="120" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="760.0" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0838</text>
+<rect x="820" y="196" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="860.0" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">20</text>
+<rect x="620" y="226" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="660.0" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">3</text>
+<rect x="700" y="226" width="120" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="760.0" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0757</text>
+<rect x="820" y="226" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="860.0" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">30</text>
+<text x="760.0" y="268" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">...</text>
+<rect x="620" y="280" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="660.0" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">37</text>
+<rect x="700" y="280" width="120" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="760.0" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0003</text>
+<rect x="820" y="280" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="860.0" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">370</text>
+<text x="760.0" y="322" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">...</text>
+<rect x="620" y="334" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="660.0" y="349" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">358</text>
+<rect x="700" y="334" width="120" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="760.0" y="349" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0002</text>
+<rect x="820" y="334" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="860.0" y="349" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">3580</text>
+<text x="760.0" y="376" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">...</text>
+<rect x="620" y="388" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="660.0" y="403" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">679</text>
+<rect x="700" y="388" width="120" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="760.0" y="403" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0001</text>
+<rect x="820" y="388" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="860.0" y="403" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">6790</text>
+<text x="760.0" y="430" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">...</text>
+<rect x="620" y="442" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="660.0" y="457" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">1000</text>
+<rect x="700" y="442" width="120" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="760.0" y="457" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">user0000</text>
+<rect x="820" y="442" width="80" height="30" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="860.0" y="457" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="400" dominant-baseline="middle">10000</text>
+<path d="M353,181 C393,181 424,457 614,457" fill="none" stroke="#b45309" stroke-width="1.8" stroke-opacity="0.9" marker-end="url(#head_a)"/>
+<path d="M353,211 C443,211 464,403 614,403" fill="none" stroke="#b45309" stroke-width="1.8" stroke-opacity="0.9" marker-end="url(#head_a)"/>
+<path d="M353,241 C493,241 504,349 614,349" fill="none" stroke="#b45309" stroke-width="1.8" stroke-opacity="0.9" marker-end="url(#head_a)"/>
+<path d="M353,271 C543,271 544,295 614,295" fill="none" stroke="#b45309" stroke-width="1.8" stroke-opacity="0.9" marker-end="url(#head_a)"/>
+<text x="485.0" y="144" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#b45309" text-anchor="middle" font-weight="700" font-style="italic" dominant-baseline="middle">rowid trỏ về row</text>
+<text x="250" y="370" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">Entry chỉ gồm name và rowid</text>
+<text x="250" y="390" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">Không có cột v</text>
+<text x="520.0" y="512" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">Đọc index từ trên xuống là đọc các row theo thứ tự name. Thứ tự đó khác hẳn thứ tự rowid của bảng.</text>
+<text x="520.0" y="534" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">Muốn đọc v của một entry, SQLite lấy rowid trong entry rồi tìm row đó trong bảng.</text>
+<circle cx="277.1" cy="574" r="5" fill="#a78bfa"/>
+<text x="290.0625" y="574" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">entry của index</text>
+<circle cx="432.8" cy="574" r="5" fill="#93c5fd"/>
+<text x="445.84375" y="574" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">row của bảng</text>
+<circle cx="576.1" cy="574" r="5" fill="#b45309"/>
+<text x="589.078125" y="574" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">rowid trong entry trỏ về row</text>
+</svg>

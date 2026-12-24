@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Release và acquire">
+<title>Release và acquire</title>
+<defs>
+<marker id="head_78350f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#78350f"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Release và acquire</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mọi thứ thread A ghi trước lệnh release đều hiện ra với thread B, sau khi lệnh acquire của B đọc được giá trị đó.</text>
+<rect x="80" y="84" width="340" height="46" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="250.0" y="107.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Thread A, bên gửi</text>
+<rect x="580" y="84" width="340" height="46" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="750.0" y="107.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Thread B, bên nhận</text>
+<path d="M250,130 V400" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M750,130 V400" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="90" y="160" width="320" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250" y="178" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">box.id = 7;</text>
+<rect x="90" y="210" width="320" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250" y="228" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">strcpy(box.text, "hello");</text>
+<rect x="90" y="270" width="320" height="40" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="250" y="290" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">ready.store(true, release);</text>
+<path d="M78,160 V246" fill="none" stroke="#312e81" stroke-width="2"/>
+<text x="68" y="203" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#312e81" text-anchor="end" font-weight="normal" dominant-baseline="middle">ghi thường</text>
+<rect x="590" y="270" width="320" height="40" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="750" y="290" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">while (!ready.load(acquire)) {}</text>
+<rect x="590" y="334" width="320" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="750" y="352" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đọc box: 7, "hello"</text>
+<path d="M412,290 H586" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<text x="500" y="276" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">synchronizes-with</text>
+<text x="500" y="306" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">B đọc được true mà A đã ghi</text>
+<text x="500" y="428" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">Với relaxed thì không có mũi tên này. B đọc box là data race, dù trên x86 vẫn thường in đúng.</text>
+<rect x="138.0" y="461" width="22" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="172.0" y="470" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Ghi, đọc biến thường</text>
+<rect x="356.0" y="461" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="390.0" y="470" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Store release</text>
+<rect x="522.2" y="461" width="22" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="556.2" y="470" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Load acquire</text>
+<path d="M681.0,470 H707.0" fill="none" stroke="#78350f" stroke-width="2"/>
+<text x="715.0" y="470" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Quan hệ đồng bộ</text>
+</svg>

@@ -1,0 +1,126 @@
+#! /bin/bash
+#
+
+BOOT_STATUS="$(cd "$(dirname "$0")" 2>/dev/null && pwd)/boot-status.sh"
+BOOT_SPLASH="$(cd "$(dirname "$0")" 2>/dev/null && pwd)/mdd-boot-splash.sh"
+
+"$BOOT_SPLASH" --fb
+
+#echo "disable virtual terminal"
+#/scripts/prod-scripts/dont-vt.sh
+
+# Disable keyboard
+#/scripts/prod-scripts/opd-disable-keyboard.sh
+
+# FD-3773: remove tigervnc-scraping-server & libvncserver1
+apt-get remove -y tigervnc-* || true
+
+# Copy backed-up logs from NTFS data partition (/data/backup/log) to ext4 rw
+# partition (/os/rw), preserving the directory tree. If a destination file
+# already exists, keep both by appending a timestamp suffix to the incoming
+# file instead of overwriting. Old logs are removed from the source afterwards.
+BACKUP_LOG_SRC="/data/backup/log"
+BACKUP_LOG_DST="/os/rw"
+if [ -d "$BACKUP_LOG_SRC" ]; then
+    "$BOOT_STATUS" "Restoring system logs"
+    echo "copying backup logs from ${BACKUP_LOG_SRC} to ${BACKUP_LOG_DST}"
+    BACKUP_LOG_STAMP=$(date -u +%Y_%m_%dT%H_%M_%S)
+    find "$BACKUP_LOG_SRC" -type f | while IFS= read -r src_file; do
+        rel_path="${src_file#"$BACKUP_LOG_SRC"/}"
+        dst_file="${BACKUP_LOG_DST}/${rel_path}"
+        mkdir -p "$(dirname "$dst_file")"
+        if [ -e "$dst_file" ]; then
+            base_name="$(basename "$dst_file")"
+            dst_dir="$(dirname "$dst_file")"
+            if [ "${base_name}" != "${base_name%.*}" ] && [ -n "${base_name%.*}" ]; then
+                # insert timestamp before the extension: name.ext -> name_<stamp>.ext
+                dst_file="${dst_dir}/${base_name%.*}_${BACKUP_LOG_STAMP}.${base_name##*.}"
+            else
+                # no extension: append timestamp at the end
+                dst_file="${dst_file}_${BACKUP_LOG_STAMP}"
+            fi
+            echo "destination exists, saving as ${dst_file}"
+        fi
+        cp -a -f "$src_file" "$dst_file" || true
+    done
+    echo "removing old backup logs from ${BACKUP_LOG_SRC}"
+    rm -rf "${BACKUP_LOG_SRC:?}/"* || true
+else
+    echo "backup log source ${BACKUP_LOG_SRC} not found, skipping copy"
+fi
+
+"$BOOT_STATUS" "Installing MetaDefender Drive updates"
+echo "installing updates deb"
+rm -rf /os/current/pkg/fs/data/updates/ometadefender-mdd-*-Linux.deb || true
+rm -rf /os/updates/pkg/fs/data/updates/ometadefender-mdd-*-Linux.deb || true
+rm -rf /data/updates/ometadefender-mdd-*-Linux.deb || true
+dpkg -s ometadefender-drive
+if [ $? -eq 0 ]; then
+    prevMddVersion=$(dpkg -s ometadefender-drive | awk '$1~/Version/ {printf $2}')
+else
+    prevMddVersion="0.0.0"
+fi
+if [ -z "$prevMddVersion" ]; then
+    prevMddVersion="0.0.0"
+fi
+echo "previous MDD version: ${prevMddVersion}"
+/os/current/prod-scripts/checkMddVersion.sh "$prevMddVersion" 4.3.0
+verCompare=$?
+
+dpkg -i --refuse-downgrade --skip-same-version "$(ls -v /os/current/pkg/fs/data/updates/*.deb | tail -n 1)"
+dpkg -i --refuse-downgrade --skip-same-version "$(ls -v /os/updates/pkg/fs/data/updates/*.deb | tail -n 1)"
+dpkg -i --refuse-downgrade --skip-same-version "$(ls -v /data/updates/*.deb | tail -n 1)"
+#if [ "$verCompare" -lt 2 ]; then
+#    echo "Running GenOTPDatabase prevMddVersion: ${prevMddVersion}, verCompare: ${verCompare}"
+#    /opt/ometadefender-drive/mdd GenOTPDatabase 0
+#fi
+
+if [ -f /etc/xdg/autostart/light-locker.desktop ]; then
+    echo "disable light-locker"
+    pkill light-locker || true
+    mv /etc/xdg/autostart/light-locker.desktop /etc/xdg/autostart/light-locker.desktop.disabled || true
+fi
+
+"$BOOT_STATUS" "Installing hardware drivers"
+echo "install driver"
+/os/prod-scripts/install_driver.sh
+
+"$BOOT_STATUS" "Configuring system identity"
+echo "writing out deployment id"
+/opt/ometadefender-drive/mdklicense > /data/deployment_id.txt
+
+#change hostname
+#/scripts/opd-scripts/hostname.sh
+/scripts/opd-scripts/set-hostname.sh
+
+#change password
+/scripts/opd-scripts/change-password.sh
+
+# Disable sync UTC to RTC
+timedatectl set-ntp false
+#systemctl mask hwclock # already in OPD
+systemctl mask hwclock-always
+
+"$BOOT_STATUS" "Preparing desktop session"
+cd /os/prod-scripts
+echo "@sh /os/prod-scripts/lxde-startup" > /etc/xdg/lxsession/LXDE/autostart
+
+# Window-manager rules for the kiosk, built into the package from scripts/openbox/openbox-kiosk.xml.in.
+# openbox-lxde passes $XDG_CONFIG_HOME/openbox/lxde-rc.xml to Openbox as its config file.
+mkdir -p /root/.config/openbox
+cp /opt/ometadefender-drive/openbox/lxde-rc.xml /root/.config/openbox/lxde-rc.xml
+
+# XSETTINGS lxsession publishes to every GTK window in the session. GTK4 apps (GNOME Settings 46) find
+# icons only through the named theme and hicolor, and LXDE's nuoveXT2 has none of GNOME's symbolic icons,
+# so Settings drew every Wi-Fi and status icon as image-missing (FD-7824); Adwaita ships them. The
+# decoration layout drops minimize/maximize from client-side title bars -- nothing in a kiosk can bring a
+# minimized window back.
+sed -i -e 's|^sNet/IconThemeName=.*|sNet/IconThemeName=Adwaita|' /etc/xdg/lxsession/LXDE/desktop.conf
+grep -q '^sGtk/DecorationLayout=' /etc/xdg/lxsession/LXDE/desktop.conf ||
+    sed -i '/^\[GTK\]/a sGtk/DecorationLayout=menu:close' /etc/xdg/lxsession/LXDE/desktop.conf
+mkdir -p /opt/ometadefender-drive/hash_cache
+if compgen -G "/data/backup/hash_cache/*.db3" > /dev/null; then
+    mv /data/backup/hash_cache/*.db3 /opt/ometadefender-drive/hash_cache/
+else
+    echo "backup hash db source /data/backup/hash_cache/*.db3 not found, skipping move"
+fi

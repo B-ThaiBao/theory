@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" role="img" aria-label="Tìm inode theo số">
+<title>Tìm inode theo số</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="529" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Tìm inode theo số</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Image 1 GiB, block 4 KiB, 8192 inode mỗi group, inode 256 byte. Số lấy từ lab ở mục 3.</text>
+<rect x="30.0" y="96.0" width="100.0" height="76.0" rx="8" fill="#fae8ff" stroke="#f0abfc" stroke-width="1.5"/>
+<text x="80.0" y="134.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#86198f" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 12</text>
+<rect x="150.0" y="96.0" width="196.0" height="76.0" rx="8" fill="#fae8ff" stroke="#f0abfc" stroke-width="1.5"/>
+<text x="248.0" y="125.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">group = 11 / 8192 = 0</text>
+<text x="248.0" y="142.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">index = 11 % 8192 = 11</text>
+<rect x="370.0" y="96.0" width="166.0" height="76.0" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="453.0" y="117.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">descriptor group 0</text>
+<text x="453.0" y="134.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">byte 4096 + 0 × 64</text>
+<text x="453.0" y="151.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bg_inode_table = 145</text>
+<rect x="560.0" y="96.0" width="236.0" height="76.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="678.0" y="117.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 145 + 11 × 256 / 4096</text>
+<text x="678.0" y="134.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">= block 145</text>
+<text x="678.0" y="151.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">offset 11 × 256 % 4096 = 0xb00</text>
+<rect x="820.0" y="96.0" width="150.0" height="76.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="895.0" y="125.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 256 byte</text>
+<text x="895.0" y="142.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">byte 596736</text>
+<path d="M 132.0 134.0 L 146.0 134.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 348.0 134.0 L 366.0 134.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 538.0 134.0 L 556.0 134.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 798.0 134.0 L 816.0 134.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30.0" y="196.0" width="100.0" height="76.0" rx="8" fill="#fae8ff" stroke="#f0abfc" stroke-width="1.5"/>
+<text x="80.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#86198f" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 8200</text>
+<rect x="150.0" y="196.0" width="196.0" height="76.0" rx="8" fill="#fae8ff" stroke="#f0abfc" stroke-width="1.5"/>
+<text x="248.0" y="225.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">group = 8199 / 8192 = 1</text>
+<text x="248.0" y="242.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">index = 8199 % 8192 = 7</text>
+<rect x="370.0" y="196.0" width="166.0" height="76.0" rx="8" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="453.0" y="217.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">descriptor group 1</text>
+<text x="453.0" y="234.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">byte 4096 + 1 × 64</text>
+<text x="453.0" y="251.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">bg_inode_table = 657</text>
+<rect x="560.0" y="196.0" width="236.0" height="76.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="678.0" y="217.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 657 + 7 × 256 / 4096</text>
+<text x="678.0" y="234.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">= block 657</text>
+<text x="678.0" y="251.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">offset 7 × 256 % 4096 = 0x700</text>
+<rect x="820.0" y="196.0" width="150.0" height="76.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="895.0" y="225.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 256 byte</text>
+<text x="895.0" y="242.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">byte 2692864</text>
+<path d="M 132.0 234.0 L 146.0 234.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 348.0 234.0 L 366.0 234.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 538.0 234.0 L 556.0 234.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 798.0 234.0 L 816.0 234.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="248.0" y="288.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">(n − 1) chia và chia lấy dư cho s_inodes_per_group</text>
+<text x="30.0" y="314.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Đầu group 0 trên đĩa (block 0 tới 1168), không theo tỉ lệ</text>
+<rect x="30.0" y="330.0" width="84.0" height="52.0" rx="0" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="72.0" y="347.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">superblock</text>
+<text x="72.0" y="364.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<rect x="114.0" y="330.0" width="56.0" height="52.0" rx="0" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="142.0" y="347.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">GDT</text>
+<text x="142.0" y="364.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+<rect x="170.0" y="330.0" width="116.0" height="52.0" rx="0" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="228.0" y="347.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">GDT dự phòng</text>
+<text x="228.0" y="364.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2-128</text>
+<rect x="286.0" y="330.0" width="104.0" height="52.0" rx="0" fill="#ecfccb" stroke="#bef264" stroke-width="1.5"/>
+<text x="338.0" y="347.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#3f6212" text-anchor="middle" font-weight="700" dominant-baseline="middle">bitmap</text>
+<text x="338.0" y="364.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">129-144</text>
+<rect x="390.0" y="330.0" width="250.0" height="52.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="515.0" y="347.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">bảng inode group 0</text>
+<text x="515.0" y="364.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">145-656</text>
+<rect x="640.0" y="330.0" width="250.0" height="52.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="765.0" y="347.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">bảng inode group 1</text>
+<text x="765.0" y="364.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">657-1168</text>
+<rect x="890.0" y="330.0" width="80.0" height="52.0" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="930.0" y="356.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">…</text>
+<path d="M 404.0 406.0 L 404.0 386.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="398.0" y="420.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#075985" text-anchor="start" font-weight="normal" dominant-baseline="middle">inode 12: block 145, 0xb00</text>
+<path d="M 654.0 406.0 L 654.0 386.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="648.0" y="420.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#075985" text-anchor="start" font-weight="normal" dominant-baseline="middle">inode 8200: block 657, 0x700</text>
+<text x="500.0" y="448.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Với flex_bg, bảng inode của 8 group nằm liền nhau trong group 0: bảng của group 1 bắt đầu</text>
+<text x="500.0" y="468.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ở block 145 + 512 = 657, vì mỗi bảng dài 8192 × 256 / 4096 = 512 block.</text>
+<rect x="256.8" y="492.0" width="18.0" height="16.0" rx="3" fill="#fae8ff" stroke="#f0abfc" stroke-width="1.5"/>
+<text x="280.8" y="500.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">số inode, phép tính</text>
+<rect x="418.4" y="492.0" width="18.0" height="16.0" rx="3" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="442.4" y="500.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">superblock, GDT</text>
+<rect x="563.6" y="492.0" width="18.0" height="16.0" rx="3" fill="#ecfccb" stroke="#bef264" stroke-width="1.5"/>
+<text x="587.6" y="500.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bitmap</text>
+<rect x="651.9" y="492.0" width="18.0" height="16.0" rx="3" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="675.9" y="500.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bảng inode</text>
+</svg>

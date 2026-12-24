@@ -1,0 +1,18 @@
+#! /bin/sh
+#
+
+echo "Starting autostart" >&2
+
+
+# Normally already running from mdd-xstartup; starting it twice is a no-op.
+/os/prod-scripts/mdd-boot-splash.sh &
+/os/prod-scripts/boot-status.sh "Loading MetaDefender Drive"
+
+cd /opt/ometadefender-drive
+# FD-8356: mdd-run starts ./mdd, with the Rust gateway mdd-rs in front of it when the
+# package enables it; a package without mdd-run is started as before.
+if [ -x ./mdd-run ]; then
+    ./mdd-run
+else
+    ./mdd
+fi

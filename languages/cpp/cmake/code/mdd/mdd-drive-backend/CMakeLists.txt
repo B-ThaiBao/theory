@@ -1,0 +1,184 @@
+set(MDD_BACKEND_SOURCES
+    ${CMAKE_CURRENT_LIST_DIR}/main.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/MddCoreApi/mdd.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/MddCoreApi/EngineStatusNotify.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/media.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/volume.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/CmdLineTools.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/ScreenOrientationHandler.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/MediaManager.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/Engine.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/TxtReport.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/PdfReport.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/PostActionReport.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/ReportFiles.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/IgnitionConfig.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/MediaManager.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/PowerSource.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/database/ReportInstance.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/DiskMonitor.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/database/database.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/settings.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/FSM/FSM.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/session.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/ScanFileProcess.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/MdCoreFuncs.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/WhitelistImport.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/Upgrade.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/IntegrityCheck.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/Trie.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/ScannedResult.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/FileDownloader.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/MultiFileDownloader.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/DlOpswatEngineDownloader.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/EngineDownloadProgress.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/TransferMeter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/UpdateDownloadProgress.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/bios_scanner/bios_info.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/bios_scanner/IBiosScanner.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/bios_scanner/IBiosDump.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/FSM/transfer_file_observer.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/FSM/DriveFSM.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/VaultDeputy/vault_deputy.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/vault/VaultServerProfile.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/vault/VaultStatusMonitor.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/RestorationFiles/restoration_files.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/RestorationFiles/restoration_process.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/utils/worker/Worker.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/TransferFiles/usb.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/csv_scan_rpt.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/settings/configuration.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/settings/LogLevel.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/settings/ignition_ini.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/HardwareScanRecommendation.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/smartscan/SmartScanProfile.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/device_info_sync.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/in_session_scan.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/OcmApi.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/OcmConnectivityView.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/model/SynchronizationState.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/model/ManagedConfiguration.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/model/ConnectionState.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/model/EnrollmentState.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/model/CentralMgmtSchema.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/model/OcmError.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/persistence/EnrollmentStore.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/transport/CurlOcmTransport.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/protocol/ProtocolFactory.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/protocol/ProtocolRuntime.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/protocol/ProtocolSession.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/protocol/capabilities/FirmwareCatalogClient.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/protocol/capabilities/FusionFileClient.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/protocol/capabilities/VpackStore.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/protocol/shared/CmUrls.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/protocol/shared/OperationClassifier.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/settings/OcmSettingsApplier.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/settings/LocalConfiguration.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/events/OcmUiEventSink.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/service/OcmStateMachine.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/service/OcmCertPolicy.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/service/SynchronizationCoordinator.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/service/ArtifactSynchronizer.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/service/ConnectionSupervisor.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/service/DetachCourier.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/service/EnrollmentLifecycle.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/OCM/service/OcmService.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/MddCoreApi/reports.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/HCurl/HCurl.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/Encryption/Encryption.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/otp/otp.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/otp/dtkotpdb.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/otp/mddotpdb.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/HashList/HashListDatabase.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/HashList/MdCoreSkipByHashAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/domain/PackageCompletionTracker.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/CoreUpdateConfigurationLease.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/CoreEngineStateParser.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/CorePackageMapper.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/EnginePackageSelection.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/CoreTransferTelemetryAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/EngineUpdateSessionRegistry.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/ScanDeploymentPolicyProvider.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/EngineStatusPresenter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/EntitledEngineInventory.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/LicenseFileEngineCatalog.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/domain/EngineCatalog.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/EngineRecordStore.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/EngineRecordWire.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/JsonFileEngineRecordRepository.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/EngineInventoryService.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/CurlMdCoreTransport.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/MdCoreUpdateConfigurationAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/MdCoreUpdateAdapter.cpp
+${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/MdCorePackageUploadAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/MdCoreEngineStatusAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/MdCoreEngineLifecycleAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/PosixFileSystem.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/DeploymentDeviceClassifier.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/YamlPackageDescriptorParser.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/CurlFileDownloader.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/CurlDownloadSourceProbe.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/DriveFsmActivityAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/NotificationCenterAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/CoreSettingsAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/EngineRecoveryService.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/EngineReadiness.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/DeliveryPlan.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/SourcePackageReclamation.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/PackageDiscovery.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/UpdateMonitor.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/DeploymentUnitScheduler.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/domain/InFlightAdmission.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/domain/CoreActivity.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/domain/UpdateTransaction.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/ScanActivationLease.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/BuildEngineActivationUnits.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/ScanEngineActivationExecutor.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/ScanEngineActivationObserver.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/ScanEngineActivationService.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/RunScanEngineActivation.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/ScanEngineReadiness.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/PendingEngineInstallation.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/ScanEngineSelection.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/scan_activation/ScanActivationEventLog.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/CorePublicationGateway.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/CentralManagementCache.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/EngineBootstrapService.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/EngineStandby.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/UpdateSources.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/UpdateWorkflow.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/application/UpdateManager.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/update/infrastructure/CentralManagementCatalogAdapter.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/UpdateService.cpp
+)
+# The deployment-id derivation mdklicense uses, compiled from mdd-hwid's own, unmodified sources --
+# only the files that derivation needs. A development machine uses it to derive its deployment id
+# from its developer serial (utils/DeploymentIdentity.h). Not liblicense.a: that archive also
+# carries the activation client and a private copy of yaml-cpp, and the linker takes members from it
+# to satisfy libstdc++ symbols the driver only appends later, colliding with our libyaml-cpp.a.
+# The hwid headers carry dynamic exception specifications, which C++17 rejects, hence C++14 for
+# these files alone.
+set(MDD_HWID_SOURCE_DIR ${CMAKE_CURRENT_LIST_DIR}/../mdd-hwid/src)
+set(MDD_HWID_DEPLOYMENT_ID_CXX_SOURCES
+    ${MDD_HWID_SOURCE_DIR}/deploymentidgenerator.cpp
+    ${MDD_HWID_SOURCE_DIR}/deploymentid.cpp
+    ${MDD_HWID_SOURCE_DIR}/codec.cpp
+    ${MDD_HWID_SOURCE_DIR}/bits.cpp
+    ${MDD_HWID_SOURCE_DIR}/feature.cpp
+    ${MDD_HWID_SOURCE_DIR}/hwfeature.cpp
+    ${MDD_HWID_SOURCE_DIR}/staticfeature.cpp
+    ${MDD_HWID_SOURCE_DIR}/macfeature.cpp
+    ${MDD_HWID_SOURCE_DIR}/hostnamefeature.cpp
+    ${MDD_HWID_SOURCE_DIR}/usbserialfeature.cpp
+    ${MDD_HWID_SOURCE_DIR}/hexstring.cpp
+)
+file(GLOB MDD_HWID_DEPLOYMENT_ID_C_SOURCES ${MDD_HWID_SOURCE_DIR}/libtommath/*.c)
+list(APPEND MDD_HWID_DEPLOYMENT_ID_C_SOURCES ${MDD_HWID_SOURCE_DIR}/fnv/hash_64a.c)
+set_source_files_properties(${MDD_HWID_DEPLOYMENT_ID_CXX_SOURCES} PROPERTIES
+    COMPILE_OPTIONS "-std=c++14;-w"
+    INCLUDE_DIRECTORIES "${MDD_HWID_SOURCE_DIR};${MDD_HWID_SOURCE_DIR}/libtommath")
+set_source_files_properties(${MDD_HWID_DEPLOYMENT_ID_C_SOURCES} PROPERTIES
+    COMPILE_OPTIONS "-w"
+    INCLUDE_DIRECTORIES "${MDD_HWID_SOURCE_DIR};${MDD_HWID_SOURCE_DIR}/libtommath")
+list(APPEND MDD_BACKEND_SOURCES ${MDD_HWID_DEPLOYMENT_ID_CXX_SOURCES} ${MDD_HWID_DEPLOYMENT_ID_C_SOURCES})

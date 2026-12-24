@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Block 16 byte; bit 0x80 của byte 0 là hệ số x mũ 0, bit 0x01 của byte 15 là hệ số x mũ 127">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><title>Thứ tự bit của một block GCM</title></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Thứ tự bit của một block GCM</text>
+<text x="500.0" y="60" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Bit trái nhất của byte 0 là hệ số của x mũ 0, bit phải nhất của byte 15 là hệ số của x mũ 127</text>
+<rect x="100.0" y="91.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="125" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<rect x="150.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="175" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+<rect x="200.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="225" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+<rect x="250.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="275" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+<rect x="300.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="325" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+<rect x="350.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="375" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+<rect x="400.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="425" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+<rect x="450.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="475" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+<rect x="500.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="525" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+<rect x="550.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="575" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9</text>
+<rect x="600.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="625" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+<rect x="650.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="675" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">11</text>
+<rect x="700.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="725" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">12</text>
+<rect x="750.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="775" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">13</text>
+<rect x="800.0" y="91.0" width="50" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="825" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">14</text>
+<rect x="850.0" y="91.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="875" y="108" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">15</text>
+<text x="88" y="108" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">byte</text>
+<path d="M100,125 L60,190" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M150,125 L460,190" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="60.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="85" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x80</text>
+<text x="85" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">0</tspan></text>
+<rect x="110.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="135" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x40</text>
+<text x="135" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">1</tspan></text>
+<rect x="160.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="185" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x20</text>
+<text x="185" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">2</tspan></text>
+<rect x="210.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="235" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x10</text>
+<text x="235" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">3</tspan></text>
+<rect x="260.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="285" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x08</text>
+<text x="285" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">4</tspan></text>
+<rect x="310.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="335" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x04</text>
+<text x="335" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">5</tspan></text>
+<rect x="360.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="385" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x02</text>
+<text x="385" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">6</tspan></text>
+<rect x="410.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="435" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x01</text>
+<text x="435" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">7</tspan></text>
+<text x="260" y="280" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">byte 0: bit 7 (0x80) tới bit 0 (0x01)</text>
+<path d="M850,125 L540,190" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M900,125 L940,190" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="540.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="565" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x80</text>
+<text x="565" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">120</tspan></text>
+<rect x="590.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="615" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x40</text>
+<text x="615" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">121</tspan></text>
+<rect x="640.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="665" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x20</text>
+<text x="665" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">122</tspan></text>
+<rect x="690.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="715" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x10</text>
+<text x="715" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">123</tspan></text>
+<rect x="740.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="765" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x08</text>
+<text x="765" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">124</tspan></text>
+<rect x="790.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="815" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x04</text>
+<text x="815" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">125</tspan></text>
+<rect x="840.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="865" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x02</text>
+<text x="865" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">126</tspan></text>
+<rect x="890.0" y="191.0" width="50" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="915" y="208" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0x01</text>
+<text x="915" y="246" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">x<tspan baseline-shift="super" font-size="9.4">127</tspan></text>
+<text x="740" y="280" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">byte 15: bit 7 (0x80) tới bit 0 (0x01)</text>
+</svg>

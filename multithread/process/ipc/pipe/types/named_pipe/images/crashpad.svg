@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Báo crash với Crashpad">
+<title>Báo crash với Crashpad</title>
+<defs>
+<marker id="head_78350f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#78350f"/></marker><marker id="head_9f1239" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="599" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Báo crash với Crashpad</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Named pipe chỉ dùng một lần, lúc đăng ký. Lúc crash, process con chỉ còn phải gọi SetEvent().</text>
+<rect x="80" y="84" width="300" height="52" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="230.0" y="100.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Process con</text>
+<text x="230.0" y="119.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">renderer, GPU... kể cả trong sandbox</text>
+<rect x="620" y="84" width="300" height="52" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="770.0" y="100.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">crashpad_handler</text>
+<text x="770.0" y="119.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">process riêng, chạy suốt phiên của Chrome</text>
+<path d="M230,136 V556" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M770,136 V556" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="40" y="160" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">1. Lúc khởi động: đăng ký qua named pipe</text>
+<rect x="60" y="176" width="340" height="40" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="230.0" y="196.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">đọc tên pipe từ CHROME_CRASHPAD_PIPE_NAME</text>
+<path d="M230,246 H768" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<text x="500" y="234" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">TransactNamedPipe(): pid, địa chỉ ExceptionInformation</text>
+<rect x="595" y="262" width="350" height="82" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="770.0" y="274.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Xử lý đăng ký</text>
+<text x="770.0" y="293.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kiểm pid bằng GetNamedPipeClientProcessId()</text>
+<text x="770.0" y="312.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">OpenProcess(), tạo 3 event,</text>
+<text x="770.0" y="331.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">nhân bản event vào process con</text>
+<path d="M770,368 H232" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_78350f)"/>
+<text x="500" y="356" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">trả lời: giá trị handle của các event</text>
+<text x="40" y="404" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">2. Lúc crash: không dùng pipe</text>
+<rect x="60" y="420" width="340" height="58" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="230.0" y="439.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">Exception không ai bắt</text>
+<text x="230.0" y="458.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ghi con trỏ exception vào biến toàn cục, SetEvent()</text>
+<path d="M400,449 H598" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#head_9f1239)"/>
+<text x="500" y="437" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">event</text>
+<rect x="600" y="420" width="340" height="74" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="770.0" y="438.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Ghi minidump</text>
+<text x="770.0" y="457.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đọc bộ nhớ của process con</text>
+<text x="770.0" y="476.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">rồi kết thúc process con</text>
+<rect x="160.2" y="565" width="22" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="194.2" y="574" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Process con</text>
+<rect x="311.6" y="565" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="345.6" y="574" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">crashpad_handler</text>
+<path d="M500.0,574 H526.0" fill="none" stroke="#78350f" stroke-width="2"/>
+<text x="534.0" y="574" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Message qua named pipe</text>
+<path d="M732.8,574 H758.8" fill="none" stroke="#9f1239" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="766.8" y="574" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Event</text>
+</svg>

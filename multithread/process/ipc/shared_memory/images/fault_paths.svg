@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-label="Các nhánh của page fault trên vùng shared memory: fault-around khi đọc, cấp page, SIGBUS khi quá kích thước hay tmpfs đầy">
+<title>Các nhánh của page fault trên vùng shared memory: fault-around khi đọc, cấp page, SIGBUS khi quá kích thước hay tmpfs đầy</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="719" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Page fault trong vùng shared memory</text>
+<text x="500.0" y="60.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đường đi trong kernel 6.8 khi process chạm một page chưa có PTE, với vùng MAP_SHARED trên shmem.</text>
+<rect x="300.0" y="84.0" width="400.0" height="36.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="500.0" y="102.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Process chạm một page chưa có PTE</text>
+<rect x="30.0" y="150.0" width="270.0" height="50.0" rx="7" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="165.0" y="166.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Fault đọc: fault-around trước</text>
+<text x="165.0" y="183.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">map tới 16 page đã có trong page cache</text>
+<rect x="700.0" y="150.0" width="270.0" height="50.0" rx="7" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="835.0" y="166.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Fault ghi: do_shared_fault()</text>
+<text x="835.0" y="183.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không có fault-around</text>
+<line x1="420.0" y1="120.0" x2="200.0" y2="148.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="292.0" y="124.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" font-style="italic" dominant-baseline="middle">đọc</text>
+<line x1="580.0" y1="120.0" x2="800.0" y2="148.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="708.0" y="124.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" font-style="italic" dominant-baseline="middle">ghi</text>
+<rect x="30.0" y="236.0" width="270.0" height="36.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="165.0" y="254.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Page gây fault đã được map?</text>
+<line x1="165.0" y1="200.0" x2="165.0" y2="234.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="30.0" y="306.0" width="270.0" height="50.0" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+<text x="165.0" y="322.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Xong, không gọi shmem_fault()</text>
+<text x="165.0" y="339.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">một fault map nhiều page cùng lúc</text>
+<line x1="165.0" y1="272.0" x2="165.0" y2="304.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="175.0" y="289.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" font-style="italic" dominant-baseline="middle">có</text>
+<rect x="370.0" y="236.0" width="260.0" height="36.0" rx="7" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="500.0" y="254.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">shmem_get_folio_gfp(SGP_CACHE)</text>
+<line x1="300.0" y1="254.0" x2="368.0" y2="254.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="335.0" y="243.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" font-style="italic" dominant-baseline="middle">không</text>
+<path d="M835.0,200 L835.0,254 L632,254" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="370.0" y="306.0" width="260.0" height="36.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="500.0" y="324.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Offset ≥ kích thước object?</text>
+<line x1="500.0" y1="272.0" x2="500.0" y2="304.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="700.0" y="306.0" width="270.0" height="36.0" rx="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.4"/>
+<text x="835.0" y="324.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">SIGBUS, si_code = BUS_ADRERR</text>
+<line x1="630.0" y1="324.0" x2="698.0" y2="324.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="665.0" y="313.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" font-style="italic" dominant-baseline="middle">có</text>
+<rect x="370.0" y="376.0" width="260.0" height="36.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="500.0" y="394.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Page đã có trong page cache?</text>
+<line x1="500.0" y1="342.0" x2="500.0" y2="374.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="510.0" y="359.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" font-style="italic" dominant-baseline="middle">không</text>
+<rect x="370.0" y="446.0" width="260.0" height="50.0" rx="7" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="500.0" y="462.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cấp page mới toàn số 0</text>
+<text x="500.0" y="479.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tính vào memory cgroup</text>
+<line x1="500.0" y1="412.0" x2="500.0" y2="444.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="510.0" y="429.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" font-style="italic" dominant-baseline="middle">không</text>
+<rect x="370.0" y="526.0" width="260.0" height="36.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="500.0" y="544.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">tmpfs còn chỗ?</text>
+<line x1="500.0" y1="496.0" x2="500.0" y2="524.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="700.0" y="526.0" width="270.0" height="36.0" rx="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.4"/>
+<text x="835.0" y="544.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">SIGBUS, lỗi bên trong là ENOSPC</text>
+<line x1="630.0" y1="544.0" x2="698.0" y2="544.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="665.0" y="533.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" font-style="italic" dominant-baseline="middle">không</text>
+<text x="165.0" y="520.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chỉ tmpfs như /dev/shm có giới hạn.</text>
+<text x="165.0" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">memfd, SysV và MAP_ANONYMOUS</text>
+<text x="165.0" y="556.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">nằm trên mount nội bộ, không giới hạn.</text>
+<rect x="230.0" y="600.0" width="540.0" height="50.0" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+<text x="500.0" y="616.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Ghi PTE rồi chạy lại lệnh vừa gây fault</text>
+<text x="500.0" y="633.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Fault ghi: PTE dirty, page dirty. Fault đọc: PTE ghi được nhưng chưa dirty</text>
+<line x1="500.0" y1="562.0" x2="500.0" y2="598.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="510.0" y="580.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" font-style="italic" dominant-baseline="middle">còn</text>
+<path d="M368,394 L335,394 L335,598" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="352.0" y="383.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" font-style="italic" dominant-baseline="middle">có</text>
+<rect x="172.4" y="681.0" width="22" height="18" rx="4" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.3"/>
+<text x="202.4" y="690.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Việc kernel làm</text>
+<rect x="334.4" y="681.0" width="22" height="18" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="364.4" y="690.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Phép kiểm</text>
+<rect x="466.1" y="681.0" width="22" height="18" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="496.1" y="690.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Kết thúc bình thường</text>
+<rect x="663.9" y="681.0" width="22" height="18" rx="4" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<text x="693.9" y="690.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Process nhận SIGBUS</text>
+</svg>

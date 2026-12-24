@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-label="Vấn đề ABA trên stack không khóa">
+<title>Vấn đề ABA trên stack không khóa</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="609" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Vấn đề ABA trên stack không khóa</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Thread 1 đọc head là A rồi bị dừng. Thread 2 đổi stack rồi đưa A về đầu, nên compare_exchange của thread 1 vẫn thành công.</text>
+<text x="195" y="104" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Thread 1</text>
+<text x="500" y="104" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">Thread 2</text>
+<text x="810" y="104" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Stack sau bước này</text>
+<text x="32" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<rect x="55" y="130" width="280" height="44" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="195.0" y="152.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">old = A, next = B, rồi dừng</text>
+<rect x="700" y="135" width="46" height="34" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="723.0" y="152.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">A</text>
+<path d="M746,152 H776" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="778" y="135" width="46" height="34" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="801.0" y="152.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">B</text>
+<path d="M824,152 H854" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="856" y="135" width="46" height="34" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="879.0" y="152.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">C</text>
+<text x="32" y="232" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">2</text>
+<rect x="360" y="210" width="280" height="44" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500.0" y="232.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">pop A, pop B, free(B)</text>
+<rect x="700" y="215" width="46" height="34" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="723.0" y="232.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">C</text>
+<text x="32" y="312" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">3</text>
+<rect x="360" y="290" width="280" height="44" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500.0" y="312.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">push A</text>
+<rect x="700" y="295" width="46" height="34" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="723.0" y="312.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">A</text>
+<path d="M746,312 H776" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="778" y="295" width="46" height="34" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="801.0" y="312.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">C</text>
+<text x="32" y="392" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle" font-weight="700" dominant-baseline="middle">4</text>
+<rect x="55" y="370" width="280" height="44" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="195.0" y="392.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">compare_exchange(A, B) thành công</text>
+<rect x="700" y="375" width="46" height="34" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="723.0" y="392.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">B</text>
+<text x="723" y="420" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">đã free</text>
+<path d="M746,392 H776" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_334155)"/>
+<rect x="778" y="375" width="46" height="34" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="801.0" y="392.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">C</text>
+<rect x="40" y="452" width="920" height="92" rx="14" fill="#f8fafc" stroke="#6ee7b7" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="500.0" y="472" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">Head kèm bộ đếm</text>
+<text x="500" y="496" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Thread 1 đọc được (A, 3). Tới bước 4, head là (A, 6) vì mỗi lần đổi head đều tăng bộ đếm.</text>
+<text x="500" y="520" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">compare_exchange thất bại, thread 1 đọc lại head, pop A, và stack còn đúng C.</text>
+<rect x="165.375" y="568" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="199.375" y="577" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Thread 1</text>
+<rect x="289.203125" y="568" width="22" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="323.203125" y="577" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Thread 2</text>
+<rect x="413.03125" y="568" width="22" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="447.03125" y="577" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Node trên stack</text>
+<rect x="582.078125" y="568" width="22" height="18" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.2"/>
+<text x="616.078125" y="577" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Node đã free, CAS thành công sai</text>
+</svg>

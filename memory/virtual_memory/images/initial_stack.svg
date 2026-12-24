@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" role="img" aria-label="Đỉnh stack của main thread lúc chương trình bắt đầu">
+<defs>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#f8fafc"/><line x1="0" y1="0" x2="0" y2="9" stroke="#e2e8f0" stroke-width="4"/></pattern>
+<pattern id="hatch2" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#cbd5e1" stroke-width="2"/></pattern>
+<marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+<marker id="headm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="headsm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+<title>Đỉnh stack của main thread lúc chương trình bắt đầu</title>
+</defs>
+<rect x="0.5" y="0.5" width="1099" height="719" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="550.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Đỉnh stack của main thread lúc chương trình bắt đầu</text>
+<text x="550.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">env -i A=1 B=hello /tmp/initial_stack x y, lần chạy đầu ở mục 6.1. Địa chỉ cao ở trên, không vẽ theo tỉ lệ.</text>
+<text x="316.0" y="86.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" dominant-baseline="middle">offset</text>
+<line x1="330.0" y1="100.0" x2="630.0" y2="100.0" stroke="#0f172a" stroke-width="2"/>
+<text x="630.0" y="88.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" dominant-baseline="middle">cuối [stack]</text>
+<line x1="320.0" y1="100.0" x2="330.0" y2="100.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="100.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">0</text>
+<rect x="330.0" y="100.0" width="300.0" height="24.0" fill="#f1f5f9" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="112.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">8 byte 0</text>
+<line x1="320.0" y1="124.0" x2="330.0" y2="124.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="124.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-8</text>
+<rect x="330.0" y="124.0" width="300.0" height="28.0" fill="#ede9fe" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="138.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">"/tmp/initial_stack"</text>
+<line x1="320.0" y1="152.0" x2="330.0" y2="152.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="152.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-27</text>
+<rect x="330.0" y="152.0" width="300.0" height="28.0" fill="#ede9fe" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="166.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">"B=hello"  "A=1"</text>
+<line x1="320.0" y1="180.0" x2="330.0" y2="180.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="180.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-39</text>
+<rect x="330.0" y="180.0" width="300.0" height="28.0" fill="#ede9fe" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="194.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">"y"  "x"  "/tmp/initial_stack"</text>
+<line x1="320.0" y1="208.0" x2="330.0" y2="208.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="208.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-62</text>
+<rect x="330.0" y="208.0" width="300.0" height="52.0" fill="url(#hatch)" stroke="#ffffff" stroke-width="2"/>
+<rect x="340.1" y="223.0" width="279.9" height="22.0" fill="#ffffff" rx="11" stroke="#cbd5e1" stroke-width="1"/>
+<text x="480.0" y="234.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle" font-style="italic">khoảng ngẫu nhiên, 3106 byte ở lần này</text>
+<text x="820.0" y="234.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">arch_align_stack(): lùi 0 tới 8191 byte</text>
+<rect x="330.0" y="260.0" width="300.0" height="24.0" fill="#fde68a" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="272.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">"x86_64"</text>
+<line x1="320.0" y1="284.0" x2="330.0" y2="284.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="284.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-3175</text>
+<rect x="330.0" y="284.0" width="300.0" height="24.0" fill="#fde68a" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="296.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">16 byte ngẫu nhiên</text>
+<line x1="320.0" y1="308.0" x2="330.0" y2="308.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="308.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-3191</text>
+<rect x="330.0" y="308.0" width="300.0" height="16.0" fill="url(#hatch)" stroke="#ffffff" stroke-width="2"/>
+<text x="820.0" y="316.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">9 byte đệm, do làm tròn xuống bội 16</text>
+<rect x="330.0" y="324.0" width="300.0" height="58.0" fill="#c7d2fe" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="345.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">auxv: 23 cặp (kiểu, giá trị), cuối là AT_NULL</text>
+<text x="342.0" y="363.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" dominant-baseline="middle">AT_SYSINFO_EHDR, AT_PHDR, ..., AT_PLATFORM</text>
+<line x1="320.0" y1="382.0" x2="330.0" y2="382.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="382.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-3568</text>
+<rect x="330.0" y="382.0" width="300.0" height="28.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="396.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">envp[0], envp[1], NULL</text>
+<line x1="320.0" y1="410.0" x2="330.0" y2="410.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="410.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-3592</text>
+<rect x="330.0" y="410.0" width="300.0" height="28.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="424.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">argv[0], argv[1], argv[2], NULL</text>
+<line x1="320.0" y1="438.0" x2="330.0" y2="438.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="438.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-3624</text>
+<rect x="330.0" y="438.0" width="300.0" height="26.0" fill="#fecdd3" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="451.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">argc = 3</text>
+<line x1="320.0" y1="464.0" x2="330.0" y2="464.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="464.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-3632</text>
+<text x="820.0" y="451.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">%rsp khi vào _start, chia hết cho 16</text>
+<rect x="330.0" y="464.0" width="300.0" height="40.0" fill="#f1f5f9" stroke="#ffffff" stroke-width="2"/>
+<text x="342.0" y="484.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">Frame của _start, __libc_start_main, main()</text>
+<line x1="320.0" y1="504.0" x2="330.0" y2="504.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="504.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-5588</text>
+<text x="820.0" y="484.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">Biến local của main() ở -5588</text>
+<rect x="330.0" y="504.0" width="300.0" height="56.0" fill="url(#hatch)" stroke="#ffffff" stroke-width="2"/>
+<rect x="343.8" y="521.0" width="272.5" height="22.0" fill="#ffffff" rx="11" stroke="#cbd5e1" stroke-width="1"/>
+<text x="480.0" y="532.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle" font-style="italic">phần còn lại của 128 KiB kernel nới sẵn</text>
+<line x1="320.0" y1="560.0" x2="330.0" y2="560.0" stroke="#64748b" stroke-width="1"/>
+<text x="316.0" y="560.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">-132 KiB</text>
+<text x="820.0" y="558.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">Đầu dưới của [stack] lúc bắt đầu</text>
+<rect x="330.0" y="560.0" width="300.0" height="34.0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="342.0" y="577.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle">Nới thêm theo page fault, tới ulimit -s</text>
+<path d="M632,424.0 H670 V194.0 H636" fill="none" stroke="#0f172a" stroke-width="1.6" marker-end="url(#headsm)"/>
+<path d="M632,396.0 H690 V166.0 H636" fill="none" stroke="#0f172a" stroke-width="1.6" marker-end="url(#headsm)"/>
+<path d="M632,353.0 H710 V296.0 H636" fill="none" stroke="#4f46e5" stroke-width="1.6" marker-end="url(#headm)"/>
+<path d="M632,353.0 H730 V272.0 H636" fill="none" stroke="#4f46e5" stroke-width="1.6" marker-end="url(#headm)"/>
+<path d="M632,353.0 H750 V138.0 H636" fill="none" stroke="#4f46e5" stroke-width="1.6" marker-end="url(#headm)"/>
+<text x="764.0" y="138.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4f46e5" text-anchor="start" dominant-baseline="middle">AT_EXECFN</text>
+<text x="764.0" y="272.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4f46e5" text-anchor="start" dominant-baseline="middle">AT_PLATFORM</text>
+<text x="764.0" y="296.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4f46e5" text-anchor="start" dominant-baseline="middle">AT_RANDOM</text>
+<rect x="161.4" y="625.0" width="22.0" height="18.0" fill="#ede9fe" rx="3" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="191.4" y="634.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">Chuỗi do execve chép</text>
+<rect x="358.7" y="625.0" width="22.0" height="18.0" fill="#fde68a" rx="3" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="388.7" y="634.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">Dữ liệu của kernel</text>
+<rect x="530.2" y="625.0" width="22.0" height="18.0" fill="#c7d2fe" rx="3" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="560.2" y="634.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">auxv</text>
+<rect x="615.8" y="625.0" width="22.0" height="18.0" fill="#bbf7d0" rx="3" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="645.8" y="634.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">Mảng con trỏ</text>
+<rect x="755.4" y="625.0" width="22.0" height="18.0" fill="#fecdd3" rx="3" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="785.4" y="634.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">argc</text>
+<rect x="837.9" y="625.0" width="22.0" height="18.0" fill="url(#hatch)" rx="3" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="867.9" y="634.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">Chưa dùng</text>
+<text x="550.0" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Mũi tên: con trỏ trong argv[], envp[] và auxv trỏ lên các chuỗi và byte ở phía trên.</text>
+</svg>

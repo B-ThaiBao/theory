@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Khối EM trong chữ ký của ISRG Root X1 trên R11">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><title>Khối EM trong chữ ký của ISRG Root X1 trên R11</title></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Khối EM trong chữ ký của ISRG Root X1 trên R11</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PKCS#1 v1.5 với SHA-256, k = 512 byte; offset lấy từ Output của mục 10.3; độ rộng ô không theo tỉ lệ</text>
+<rect x="40.0" y="128.0" width="100.0" height="64.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="90.0" y="150.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">00 01</text>
+<text x="90.0" y="173.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">2 byte</text>
+<text x="90.0" y="210.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">offset 0..1</text>
+<text x="90.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">giữ EM &lt; n</text>
+<rect x="140.0" y="128.0" width="300.0" height="64.0" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="290.0" y="150.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ff ff ff ff ... ff ff ff ff</text>
+<text x="290.0" y="173.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9a3412" text-anchor="middle" font-weight="bold" dominant-baseline="middle">PS: 458 byte</text>
+<text x="290.0" y="210.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">offset 2..459</text>
+<text x="290.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">k - 54 byte, ít nhất 8 byte</text>
+<rect x="440.0" y="128.0" width="80.0" height="64.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="480.0" y="150.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">00</text>
+<text x="480.0" y="173.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1 byte</text>
+<text x="480.0" y="210.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">offset 460</text>
+<text x="480.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">dấu ngăn</text>
+<rect x="520.0" y="128.0" width="200.0" height="64.0" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="620.0" y="150.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">30 31 30 0d ... 04 20</text>
+<text x="620.0" y="173.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">tiền tố: 19 byte</text>
+<text x="620.0" y="210.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">offset 461..479</text>
+<text x="620.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hằng số với SHA-256</text>
+<rect x="720.0" y="128.0" width="240.0" height="64.0" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="840.0" y="150.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2a ae 3f b7 ... 62 a0 83 55</text>
+<text x="840.0" y="173.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H: 32 byte</text>
+<text x="840.0" y="210.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">offset 480..511</text>
+<text x="840.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">SHA-256 của tbsCertificate</text>
+<path d="M524.0,124.0 L524.0,116.0 L956.0,116.0 L956.0,124.0" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<text x="740.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">T = DigestInfo theo DER, 51 byte</text>
+<path d="M44.0,124.0 L44.0,116.0 L516.0,116.0 L516.0,124.0" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<text x="280.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">phần padding: 00 01, PS, 00</text>
+<rect x="184.3" y="266.0" width="26.0" height="16.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="218.3" y="274.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">byte cố định</text>
+<rect x="331.1" y="266.0" width="26.0" height="16.0" rx="4" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="365.1" y="274.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">padding PS</text>
+<rect x="470.2" y="266.0" width="26.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="504.2" y="274.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">tiền tố DigestInfo của SHA-256</text>
+<rect x="736.5" y="266.0" width="26.0" height="16.0" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="770.5" y="274.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">hash H</text>
+</svg>

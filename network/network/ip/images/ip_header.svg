@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="599" viewBox="0 0 1000 599" role="img" aria-label="Header của SYN trên ba link">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Header của SYN trên ba link</title></defs>
+<rect x="0.5" y="0.5" width="999" height="598" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Header của SYN trên ba link</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Frame 3 trong laptop.pcap, wan.pcap và web.pcap ở mục 2.1, từng trường theo thứ tự byte, giá trị ghi bằng hex</text>
+<rect x="30.0" y="90.0" width="940.0" height="28.0" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="40.0" y="104.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Byte</text>
+<text x="86.0" y="104.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Trường</text>
+<text x="248.0" y="104.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Để làm gì</text>
+<text x="364.0" y="104.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="start" font-weight="600" dominant-baseline="middle">LAN, laptop tới router</text>
+<text x="569.0" y="104.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="start" font-weight="600" dominant-baseline="middle">WAN, router tới nhà mạng</text>
+<text x="774.0" y="104.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#92400e" text-anchor="start" font-weight="600" dominant-baseline="middle">Nhà mạng tới web server</text>
+<rect x="30.0" y="118.0" width="940.0" height="24.0" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="40.0" y="130.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">Header Ethernet, 14 byte</text>
+<rect x="30.0" y="142.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="142.0" x2="76.0" y2="169.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="142.0" x2="238.0" y2="169.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="142.0" x2="354.0" y2="169.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="142.0" x2="559.0" y2="169.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="142.0" x2="764.0" y2="169.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">0-5</text>
+<text x="86.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Destination</text>
+<text x="248.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">MAC máy nhận</text>
+<text x="364.0" y="156.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">02 00 00 00 00 01</text>
+<text x="549.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">router</text>
+<rect x="562.0" y="145.0" width="199.0" height="21.0" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+<text x="569.0" y="156.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">02 00 00 00 01 01</text>
+<text x="754.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0c4a6e" text-anchor="end" font-weight="600" dominant-baseline="middle">nhà mạng</text>
+<rect x="767.0" y="145.0" width="200.0" height="21.0" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+<text x="774.0" y="156.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">02 00 00 00 02 10</text>
+<text x="960.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0c4a6e" text-anchor="end" font-weight="600" dominant-baseline="middle">web</text>
+<rect x="30.0" y="169.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="169.0" x2="76.0" y2="196.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="169.0" x2="238.0" y2="196.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="169.0" x2="354.0" y2="196.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="169.0" x2="559.0" y2="196.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="169.0" x2="764.0" y2="196.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="183.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">6-11</text>
+<text x="86.0" y="183.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Source</text>
+<text x="248.0" y="183.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">MAC máy gửi</text>
+<text x="364.0" y="183.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">02 00 00 00 00 10</text>
+<text x="549.0" y="183.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">laptop</text>
+<rect x="562.0" y="172.0" width="199.0" height="21.0" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+<text x="569.0" y="183.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">02 00 00 00 01 02</text>
+<text x="754.0" y="183.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0c4a6e" text-anchor="end" font-weight="600" dominant-baseline="middle">router</text>
+<rect x="767.0" y="172.0" width="200.0" height="21.0" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+<text x="774.0" y="183.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">02 00 00 00 02 01</text>
+<text x="960.0" y="183.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0c4a6e" text-anchor="end" font-weight="600" dominant-baseline="middle">nhà mạng</text>
+<rect x="30.0" y="196.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="196.0" x2="76.0" y2="223.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="196.0" x2="238.0" y2="223.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="196.0" x2="354.0" y2="223.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="196.0" x2="559.0" y2="223.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="196.0" x2="764.0" y2="223.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">12-13</text>
+<text x="86.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Type</text>
+<text x="248.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">tầng trên là ai</text>
+<text x="364.0" y="210.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">08 00</text>
+<text x="549.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">IPv4</text>
+<text x="569.0" y="210.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">08 00</text>
+<text x="754.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">IPv4</text>
+<text x="774.0" y="210.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">08 00</text>
+<text x="960.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">IPv4</text>
+<rect x="30.0" y="223.0" width="940.0" height="24.0" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="40.0" y="235.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">Header IPv4, 20 byte</text>
+<rect x="30.0" y="247.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="247.0" x2="76.0" y2="274.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="247.0" x2="238.0" y2="274.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="247.0" x2="354.0" y2="274.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="247.0" x2="559.0" y2="274.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="247.0" x2="764.0" y2="274.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="261.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">14</text>
+<text x="86.0" y="261.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Version, Header Length</text>
+<text x="248.0" y="261.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">IPv4, dài header</text>
+<text x="364.0" y="261.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">45</text>
+<text x="549.0" y="261.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">4, 20 byte</text>
+<text x="569.0" y="261.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">45</text>
+<text x="754.0" y="261.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">4, 20 byte</text>
+<text x="774.0" y="261.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">45</text>
+<text x="960.0" y="261.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">4, 20 byte</text>
+<rect x="30.0" y="274.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="274.0" x2="76.0" y2="301.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="274.0" x2="238.0" y2="301.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="274.0" x2="354.0" y2="301.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="274.0" x2="559.0" y2="301.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="274.0" x2="764.0" y2="301.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="288.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">15</text>
+<text x="86.0" y="288.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Differentiated Services</text>
+<text x="248.0" y="288.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">DSCP và ECN</text>
+<text x="364.0" y="288.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">00</text>
+<text x="549.0" y="288.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">CS0, Not-ECT</text>
+<text x="569.0" y="288.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">00</text>
+<text x="754.0" y="288.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">CS0, Not-ECT</text>
+<text x="774.0" y="288.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">00</text>
+<text x="960.0" y="288.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">CS0, Not-ECT</text>
+<rect x="30.0" y="301.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="301.0" x2="76.0" y2="328.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="301.0" x2="238.0" y2="328.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="301.0" x2="354.0" y2="328.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="301.0" x2="559.0" y2="328.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="301.0" x2="764.0" y2="328.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="315.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">16-17</text>
+<text x="86.0" y="315.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Total Length</text>
+<text x="248.0" y="315.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">dài cả packet</text>
+<text x="364.0" y="315.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">00 3c</text>
+<text x="549.0" y="315.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">60 byte</text>
+<text x="569.0" y="315.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">00 3c</text>
+<text x="754.0" y="315.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">60 byte</text>
+<text x="774.0" y="315.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">00 3c</text>
+<text x="960.0" y="315.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">60 byte</text>
+<rect x="30.0" y="328.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="328.0" x2="76.0" y2="355.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="328.0" x2="238.0" y2="355.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="328.0" x2="354.0" y2="355.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="328.0" x2="559.0" y2="355.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="328.0" x2="764.0" y2="355.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">18-19</text>
+<text x="86.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Identification</text>
+<text x="248.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">số của datagram</text>
+<text x="364.0" y="342.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">2a 3d</text>
+<text x="549.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">10813</text>
+<text x="569.0" y="342.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">2a 3d</text>
+<text x="754.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">10813</text>
+<text x="774.0" y="342.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">2a 3d</text>
+<text x="960.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">10813</text>
+<rect x="30.0" y="355.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="355.0" x2="76.0" y2="382.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="355.0" x2="238.0" y2="382.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="355.0" x2="354.0" y2="382.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="355.0" x2="559.0" y2="382.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="355.0" x2="764.0" y2="382.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="369.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">20-21</text>
+<text x="86.0" y="369.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Flags, Fragment Offset</text>
+<text x="248.0" y="369.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">DF, vị trí mảnh</text>
+<text x="364.0" y="369.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">40 00</text>
+<text x="549.0" y="369.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">DF, 0</text>
+<text x="569.0" y="369.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">40 00</text>
+<text x="754.0" y="369.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">DF, 0</text>
+<text x="774.0" y="369.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">40 00</text>
+<text x="960.0" y="369.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">DF, 0</text>
+<rect x="30.0" y="382.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="382.0" x2="76.0" y2="409.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="382.0" x2="238.0" y2="409.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="382.0" x2="354.0" y2="409.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="382.0" x2="559.0" y2="409.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="382.0" x2="764.0" y2="409.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">22</text>
+<text x="86.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Time to Live</text>
+<text x="248.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">số chặng còn lại</text>
+<text x="364.0" y="396.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">40</text>
+<text x="549.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">64</text>
+<rect x="562.0" y="385.0" width="199.0" height="21.0" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/>
+<text x="569.0" y="396.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">3f</text>
+<text x="754.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9f1239" text-anchor="end" font-weight="600" dominant-baseline="middle">63</text>
+<rect x="767.0" y="385.0" width="200.0" height="21.0" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/>
+<text x="774.0" y="396.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">3e</text>
+<text x="960.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9f1239" text-anchor="end" font-weight="600" dominant-baseline="middle">62</text>
+<rect x="30.0" y="409.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="409.0" x2="76.0" y2="436.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="409.0" x2="238.0" y2="436.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="409.0" x2="354.0" y2="436.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="409.0" x2="559.0" y2="436.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="409.0" x2="764.0" y2="436.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="423.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">23</text>
+<text x="86.0" y="423.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Protocol</text>
+<text x="248.0" y="423.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">tầng trên là ai</text>
+<text x="364.0" y="423.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">06</text>
+<text x="549.0" y="423.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">TCP</text>
+<text x="569.0" y="423.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">06</text>
+<text x="754.0" y="423.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">TCP</text>
+<text x="774.0" y="423.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">06</text>
+<text x="960.0" y="423.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">TCP</text>
+<rect x="30.0" y="436.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="436.0" x2="76.0" y2="463.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="436.0" x2="238.0" y2="463.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="436.0" x2="354.0" y2="463.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="436.0" x2="559.0" y2="463.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="436.0" x2="764.0" y2="463.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">24-25</text>
+<text x="86.0" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header Checksum</text>
+<text x="248.0" y="450.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">kiểm lỗi header</text>
+<text x="364.0" y="450.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">24 8f</text>
+<rect x="562.0" y="439.0" width="199.0" height="21.0" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/>
+<text x="569.0" y="450.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">ab 3e</text>
+<rect x="767.0" y="439.0" width="200.0" height="21.0" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/>
+<text x="774.0" y="450.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">ac 3e</text>
+<rect x="30.0" y="463.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="463.0" x2="76.0" y2="490.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="463.0" x2="238.0" y2="490.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="463.0" x2="354.0" y2="490.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="463.0" x2="559.0" y2="490.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="463.0" x2="764.0" y2="490.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="477.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">26-29</text>
+<text x="86.0" y="477.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Source Address</text>
+<text x="248.0" y="477.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">IP máy gửi</text>
+<text x="364.0" y="477.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">c0 a8 01 0a</text>
+<text x="549.0" y="477.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<rect x="562.0" y="466.0" width="199.0" height="21.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1"/>
+<text x="569.0" y="477.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">cb 00 71 02</text>
+<text x="754.0" y="477.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#92400e" text-anchor="end" font-weight="600" dominant-baseline="middle">203.0.113.2</text>
+<text x="774.0" y="477.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">cb 00 71 02</text>
+<text x="960.0" y="477.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">203.0.113.2</text>
+<rect x="30.0" y="490.0" width="940.0" height="27.0" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="490.0" x2="76.0" y2="517.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="238.0" y1="490.0" x2="238.0" y2="517.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="354.0" y1="490.0" x2="354.0" y2="517.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="559.0" y1="490.0" x2="559.0" y2="517.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="764.0" y1="490.0" x2="764.0" y2="517.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40.0" y="504.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">30-33</text>
+<text x="86.0" y="504.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Destination Address</text>
+<text x="248.0" y="504.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">IP đích cuối</text>
+<text x="364.0" y="504.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">c6 33 64 0a</text>
+<text x="549.0" y="504.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="569.0" y="504.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">c6 33 64 0a</text>
+<text x="754.0" y="504.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="774.0" y="504.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">c6 33 64 0a</text>
+<text x="960.0" y="504.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<rect x="30.0" y="90.0" width="940.0" height="427.0" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500.0" y="539.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Switch không đổi byte nào: lan.pcap, bắt sau switch, giống hệt laptop.pcap</text>
+<rect x="241.7" y="565.0" width="26" height="16" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="275.7" y="573.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Router dựng frame mới</text>
+<rect x="455.0" y="565.0" width="26" height="16" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="489.0" y="573.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Router sửa ở mỗi chặng</text>
+<rect x="671.6" y="565.0" width="26" height="16" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="705.6" y="573.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">NAT sửa</text>
+</svg>

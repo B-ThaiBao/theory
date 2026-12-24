@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1008" viewBox="0 0 1000 1008" role="img" aria-label="Đường đi của một page fault từ user space">
+<defs>
+<marker id="flow" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<title>Đường đi của một page fault từ user space</title>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="1007" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Đường đi của một page fault từ user space</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">do_user_addr_fault()</tspan> trong <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">arch/x86/mm/fault.c</tspan>, kernel 6.8</text>
+<rect x="40.0" y="88.0" width="280.0" height="70.0" fill="#f1f5f9" rx="8" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="180.0" y="105.8" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">CPU báo #PF</text>
+<text x="180.0" y="124.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">địa chỉ trong <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">CR2</tspan>,</text>
+<text x="180.0" y="142.3" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">error code (<tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">WRITE, INSTR, PROT, PK</tspan>)</text>
+<rect x="40.0" y="190.0" width="280.0" height="52.0" fill="#e0e7ff" rx="8" stroke="#818cf8" stroke-width="1.2"/>
+<text x="180.0" y="207.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">lock_vma_under_rcu(addr)</text>
+<text x="180.0" y="226.4" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">per-VMA lock, không lấy <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">mmap_lock</tspan></text>
+<polygon points="58.0,274.0 302.0,274.0 320.0,310.0 302.0,346.0 58.0,346.0 40.0,310.0" fill="#ffffff" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="180.0" y="292.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">có VMA, khóa được,</text>
+<text x="180.0" y="310.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">(anonymous thì đã có <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">anon_vma</tspan>),</text>
+<text x="180.0" y="329.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">access_error()</tspan> = 0?</text>
+<rect x="420.0" y="284.0" width="200.0" height="52.0" fill="#dbeafe" rx="8" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="520.0" y="301.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">handle_mm_fault()</text>
+<text x="520.0" y="320.4" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">dưới per-VMA lock</text>
+<rect x="752.0" y="288.0" width="210.0" height="44.0" fill="#dcfce7" rx="22" stroke="#86efac" stroke-width="1.2"/>
+<text x="857.0" y="310.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">xong: CPU chạy lại lệnh</text>
+<rect x="40.0" y="402.0" width="280.0" height="52.0" fill="#e0e7ff" rx="8" stroke="#818cf8" stroke-width="1.2"/>
+<text x="180.0" y="419.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">lock_mm_and_find_vma()</text>
+<text x="180.0" y="438.4" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">mmap_read_lock</tspan>, tìm VMA chứa <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">addr</tspan></text>
+<polygon points="88.0,486.0 272.0,486.0 290.0,508.0 272.0,530.0 88.0,530.0 70.0,508.0" fill="#ffffff" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="180.0" y="508.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">có VMA chứa <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">addr</tspan>?</text>
+<polygon points="428.0,480.0 612.0,480.0 630.0,508.0 612.0,536.0 428.0,536.0 410.0,508.0" fill="#ffffff" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="520.0" y="499.3" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">VMA ngay phía trên</text>
+<text x="520.0" y="517.7" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">có <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">VM_GROWSDOWN</tspan>?</text>
+<rect x="752.0" y="486.0" width="210.0" height="44.0" fill="#ffe4e6" rx="22" stroke="#fda4af" stroke-width="1.2"/>
+<text x="857.0" y="508.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">SIGSEGV, SEGV_MAPERR</text>
+<rect x="350.0" y="576.0" width="340.0" height="52.0" fill="#e0e7ff" rx="8" stroke="#818cf8" stroke-width="1.2"/>
+<text x="520.0" y="593.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">nâng lên <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">mmap_write_lock</tspan></text>
+<text x="520.0" y="612.4" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">expand_stack</tspan>: <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">RLIMIT_STACK</tspan>, stack guard gap</text>
+<polygon points="88.0,650.0 272.0,650.0 290.0,672.0 272.0,694.0 88.0,694.0 70.0,672.0" fill="#ffffff" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="180.0" y="672.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle">access_error()</text>
+<rect x="752.0" y="650.0" width="210.0" height="44.0" fill="#ffe4e6" rx="22" stroke="#fda4af" stroke-width="1.2"/>
+<text x="857.0" y="672.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">SIGSEGV, SEGV_PKUERR</text>
+<rect x="752.0" y="726.0" width="210.0" height="44.0" fill="#ffe4e6" rx="22" stroke="#fda4af" stroke-width="1.2"/>
+<text x="857.0" y="748.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">SIGSEGV, SEGV_ACCERR</text>
+<rect x="40.0" y="798.0" width="280.0" height="52.0" fill="#dbeafe" rx="8" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="180.0" y="815.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">handle_mm_fault()</text>
+<text x="180.0" y="834.4" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">dưới <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">mmap_lock</tspan> (read)</text>
+<rect x="752.0" y="802.0" width="210.0" height="44.0" fill="#ffe4e6" rx="22" stroke="#fda4af" stroke-width="1.2"/>
+<text x="857.0" y="824.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">SIGBUS, BUS_ADRERR</text>
+<rect x="75.0" y="894.0" width="210.0" height="44.0" fill="#dcfce7" rx="22" stroke="#86efac" stroke-width="1.2"/>
+<text x="180.0" y="916.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">xong: CPU chạy lại lệnh</text>
+<path d="M180.0,158.0 L180.0,184.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<path d="M180.0,242.0 L180.0,268.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<path d="M320.0,310.0 L414.0,310.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="370.0" y="298.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">có</text>
+<path d="M620.0,310.0 L746.0,310.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="686.0" y="298.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">page đã map</text>
+<rect x="752.0" y="387.0" width="210.0" height="44.0" fill="#ffe4e6" rx="22" stroke="#fda4af" stroke-width="1.2"/>
+<text x="857.0" y="409.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">SIGBUS, BUS_ADRERR</text>
+<path d="M520.0,336.0 L520.0,409.0 L746.0,409.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="636.0" y="397.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">VM_FAULT_SIGBUS</text>
+<path d="M460.0,336.0 L460.0,428.0 L326.0,428.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="393.0" y="445.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">VM_FAULT_RETRY</text>
+<path d="M180.0,346.0 L180.0,396.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="190.0" y="374.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">không: thử lại với <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">mmap_lock</tspan></text>
+<path d="M180.0,454.0 L180.0,480.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<path d="M290.0,508.0 L404.0,508.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="350.0" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">không</text>
+<path d="M630.0,508.0 L746.0,508.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="691.0" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">không</text>
+<path d="M520.0,536.0 L520.0,570.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="530.0" y="556.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">có</text>
+<path d="M690.0,602.0 L857.0,602.0 L857.0,536.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="773.5" y="590.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">lỗi</text>
+<path d="M350.0,602.0 L240.0,602.0 L240.0,644.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="295.0" y="590.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">được</text>
+<path d="M180.0,530.0 L180.0,644.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="170.0" y="590.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" dominant-baseline="middle">có</text>
+<path d="M290.0,672.0 L330.0,672.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="330" cy="672" r="3.5" fill="#334155"/>
+<path d="M330.0,672.0 L746.0,672.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="541.0" y="660.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">protection key chặn</text>
+<path d="M330.0,672.0 L330.0,748.0 L746.0,748.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="541.0" y="736.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle">VMA không cho kiểu truy cập này</text>
+<path d="M180.0,694.0 L180.0,792.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="190.0" y="746.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">được</text>
+<path d="M320.0,824.0 L746.0,824.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="536.0" y="812.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">VM_FAULT_SIGBUS</tspan> (vd. đọc quá cuối file)</text>
+<path d="M180.0,850.0 L180.0,888.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="190.0" y="872.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" dominant-baseline="middle">page đã map</text>
+<rect x="185.4" y="965.0" width="22.0" height="18.0" fill="#e0e7ff" rx="3" stroke="#818cf8" stroke-width="1"/>
+<text x="215.4" y="974.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">bước lấy lock / tìm VMA</text>
+<rect x="401.9" y="965.0" width="22.0" height="18.0" fill="#dbeafe" rx="3" stroke="#93c5fd" stroke-width="1"/>
+<text x="431.9" y="974.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">xử lý page</text>
+<rect x="533.9" y="965.0" width="22.0" height="18.0" fill="#ffe4e6" rx="3" stroke="#fda4af" stroke-width="1"/>
+<text x="563.9" y="974.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">tín hiệu gửi cho process</text>
+<rect x="752.9" y="965.0" width="22.0" height="18.0" fill="#dcfce7" rx="3" stroke="#86efac" stroke-width="1"/>
+<text x="782.9" y="974.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">xong</text>
+</svg>

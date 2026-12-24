@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Switch học địa chỉ MAC">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Switch học địa chỉ MAC</title></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Switch học địa chỉ MAC</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lab ở mục 2.1: laptop gửi SYN tới MAC của máy in, trước và sau khi switch học máy in</text>
+<text x="250.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Chưa biết máy in: flood</text>
+<rect x="145.0" y="122.0" width="210.0" height="42.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250.0" y="134.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="600" dominant-baseline="middle">Bảng MAC</text>
+<text x="250.0" y="154.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">02:..:10 -&gt; plaptop</text>
+<rect x="180.0" y="224.0" width="140.0" height="52.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250.0" y="250.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">switch</text>
+<rect x="20.0" y="230.0" width="84.0" height="40.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="62.0" y="250.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">laptop</text>
+<rect x="396.0" y="230.0" width="84.0" height="40.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="438.0" y="250.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">máy in</text>
+<rect x="208.0" y="360.0" width="84.0" height="40.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250.0" y="380.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">pc</text>
+<line x1="104.0" y1="250.0" x2="180.0" y2="250.0" stroke="#0c4a6e" stroke-width="2.5" marker-end="url(#m_blue)"/>
+<text x="142.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">SYN</text>
+<line x1="320.0" y1="250.0" x2="396.0" y2="250.0" stroke="#047857" stroke-width="2.5" marker-end="url(#m_green)"/>
+<line x1="250.0" y1="276.0" x2="250.0" y2="358.0" stroke="#ea580c" stroke-width="2.5" marker-end="url(#m_orange)"/>
+<text x="262.0" y="333.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9a3412" text-anchor="start" font-weight="600" dominant-baseline="middle">flood: pc cũng nhận</text>
+<text x="750.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đã học máy in: chỉ ra port của máy in</text>
+<rect x="645.0" y="122.0" width="210.0" height="62.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="750.0" y="134.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="600" dominant-baseline="middle">Bảng MAC</text>
+<text x="750.0" y="154.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">02:..:10 -&gt; plaptop</text>
+<text x="750.0" y="174.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">02:..:20 -&gt; pprinter</text>
+<rect x="680.0" y="224.0" width="140.0" height="52.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="750.0" y="250.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">switch</text>
+<rect x="520.0" y="230.0" width="84.0" height="40.0" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="562.0" y="250.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">laptop</text>
+<rect x="896.0" y="230.0" width="84.0" height="40.0" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="938.0" y="250.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">máy in</text>
+<rect x="708.0" y="360.0" width="84.0" height="40.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="750.0" y="380.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">pc</text>
+<line x1="604.0" y1="250.0" x2="680.0" y2="250.0" stroke="#0c4a6e" stroke-width="2.5" marker-end="url(#m_blue)"/>
+<text x="642.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">SYN</text>
+<line x1="820.0" y1="250.0" x2="896.0" y2="250.0" stroke="#047857" stroke-width="2.5" marker-end="url(#m_green)"/>
+<line x1="750.0" y1="276.0" x2="750.0" y2="360.0" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="762.0" y="333.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">không gửi</text>
+<line x1="500.0" y1="92.0" x2="500.0" y2="410.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="260.2" y1="440.0" x2="286.2" y2="440.0" stroke="#0c4a6e" stroke-width="2.5"/>
+<text x="294.2" y="440.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Frame laptop gửi</text>
+<line x1="432.2" y1="440.0" x2="458.2" y2="440.0" stroke="#047857" stroke-width="2.5"/>
+<text x="466.2" y="440.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Tới đúng đích</text>
+<line x1="582.3" y1="440.0" x2="608.3" y2="440.0" stroke="#ea580c" stroke-width="2.5"/>
+<text x="616.3" y="440.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Flood tới máy khác</text>
+</svg>

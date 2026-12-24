@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-label="Ba cây trong Integrity Check">
+<title>Ba cây trong Integrity Check</title>
+<defs>
+<marker id="head_475569_5" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="1039" height="539" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="520.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Ba cây trong Integrity Check</text>
+<text x="520.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Hai lớp khác nhau dựng ba cây ở ba thời điểm. Giữa các cây là file text dạng PUSH/POP/FILE</text>
+<rect x="20.0" y="88.0" width="1000.0" height="110.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="36.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">Trong lúc scan B</text>
+<rect x="20.0" y="212.0" width="1000.0" height="124.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="36.0" y="228.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">DoneScan của scan B</text>
+<rect x="20.0" y="350.0" width="1000.0" height="110.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="36.0" y="366.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">Khi mở report B</text>
+<rect x="55.0" y="122.0" width="220.0" height="58.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="165.0" y="142.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Kết quả scan</text>
+<text x="165.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">từng file, thứ tự bất kỳ</text>
+<rect x="365.0" y="122.0" width="270.0" height="58.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="500.0" y="142.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">FileData (RAM)</text>
+<text x="500.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">một hash mỗi file, làm lại mỗi 10 MiB</text>
+<rect x="710.0" y="122.0" width="280.0" height="58.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="850.0" y="142.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">clean_file_1..M của B</text>
+<text x="850.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">PUSH/POP/FILE, SHA-256 vào bảng integrity</text>
+<rect x="55.0" y="253.0" width="220.0" height="58.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="165.0" y="273.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">clean_file_1..N của A</text>
+<text x="165.0" y="291.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">baseline, nằm trong rptA.rpt</text>
+<rect x="365.0" y="253.0" width="270.0" height="58.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="500.0" y="273.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">TrieNode_2 so sánh (RAM)</text>
+<text x="500.0" y="291.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">hai hash mỗi file, xóa khi trùng</text>
+<rect x="710.0" y="246.0" width="280.0" height="72.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="850.0" y="264.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">rptB.rpt (squashfs)</text>
+<text x="850.0" y="282.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">database.db3, clean_file_* của B,</text>
+<text x="850.0" y="300.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">compared_report</text>
+<rect x="710.0" y="384.0" width="280.0" height="58.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="850.0" y="404.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">TrieNode_2 hiển thị (RAM)</text>
+<text x="850.0" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">state lấy từ compared_report, một thread</text>
+<rect x="365.0" y="384.0" width="270.0" height="58.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500.0" y="404.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">UI</text>
+<text x="500.0" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">số tổng, cây thư mục, danh sách file</text>
+<path d="M277.0,151.0 L363.0,151.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#head_475569_5)"/>
+<rect x="281.5" y="141.0" width="77.0" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="320.0" y="151.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">AddFile()</text>
+<path d="M637.0,151.0 L708.0,151.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#head_475569_5)"/>
+<rect x="644.8" y="141.0" width="55.4" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="672.5" y="151.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">Save()</text>
+<path d="M277.0,282.0 L363.0,282.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#head_475569_5)"/>
+<rect x="292.3" y="272.0" width="55.4" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="320.0" y="282.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">replay</text>
+<path d="M770.0,180.0 C770.0,215.5 600.0,215.5 600.0,251.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#head_475569_5)"/>
+<rect x="648.3" y="204.0" width="55.4" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="676.0" y="214.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">replay</text>
+<path d="M850.0,180.0 L850.0,244.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#head_475569_5)"/>
+<rect x="870.1" y="204.0" width="69.8" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="905.0" y="214.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">squashfs</text>
+<path d="M637.0,282.0 L708.0,282.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#head_475569_5)"/>
+<rect x="644.8" y="272.0" width="55.4" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="672.5" y="282.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">Save()</text>
+<path d="M850.0,318.0 L850.0,382.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#head_475569_5)"/>
+<rect x="881.5" y="337.0" width="77.0" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="920.0" y="347.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">mở report</text>
+<path d="M708.0,413.0 L637.0,413.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" marker-end="url(#head_475569_5)"/>
+<circle cx="305.1" cy="500" r="5" fill="#93c5fd"/>
+<text x="320.1" y="500.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">cây trong RAM</text>
+<circle cx="449.7" cy="500" r="5" fill="#fcd34d"/>
+<text x="464.7" y="500.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">file trên đĩa</text>
+<circle cx="575.2" cy="500" r="5" fill="#cbd5e1"/>
+<text x="590.2" y="500.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">dữ liệu vào và giao diện</text>
+</svg>

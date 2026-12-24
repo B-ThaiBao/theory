@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690" role="img" aria-label="10000 byte đi từ send() xuống dây">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>10000 byte đi từ send() xuống dây</title></defs>
+<rect x="0.5" y="0.5" width="999" height="689" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">10000 byte đi từ send() xuống dây</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lab ở mục 2, lần chạy mặc định: MSS 1448, RTT 20 ms, cwnd ban đầu 10 segment, số lấy từ capture ở hai đầu</text>
+<rect x="40.0" y="96.0" width="290.0" height="74.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="52.0" y="118.0" width="30.0" height="30.0" rx="15" fill="#0f172a"/>
+<text x="67.0" y="133.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<text x="96.0" y="124.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">send() chép vào hàng đợi gửi</text>
+<text x="96.0" y="146.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">tcp_sendmsg: mỗi skb tới size_goal</text>
+<line x1="185.0" y1="172.0" x2="185.0" y2="204.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#m_muted)"/>
+<rect x="40.0" y="208.0" width="290.0" height="74.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="52.0" y="230.0" width="30.0" height="30.0" rx="15" fill="#0f172a"/>
+<text x="67.0" y="245.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">2</text>
+<text x="96.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Cắt theo hạn mức gửi</text>
+<text x="96.0" y="258.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">tcp_write_xmit: 2 segment mỗi gói</text>
+<line x1="185.0" y1="284.0" x2="185.0" y2="316.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#m_muted)"/>
+<rect x="40.0" y="320.0" width="290.0" height="74.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="52.0" y="342.0" width="30.0" height="30.0" rx="15" fill="#0f172a"/>
+<text x="67.0" y="357.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">3</text>
+<text x="96.0" y="348.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Dựng header TCP</text>
+<text x="96.0" y="370.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">__tcp_transmit_skb: trên bản clone</text>
+<line x1="185.0" y1="396.0" x2="185.0" y2="428.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#m_muted)"/>
+<rect x="40.0" y="432.0" width="290.0" height="74.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="52.0" y="454.0" width="30.0" height="30.0" rx="15" fill="#0f172a"/>
+<text x="67.0" y="469.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">4</text>
+<text x="96.0" y="460.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Thêm header IP</text>
+<text x="96.0" y="482.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">ip_queue_xmit</text>
+<line x1="185.0" y1="508.0" x2="185.0" y2="540.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#m_muted)"/>
+<rect x="40.0" y="544.0" width="290.0" height="74.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="52.0" y="566.0" width="30.0" height="30.0" rx="15" fill="#0f172a"/>
+<text x="67.0" y="581.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">5</text>
+<text x="96.0" y="572.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Cắt lần cuối thành segment</text>
+<text x="96.0" y="594.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">GSO ở kernel hay TSO ở card mạng</text>
+<rect x="360.0" y="108.0" width="540.0" height="50.0" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="630.0" y="125.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">skb: seq 1 tới 10000</text>
+<text x="630.0" y="143.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10000 byte, chưa có header</text>
+<text x="912.0" y="133.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">1 skb</text>
+<rect x="360.0" y="220.0" width="150.4" height="50.0" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="435.2" y="237.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">seq 1</text>
+<text x="435.2" y="255.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2896 byte</text>
+<rect x="516.4" y="220.0" width="150.4" height="50.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="591.6" y="237.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="600" dominant-baseline="middle">seq 2897</text>
+<text x="591.6" y="255.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2896 byte</text>
+<rect x="672.8" y="220.0" width="150.4" height="50.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="748.0" y="237.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="600" dominant-baseline="middle">seq 5793</text>
+<text x="748.0" y="255.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2896 byte</text>
+<rect x="829.2" y="220.0" width="70.8" height="50.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="864.6" y="237.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="600" dominant-baseline="middle">seq 8689</text>
+<text x="864.6" y="255.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1312 byte</text>
+<text x="912.0" y="245.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">4 gói</text>
+<text x="360.0" y="284.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Bốn gói đi liền nhau, không chờ ACK. Các bước dưới theo gói đầu</text>
+<rect x="360.0" y="332.0" width="74.0" height="50.0" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="397.0" y="349.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<text x="397.0" y="367.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#92400e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">32 byte</text>
+<rect x="438.0" y="332.0" width="522.0" height="50.0" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="699.0" y="357.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">2896 byte dữ liệu</text>
+<text x="360.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#92400e" text-anchor="start" font-weight="normal" dominant-baseline="middle">port 9000 tới 49982, seq 1, ack 1, cờ PSH ACK, window 65280, Timestamps, checksum chưa tính xong</text>
+<rect x="360.0" y="444.0" width="56.0" height="50.0" rx="6" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="388.0" y="461.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<text x="388.0" y="479.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#065f46" text-anchor="middle" font-weight="normal" dominant-baseline="middle">20 byte</text>
+<rect x="420.0" y="444.0" width="74.0" height="50.0" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="457.0" y="461.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<text x="457.0" y="479.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#92400e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">32 byte</text>
+<rect x="498.0" y="444.0" width="462.0" height="50.0" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="729.0" y="469.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">2896 byte dữ liệu</text>
+<text x="360.0" y="508.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#065f46" text-anchor="start" font-weight="normal" dominant-baseline="middle">IP ID 0xef4c, gso_size 1448, gso_segs 2: một gói 2962 byte trong capture ở web server</text>
+<rect x="360.0" y="550.0" width="56.0" height="46.0" rx="6" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="388.0" y="573.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<rect x="420.0" y="550.0" width="74.0" height="46.0" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="457.0" y="573.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<rect x="498.0" y="550.0" width="156.0" height="46.0" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="576.0" y="573.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">1448 byte</text>
+<text x="507.0" y="610.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">seq 1, ID 0xef4c</text>
+<rect x="666.0" y="550.0" width="56.0" height="46.0" rx="6" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="694.0" y="573.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<rect x="726.0" y="550.0" width="74.0" height="46.0" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="763.0" y="573.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#92400e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<rect x="804.0" y="550.0" width="156.0" height="46.0" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="882.0" y="573.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">1448 byte</text>
+<text x="813.0" y="610.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">seq 1449, ID 0xef4d, PSH</text>
+<text x="360.0" y="632.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="600" dominant-baseline="middle">Mỗi segment có bản sao header: seq cộng 1448, IP ID cộng 1, PSH chỉ ở segment cuối</text>
+<rect x="213.9" y="657.5" width="26.0" height="16.0" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="247.9" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Dữ liệu của gói đầu</text>
+<rect x="401.8" y="657.5" width="26.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="435.8" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Ba gói còn lại</text>
+<rect x="551.4" y="657.5" width="26.0" height="16.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="585.4" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header TCP</text>
+<rect x="689.0" y="657.5" width="26.0" height="16.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="723.0" y="666.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header IP</text>
+</svg>

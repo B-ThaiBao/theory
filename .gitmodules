@@ -1,0 +1,3 @@
+[submodule "database/sqlite/code"]
+	path = database/sqlite/code
+	url = https://github.com/sqlite/sqlite.git

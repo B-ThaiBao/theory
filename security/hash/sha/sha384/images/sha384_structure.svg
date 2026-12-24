@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="SHA-384 dùng hàm nén của SHA-512 từ IV riêng và chỉ giữ 48 byte đầu của chaining value cuối">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">SHA-384 là SHA-512 với IV riêng, cắt còn 6 word</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Cùng padding 128 byte và cùng hàm nén 80 vòng trên word 64 bit; chỉ khác 8 word khởi tạo và số word giữ lại</text>
+<text x="40.0" y="118.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="bold" dominant-baseline="middle">Message sau padding</text>
+<rect x="250.0" y="96.0" width="150.0" height="44.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="325.0" y="109.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">M₁</text>
+<text x="325.0" y="126.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">128 byte</text>
+<rect x="420.0" y="96.0" width="150.0" height="44.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="495.0" y="109.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">M₂</text>
+<text x="495.0" y="126.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">128 byte</text>
+<text x="665.0" y="118.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">...</text>
+<rect x="760.0" y="96.0" width="200.0" height="44.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="860.0" y="109.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Block cuối</text>
+<text x="860.0" y="126.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đuôi message, 0x80, 0, độ dài</text>
+<rect x="40.0" y="196.0" width="170.0" height="58.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="125.0" y="216.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">IV của SHA-384</text>
+<text x="125.0" y="233.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8 word 64 bit</text>
+<rect x="303.0" y="203.0" width="44.0" height="44.0" rx="22" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="325.0" y="225.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C</text>
+<rect x="473.0" y="203.0" width="44.0" height="44.0" rx="22" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="495.0" y="225.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C</text>
+<rect x="813.0" y="203.0" width="44.0" height="44.0" rx="22" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="835.0" y="225.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C</text>
+<line x1="325.0" y1="140.0" x2="325.0" y2="201.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="495.0" y1="140.0" x2="495.0" y2="201.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="835.0" y1="140.0" x2="835.0" y2="201.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="210.0" y1="225.0" x2="301.0" y2="225.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="347.0" y1="225.0" x2="398.0" y2="225.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="398.0" y="208.0" width="52.0" height="34.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="424.0" y="225.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H⁽¹⁾</text>
+<line x1="450.0" y1="225.0" x2="471.0" y2="225.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="517.0" y1="225.0" x2="568.0" y2="225.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="568.0" y="208.0" width="52.0" height="34.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="594.0" y="225.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H⁽²⁾</text>
+<text x="665.0" y="225.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">...</text>
+<line x1="700.0" y1="225.0" x2="811.0" y2="225.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<text x="755.0" y="213.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">H⁽ᴺ⁻¹⁾</text>
+<path d="M 835 247 L 835 278 L 620 278 L 620 298" fill="none" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<text x="728.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H⁽ᴺ⁾</text>
+<rect x="300.0" y="300.0" width="80.0" height="40.0" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="340.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H0</text>
+<rect x="380.0" y="300.0" width="80.0" height="40.0" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="420.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H1</text>
+<rect x="460.0" y="300.0" width="80.0" height="40.0" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="500.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H2</text>
+<rect x="540.0" y="300.0" width="80.0" height="40.0" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="580.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H3</text>
+<rect x="620.0" y="300.0" width="80.0" height="40.0" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="660.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H4</text>
+<rect x="700.0" y="300.0" width="80.0" height="40.0" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="740.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H5</text>
+<rect x="780.0" y="300.0" width="80.0" height="40.0" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="820.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#64748b" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H6</text>
+<rect x="860.0" y="300.0" width="80.0" height="40.0" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="900.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#64748b" text-anchor="middle" font-weight="bold" dominant-baseline="middle">H7</text>
+<path d="M 304 352 L 304 360 L 776 360 L 776 352" fill="none" stroke="#047857" stroke-width="1.6"/>
+<text x="540.0" y="378.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#047857" text-anchor="middle" font-weight="bold" dominant-baseline="middle">giữ H0..H5 = 48 byte = digest SHA-384</text>
+<path d="M 784 352 L 784 360 L 936 360 L 936 352" fill="none" stroke="#64748b" stroke-width="1.6"/>
+<text x="860.0" y="378.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="bold" dominant-baseline="middle">bỏ 16 byte</text>
+<text x="40.0" y="320.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="bold" dominant-baseline="middle">Chaining value cuối</text>
+<text x="40.0" y="338.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">8 word = 64 byte</text>
+<rect x="40.0" y="420.0" width="920.0" height="50.0" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="500.0" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">SHA-512 đi đúng các bước trên với IV khác và giữ cả 8 word (64 byte).</text>
+<text x="500.0" y="455.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">IV của SHA-512 lấy từ căn bậc hai của 8 số nguyên tố đầu (2..19); IV của SHA-384 từ 8 số kế tiếp (23..53).</text>
+<rect x="144.5" y="488.0" width="26" height="16" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="178.5" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">block dữ liệu</text>
+<rect x="289.3" y="488.0" width="26" height="16" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="323.3" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">hàm nén</text>
+<rect x="408.7" y="488.0" width="26" height="16" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="442.7" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chaining value 8 word</text>
+<rect x="614.2" y="488.0" width="26" height="16" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+<text x="648.2" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">phần giữ lại</text>
+<rect x="752.4" y="488.0" width="26" height="16" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="786.4" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">phần bỏ đi</text>
+</svg>

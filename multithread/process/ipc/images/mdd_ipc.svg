@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Các process của MDD và kênh IPC giữa chúng">
+<title>Các process của MDD và kênh IPC giữa chúng</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_ext" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker>
+<marker id="head_soft" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="head_good" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="599" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Các process của MDD và kênh IPC giữa chúng</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Không có shared memory hay Unix socket: chỉ pipe, TCP localhost, signal, netlink và file.</text>
+<defs><marker id="m_pipe" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<defs><marker id="m_tcp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker></defs>
+<defs><marker id="m_sig" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker></defs>
+<defs><marker id="m_nl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker></defs>
+<rect x="400.0" y="92.0" width="180.0" height="52.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="490.0" y="109.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Kernel</text>
+<text x="490.0" y="130.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">netlink uevent</text>
+<rect x="40.0" y="176.0" width="210.0" height="62.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="145.0" y="198.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Electron UI</text>
+<text x="145.0" y="219.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">renderer</text>
+<rect x="40.0" y="352.0" width="210.0" height="62.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="145.0" y="374.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">LCD daemon</text>
+<text x="145.0" y="395.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">wsclient</text>
+<rect x="380.0" y="254.0" width="220.0" height="76.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="490.0" y="283.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">mdd backend</text>
+<text x="490.0" y="304.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">MsgServer :8081</text>
+<rect x="760.0" y="254.0" width="200.0" height="76.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="860.0" y="283.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">mdproxy</text>
+<text x="860.0" y="304.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">process con của backend</text>
+<rect x="760.0" y="450.0" width="200.0" height="62.0" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="860.0" y="472.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4c1d95" text-anchor="middle" font-weight="700" dominant-baseline="middle">MD Core</text>
+<text x="860.0" y="493.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">REST API :8008</text>
+<rect x="380.0" y="450.0" width="220.0" height="62.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="490.0" y="472.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">Script hỗ trợ</text>
+<text x="490.0" y="493.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gen-support-package.sh, ...</text>
+<path d="M256,207 C320,207 320,276 374,276" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-linecap="round" marker-start="url(#m_tcp)" marker-end="url(#m_tcp)"/>
+<path d="M256,383 C320,383 320,308 374,308" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-linecap="round" marker-start="url(#m_tcp)" marker-end="url(#m_tcp)"/>
+<rect x="254.3" y="231.0" width="129.5" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="319.0" y="241.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="700" dominant-baseline="middle">WebSocket :8081</text>
+<rect x="254.3" y="335.0" width="129.5" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="319.0" y="345.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="700" dominant-baseline="middle">WebSocket :8081</text>
+<path d="M490.0,150 L490.0,248" fill="none" stroke="#0891b2" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m_nl)"/>
+<rect x="439.8" y="212.0" width="100.4" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="490.0" y="222.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0891b2" text-anchor="middle" font-weight="700" dominant-baseline="middle">USB cắm, rút</text>
+<path d="M606,280 L754,280" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m_pipe)"/>
+<path d="M754,306 L606,306" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m_pipe)"/>
+<rect x="607.6" y="252.0" width="144.9" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="680.0" y="262.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#d97706" text-anchor="middle" font-weight="700" dominant-baseline="middle">stdin: request JSON</text>
+<rect x="626.9" y="314.0" width="106.2" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="680.0" y="324.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#d97706" text-anchor="middle" font-weight="700" dominant-baseline="middle">stdout, stderr</text>
+<path d="M820,336 L820,444" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m_tcp)"/>
+<path d="M900,444 L900,336" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m_tcp)"/>
+<rect x="777.9" y="362.0" width="84.3" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="372.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="700" dominant-baseline="middle">POST /file</text>
+<rect x="838.2" y="394.0" width="123.6" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="900.0" y="404.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="700" dominant-baseline="middle">webhook :11818</text>
+<path d="M580,336 C580,430 700,481 754,481" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4" marker-end="url(#m_tcp)"/>
+<rect x="619.1" y="436.0" width="89.9" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="664.0" y="446.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="700" dominant-baseline="middle">HTTP :8008</text>
+<path d="M450,336 L450,444" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m_pipe)"/>
+<path d="M530,336 L530,444" fill="none" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#m_sig)"/>
+<rect x="403.9" y="374.0" width="92.3" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="450.0" y="384.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#d97706" text-anchor="middle" font-weight="700" dominant-baseline="middle">popen, pipe</text>
+<rect x="484.3" y="400.0" width="91.5" height="20.0" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="410.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#e11d48" text-anchor="middle" font-weight="700" dominant-baseline="middle">kill(-pgid)</text>
+<rect x="400.2" y="523.0" width="179.7" height="26.0" rx="13.0" fill="#f1f5f9" stroke="#475569" stroke-width="1.2"/>
+<circle cx="414.2" cy="536.0" r="4.5" fill="#475569"/>
+<text x="425.2" y="536.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="start" font-weight="700" dominant-baseline="middle">giữa các script: flock</text>
+<line x1="60" y1="568" x2="86" y2="568" stroke="#d97706" stroke-width="2.4"/>
+<text x="96.0" y="568.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Pipe</text>
+<line x1="151.41796875" y1="568" x2="177.41796875" y2="568" stroke="#6d28d9" stroke-width="2.4"/>
+<text x="187.4" y="568.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">TCP localhost: WebSocket, HTTP</text>
+<line x1="423.9140625" y1="568" x2="449.9140625" y2="568" stroke="#e11d48" stroke-width="2.4" stroke-dasharray="5 4"/>
+<text x="459.9" y="568.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Signal</text>
+<line x1="527.8515625" y1="568" x2="553.8515625" y2="568" stroke="#0891b2" stroke-width="2.4"/>
+<text x="563.9" y="568.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Netlink</text>
+<line x1="637.66796875" y1="568" x2="663.66796875" y2="568" stroke="#475569" stroke-width="2.4"/>
+<text x="673.7" y="568.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">File + flock</text>
+</svg>

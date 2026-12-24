@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Hard link giữa các bản hệ điều hành trên p3">
+<title>Hard link giữa các bản hệ điều hành trên p3</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Hard link giữa các bản hệ điều hành trên p3</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Tên thư mục bên trái, inode của filesystem.squashfs bên phải, kèm số link. Lab ở mục 13.1.</text>
+<text x="180.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Sau build</text>
+<text x="180.0" y="120.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đã dùng 120 MiB</text>
+<rect x="30.0" y="140.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="80.0" y="162.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">factory</text>
+<rect x="30.0" y="202.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="80.0" y="224.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">current</text>
+<rect x="30.0" y="264.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="80.0" y="286.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">previous</text>
+<rect x="200.0" y="140.0" width="130.0" height="56.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="265.0" y="159.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 15 (v1)</text>
+<text x="265.0" y="176.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">links 3</text>
+<path d="M 132.0 162.0 L 196.0 154.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 132.0 224.0 L 196.0 168.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 132.0 286.0 L 196.0 182.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="500.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Sau nâng cấp 1</text>
+<text x="500.0" y="120.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đã dùng 240 MiB</text>
+<rect x="350.0" y="140.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="400.0" y="162.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">factory</text>
+<rect x="350.0" y="202.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="400.0" y="224.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">previous</text>
+<rect x="350.0" y="264.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="400.0" y="286.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">exec</text>
+<rect x="350.0" y="326.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="400.0" y="348.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">current</text>
+<rect x="520.0" y="140.0" width="130.0" height="56.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="585.0" y="159.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 15 (v1)</text>
+<text x="585.0" y="176.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">links 3</text>
+<rect x="520.0" y="230.0" width="130.0" height="56.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="585.0" y="249.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 18 (v2)</text>
+<text x="585.0" y="266.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">links 1</text>
+<path d="M 452.0 162.0 L 516.0 154.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 452.0 224.0 L 516.0 168.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 452.0 286.0 L 516.0 182.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 452.0 348.0 L 516.0 258.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="820.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Sau nâng cấp 2</text>
+<text x="820.0" y="120.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đã dùng 360 MiB</text>
+<rect x="670.0" y="140.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="720.0" y="162.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">factory</text>
+<rect x="670.0" y="202.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="720.0" y="224.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">previous</text>
+<rect x="670.0" y="264.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="720.0" y="286.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">exec</text>
+<rect x="670.0" y="326.0" width="100.0" height="44.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="720.0" y="348.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">current</text>
+<rect x="840.0" y="140.0" width="130.0" height="56.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="905.0" y="159.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 15 (v1)</text>
+<text x="905.0" y="176.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">links 1</text>
+<rect x="840.0" y="230.0" width="130.0" height="56.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="905.0" y="249.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 18 (v2)</text>
+<text x="905.0" y="266.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">links 2</text>
+<rect x="840.0" y="320.0" width="130.0" height="56.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="905.0" y="339.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode 21 (v3)</text>
+<text x="905.0" y="356.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">links 1</text>
+<path d="M 772.0 162.0 L 836.0 168.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 772.0 224.0 L 836.0 248.7" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 772.0 286.0 L 836.0 267.3" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 772.0 348.0 L 836.0 348.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="500.0" y="400.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mv đổi tên thư mục, không đổi inode. Block của một bản chỉ được trả khi tên cuối cùng của nó bị xoá.</text>
+<rect x="326.0" y="426.0" width="18.0" height="16.0" rx="3" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="350.0" y="434.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">thư mục trên p3</text>
+<rect x="468.9" y="426.0" width="18.0" height="16.0" rx="3" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="492.9" y="434.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">inode của filesystem.squashfs</text>
+</svg>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="628" viewBox="0 0 1000 628" role="img" aria-label="Từ mm_struct tới từng page">
+<title>Từ mm_struct tới từng page</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="headm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="627" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Từ mm_struct tới từng page</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Mỗi dòng của /proc/&lt;pid&gt;/maps là một vm_area_struct, kernel tìm nó qua maple tree</text>
+<text x="494.0" y="100.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">vm_area_struct</text>
+<text x="494.0" y="118.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle">địa chỉ thấp ở trên</text>
+<text x="723.0" y="100.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">anon_vma</text>
+<text x="723.0" y="118.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle">và page anonymous</text>
+<text x="901.0" y="100.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">struct file</text>
+<text x="901.0" y="118.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle">→ inode → page cache</text>
+<rect x="376.0" y="140.0" width="236.0" height="72.0" fill="#dbeafe" rx="8" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="388.0" y="158.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">r-xp  /usr/bin/demo</text>
+<text x="388.0" y="180.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>vm_file</tspan><tspan> = demo</tspan></text>
+<text x="388.0" y="199.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>anon_vma</tspan><tspan> = NULL</tspan></text>
+<rect x="376.0" y="226.0" width="236.0" height="72.0" fill="#dbeafe" rx="8" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="388.0" y="244.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">rw-p  [heap]</text>
+<text x="388.0" y="266.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>vm_file</tspan><tspan> = NULL</tspan></text>
+<text x="388.0" y="285.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>anon_vma</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif"> có</tspan></text>
+<rect x="376.0" y="312.0" width="236.0" height="72.0" fill="#dbeafe" rx="8" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="388.0" y="330.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">rw-p  data.bin (MAP_PRIVATE)</text>
+<text x="388.0" y="352.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>vm_file</tspan><tspan> = data.bin</tspan></text>
+<text x="388.0" y="371.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>anon_vma</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif"> có (page đã ghi)</tspan></text>
+<rect x="376.0" y="398.0" width="236.0" height="72.0" fill="#dbeafe" rx="8" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="388.0" y="416.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">rw-p  [stack]</text>
+<text x="388.0" y="438.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>vm_flags</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif"> có </tspan><tspan>VM_GROWSDOWN</tspan></text>
+<text x="388.0" y="457.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle"><tspan>anon_vma</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif"> có</tspan></text>
+<rect x="826.0" y="156.0" width="150.0" height="48.0" fill="#dcfce7" rx="8" stroke="#86efac" stroke-width="1.5"/>
+<text x="836.0" y="172.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">demo</text>
+<rect x="836.0" y="184.5" width="11.0" height="11.0" fill="#bbf7d0" rx="2" stroke="#4ade80" stroke-width="1"/>
+<rect x="851.0" y="184.5" width="11.0" height="11.0" fill="#bbf7d0" rx="2" stroke="#4ade80" stroke-width="1"/>
+<rect x="866.0" y="184.5" width="11.0" height="11.0" fill="#bbf7d0" rx="2" stroke="#4ade80" stroke-width="1"/>
+<text x="884.0" y="190.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start" dominant-baseline="middle">page của file</text>
+<circle cx="603.0" cy="180.0" r="3" fill="#334155"/>
+<line x1="603.0" y1="180.0" x2="822.0" y2="180.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="642.0" y="261.0" width="162.0" height="48.0" fill="#fef3c7" rx="8" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="652.0" y="277.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">anon_vma</text>
+<rect x="652.0" y="289.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<rect x="667.0" y="289.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<rect x="682.0" y="289.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<text x="700.0" y="295.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start" dominant-baseline="middle">page anonymous</text>
+<circle cx="603.0" cy="285.0" r="3" fill="#334155"/>
+<line x1="603.0" y1="285.0" x2="638.0" y2="285.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="826.0" y="328.0" width="150.0" height="48.0" fill="#dcfce7" rx="8" stroke="#86efac" stroke-width="1.5"/>
+<text x="836.0" y="344.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">data.bin</text>
+<rect x="836.0" y="356.5" width="11.0" height="11.0" fill="#bbf7d0" rx="2" stroke="#4ade80" stroke-width="1"/>
+<rect x="851.0" y="356.5" width="11.0" height="11.0" fill="#bbf7d0" rx="2" stroke="#4ade80" stroke-width="1"/>
+<rect x="866.0" y="356.5" width="11.0" height="11.0" fill="#bbf7d0" rx="2" stroke="#4ade80" stroke-width="1"/>
+<text x="884.0" y="362.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start" dominant-baseline="middle">page của file</text>
+<circle cx="603.0" cy="352.0" r="3" fill="#334155"/>
+<line x1="603.0" y1="352.0" x2="822.0" y2="352.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="642.0" y="364.0" width="162.0" height="48.0" fill="#fef3c7" rx="8" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="652.0" y="380.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">anon_vma</text>
+<rect x="652.0" y="392.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<rect x="667.0" y="392.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<rect x="682.0" y="392.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<text x="700.0" y="398.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start" dominant-baseline="middle">page anonymous</text>
+<circle cx="603.0" cy="371.0" r="3" fill="#334155"/>
+<path d="M603.0,371.0 C620.5,371.0 620.5,388.0 638.0,388.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="642.0" y="433.0" width="162.0" height="48.0" fill="#fef3c7" rx="8" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="652.0" y="449.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">anon_vma</text>
+<rect x="652.0" y="461.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<rect x="667.0" y="461.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<rect x="682.0" y="461.5" width="11.0" height="11.0" fill="#fde68a" rx="2" stroke="#f59e0b" stroke-width="1"/>
+<text x="700.0" y="467.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="start" dominant-baseline="middle">page anonymous</text>
+<circle cx="603.0" cy="457.0" r="3" fill="#334155"/>
+<path d="M603.0,457.0 C620.5,457.0 620.5,457.0 638.0,457.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="274.0" y="191.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">maple tree</text>
+<rect x="226.0" y="205.0" width="96.0" height="200.0" fill="#e0e7ff" rx="8" stroke="#818cf8" stroke-width="1.5"/>
+<text x="236.0" y="230.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle">[A1, A2)</text>
+<circle cx="312.0" cy="230.0" r="3" fill="#334155"/>
+<line x1="312.0" y1="230.0" x2="322.0" y2="230.0" stroke="#334155" stroke-width="2"/>
+<path d="M322.0,230.0 C347.0,230.0 347.0,176.0 372.0,176.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="226.0" y1="255.0" x2="322.0" y2="255.0" stroke="#a5b4fc" stroke-width="1"/>
+<text x="236.0" y="280.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle">[B1, B2)</text>
+<circle cx="312.0" cy="280.0" r="3" fill="#334155"/>
+<line x1="312.0" y1="280.0" x2="322.0" y2="280.0" stroke="#334155" stroke-width="2"/>
+<path d="M322.0,280.0 C347.0,280.0 347.0,262.0 372.0,262.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="226.0" y1="305.0" x2="322.0" y2="305.0" stroke="#a5b4fc" stroke-width="1"/>
+<text x="236.0" y="330.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle">[C1, C2)</text>
+<circle cx="312.0" cy="330.0" r="3" fill="#334155"/>
+<line x1="312.0" y1="330.0" x2="322.0" y2="330.0" stroke="#334155" stroke-width="2"/>
+<path d="M322.0,330.0 C347.0,330.0 347.0,348.0 372.0,348.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<line x1="226.0" y1="355.0" x2="322.0" y2="355.0" stroke="#a5b4fc" stroke-width="1"/>
+<text x="236.0" y="380.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle">[D1, D2)</text>
+<circle cx="312.0" cy="380.0" r="3" fill="#334155"/>
+<line x1="312.0" y1="380.0" x2="322.0" y2="380.0" stroke="#334155" stroke-width="2"/>
+<path d="M322.0,380.0 C347.0,380.0 347.0,434.0 372.0,434.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="274.0" y="423.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">khóa là dải địa chỉ,</text>
+<text x="274.0" y="441.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" dominant-baseline="middle">giữ theo thứ tự địa chỉ</text>
+<rect x="24.0" y="251.0" width="160.0" height="150.0" fill="#e0e7ff" rx="8" stroke="#818cf8" stroke-width="1.5"/>
+<text x="36.0" y="270.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" dominant-baseline="middle" font-weight="700">struct mm_struct</text>
+<line x1="24.0" y1="284.0" x2="184.0" y2="284.0" stroke="#a5b4fc" stroke-width="1"/>
+<text x="36.0" y="305.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle">mm_mt</text>
+<text x="36.0" y="322.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="start" dominant-baseline="middle">cây chứa các VMA</text>
+<text x="36.0" y="345.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle">map_count = 4</text>
+<text x="36.0" y="366.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle">mmap_lock</text>
+<text x="36.0" y="387.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" dominant-baseline="middle">mmap_base</text>
+<circle cx="174.0" cy="305.0" r="3" fill="#334155"/>
+<line x1="174.0" y1="305.0" x2="222.0" y2="305.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<path d="M380,480 Q380,488 390,488 L484.0,488 Q494.0,488 494.0,496 Q494.0,488 504.0,488 L598,488 Q608,488 608,480" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="494.0" y="514.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan>Mọi VMA đều có </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">vm_start, vm_end, vm_flags,</tspan></text>
+<text x="494.0" y="532.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">vm_pgoff, vm_file, anon_vma, vm_ops</text>
+<rect x="123.7" y="557.0" width="22.0" height="18.0" fill="#e0e7ff" rx="3" stroke="#818cf8" stroke-width="1"/>
+<text x="153.7" y="566.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">mm_struct và maple tree</text>
+<rect x="348.0" y="557.0" width="22.0" height="18.0" fill="#dbeafe" rx="3" stroke="#93c5fd" stroke-width="1"/>
+<text x="378.0" y="566.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">VMA</text>
+<rect x="437.0" y="557.0" width="22.0" height="18.0" fill="#dcfce7" rx="3" stroke="#86efac" stroke-width="1"/>
+<text x="467.0" y="566.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">file và page cache</text>
+<rect x="615.8" y="557.0" width="22.0" height="18.0" fill="#fef3c7" rx="3" stroke="#fcd34d" stroke-width="1"/>
+<text x="645.8" y="566.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">bộ nhớ anonymous</text>
+<circle cx="803.4" cy="566.0" r="3" fill="#334155"/>
+<line x1="803.4" y1="566.0" x2="820.4" y2="566.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="830.4" y="566.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">con trỏ</text>
+<text x="500.0" y="600.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Page table nối từng page ảo với page vật lý (paging.md); VMA chỉ mô tả dải địa chỉ và quyền.</text>
+</svg>

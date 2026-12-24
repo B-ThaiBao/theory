@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="690" viewBox="0 0 1040 690" role="img" aria-label="Các trạng thái của __readers trong glibc 2.35">
+<title>Các trạng thái của __readers trong glibc 2.35</title>
+<defs>
+<marker id="head_312e81" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#312e81"/></marker><marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="head_9f1239" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="1039" height="689" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="520.0" y="34.0" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21">Các trạng thái của </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="20.5">__readers</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21"> trong glibc 2.35</tspan></text>
+<text x="520.0" y="62.0" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">Một word 32 bit quyết định ai đang giữ rwlock. Số hiệu #1-#8 lấy từ comment đầu </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5">nptl/pthread_rwlock_common.c</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">.</tspan></text>
+<rect x="120.0" y="84.0" width="380.0" height="34.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="310.0" y="101.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">R: số khóa đọc, bit 3-31</tspan></text>
+<rect x="500.0" y="84.0" width="140.0" height="34.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="570.0" y="101.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">RW, bit 2 (giá trị 4)</tspan></text>
+<rect x="640.0" y="84.0" width="140.0" height="34.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="710.0" y="101.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">WL, bit 1 (giá trị 2)</tspan></text>
+<rect x="780.0" y="84.0" width="140.0" height="34.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="850.0" y="101.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">WP, bit 0 (giá trị 1)</tspan></text>
+<text x="60.0" y="182.0" fill="#475569" text-anchor="start" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">Giai đoạn đọc (WP 0)</tspan></text>
+<text x="60.0" y="422.0" fill="#475569" text-anchor="start" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">Giai đoạn ghi (WP 1)</tspan></text>
+<rect x="60.0" y="200.0" width="160.0" height="80.0" rx="12" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="140.0" y="221.0" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">#1</tspan></text>
+<text x="140.0" y="240.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5">0x00</tspan></text>
+<text x="140.0" y="259.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">rỗi</tspan></text>
+<rect x="320.0" y="200.0" width="160.0" height="80.0" rx="12" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="400.0" y="221.0" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">#2</tspan></text>
+<text x="400.0" y="240.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">R &gt; 0</tspan></text>
+<text x="400.0" y="259.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">reader đang giữ</tspan></text>
+<rect x="580.0" y="200.0" width="160.0" height="80.0" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="660.0" y="221.0" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">#4</tspan></text>
+<text x="660.0" y="240.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">R &gt; 0, WL</tspan></text>
+<text x="660.0" y="259.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">writer chờ reader ra</tspan></text>
+<rect x="840.0" y="200.0" width="160.0" height="80.0" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="920.0" y="221.0" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">#4a</tspan></text>
+<text x="920.0" y="240.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">R &gt; 0, RW, WL</tspan></text>
+<text x="920.0" y="259.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">reader mới cũng chờ</tspan></text>
+<rect x="60.0" y="440.0" width="160.0" height="80.0" rx="12" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="140.0" y="461.0" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">#5</tspan></text>
+<text x="140.0" y="480.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5">0x01</tspan></text>
+<text x="140.0" y="499.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">rỗi, vẫn giai đoạn ghi</tspan></text>
+<rect x="320.0" y="440.0" width="160.0" height="80.0" rx="12" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="400.0" y="461.0" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">#8</tspan></text>
+<text x="400.0" y="480.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">R &gt; 0, WL, WP</tspan></text>
+<text x="400.0" y="499.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">writer giữ, reader chờ</tspan></text>
+<rect x="580.0" y="440.0" width="160.0" height="80.0" rx="12" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="660.0" y="461.0" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">#7</tspan></text>
+<text x="660.0" y="480.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5">0x03</tspan></text>
+<text x="660.0" y="499.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13">writer đang giữ</tspan></text>
+<path d="M220,222 L318,222" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="246.0" y="200.0" width="48.1" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="270.0" y="210.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">rdlock</tspan></text>
+<path d="M320,262 L222,262" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="238.0" y="264.0" width="63.9" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="270.0" y="274.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">rdunlock</tspan></text>
+<path d="M480,222 L578,222" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="504.7" y="200.0" width="50.6" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="530.0" y="210.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">wrlock</tspan></text>
+<path d="M580,262 L482,262" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="501.0" y="264.0" width="58.0" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="530.0" y="274.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">hết hạn</tspan></text>
+<path d="M630,198 C630,150 710,150 710,198" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="607.3" y="140.0" width="125.5" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="670.0" y="150.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">rdlock, kind 0 và 1</tspan></text>
+<path d="M740,240 L838,240" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="742.7" y="218.0" width="94.5" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="790.0" y="228.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">rdlock, kind 2</tspan></text>
+<path d="M660,282 L660,438" fill="none" stroke="#9f1239" stroke-width="2" marker-end="url(#head_9f1239)"/>
+<path d="M920,282 C920,380 760,400 715,438" fill="none" stroke="#9f1239" stroke-width="2" marker-end="url(#head_9f1239)"/>
+<rect x="685.0" y="326.0" width="125.9" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="748.0" y="336.0" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">reader cuối unlock</tspan></text>
+<path d="M400,438 L400,282" fill="none" stroke="#312e81" stroke-width="2" marker-end="url(#head_312e81)"/>
+<rect x="366.8" y="350.0" width="66.4" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="400.0" y="360.0" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">wrunlock</tspan></text>
+<path d="M215,438 C250,400 290,330 335,284" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="136.1" y="382.0" width="107.7" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="190.0" y="392.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">rdlock (qua #6)</tspan></text>
+<path d="M578,480 L482,480" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="506.0" y="458.0" width="48.1" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="530.0" y="468.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">rdlock</tspan></text>
+<path d="M742,458 C792,458 792,502 742,502" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="802.0" y="462.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">wrunlock, kind 1 và 2:</tspan></text>
+<text x="802.0" y="480.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">bàn giao giữa writer,</tspan></text>
+<text x="802.0" y="498.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">cả ở #7 lẫn #8</tspan></text>
+<path d="M160,522 L160,552 L605,552 L605,524" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="364.7" y="542.0" width="50.6" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="390.0" y="552.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">wrlock</tspan></text>
+<path d="M655,522 L655,580 L110,580 L110,524" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="326.0" y="570.0" width="128.1" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="390.0" y="580.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">wrunlock khi R = 0</tspan></text>
+<path d="M60,240 L40,240 L40,610 L715,610 L715,524" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<rect x="304.1" y="600.0" width="171.9" height="20" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="390.0" y="610.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">wrlock khi R = 0 (qua #3)</tspan></text>
+<rect x="37.7" y="652" width="22" height="16" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="67.7" y="660.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Rỗi</tspan></text>
+<rect x="123.5" y="652" width="22" height="16" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="153.5" y="660.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Reader giữ</tspan></text>
+<rect x="257.0" y="652" width="22" height="16" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="287.0" y="660.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Writer chờ</tspan></text>
+<rect x="387.6" y="652" width="22" height="16" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="417.6" y="660.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Writer giữ</tspan></text>
+<path d="M515.0,660 L545.0,660" fill="none" stroke="#9f1239" stroke-width="2" marker-end="url(#head_9f1239)"/>
+<text x="555.0" y="660.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Bàn giao giai đoạn cho writer</tspan></text>
+<path d="M774.5,660 L804.5,660" fill="none" stroke="#312e81" stroke-width="2" marker-end="url(#head_312e81)"/>
+<text x="814.5" y="660.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Bàn giao giai đoạn cho reader</tspan></text>
+</svg>

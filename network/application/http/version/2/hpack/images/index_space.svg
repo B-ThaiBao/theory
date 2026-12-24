@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="524" viewBox="0 0 1000 524" role="img" aria-label="Bảng động qua ba request của C.3">
+<defs><marker id="m_ea580c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><title>Bảng động qua ba request của C.3</title></defs>
+<rect x="0.5" y="0.5" width="999" height="523" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Bảng động qua ba request của C.3</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Ví dụ C.3 của RFC 7541. Khối xám là cả 61 entry của bảng tĩnh. Mỗi ô màu là một entry của bảng động, ghi index, field và kích thước, và cùng một entry giữ cùng</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">màu ở mọi hàng.</text>
+<text x="40.0" y="128.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Sau C.3.1 (khối 20 byte), bảng động 57 byte</text>
+<rect x="40.0" y="144.0" width="150.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="115.0" y="166.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">bảng tĩnh</text>
+<text x="115.0" y="186.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">index 1-61</text>
+<rect x="210.0" y="144.0" width="236.0" height="62.0" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="222.0" y="161.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">index 62</text>
+<text x="434.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">57 byte</text>
+<text x="222.0" y="185.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">:authority: www.example.com</text>
+<text x="40.0" y="256.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Sau C.3.2 (khối 14 byte), bảng động 110 byte</text>
+<rect x="40.0" y="272.0" width="150.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="115.0" y="294.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">bảng tĩnh</text>
+<text x="115.0" y="314.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">index 1-61</text>
+<rect x="210.0" y="272.0" width="236.0" height="62.0" rx="8" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="222.0" y="289.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">index 62</text>
+<text x="434.0" y="289.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">53 byte</text>
+<text x="222.0" y="313.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">cache-control: no-cache</text>
+<rect x="460.0" y="272.0" width="236.0" height="62.0" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="472.0" y="289.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">index 63</text>
+<text x="684.0" y="289.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">57 byte</text>
+<text x="472.0" y="313.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">:authority: www.example.com</text>
+<text x="40.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Sau C.3.3 (khối 29 byte), bảng động 164 byte</text>
+<rect x="40.0" y="400.0" width="150.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="115.0" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">bảng tĩnh</text>
+<text x="115.0" y="442.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">index 1-61</text>
+<rect x="210.0" y="400.0" width="236.0" height="62.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="222.0" y="417.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">index 62</text>
+<text x="434.0" y="417.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">54 byte</text>
+<text x="222.0" y="441.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">custom-key: custom-value</text>
+<rect x="460.0" y="400.0" width="236.0" height="62.0" rx="8" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="472.0" y="417.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">index 63</text>
+<text x="684.0" y="417.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">53 byte</text>
+<text x="472.0" y="441.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">cache-control: no-cache</text>
+<rect x="710.0" y="400.0" width="236.0" height="62.0" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="722.0" y="417.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">index 64</text>
+<text x="934.0" y="417.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">57 byte</text>
+<text x="722.0" y="441.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">:authority: www.example.com</text>
+<line x1="328.0" y1="209.0" x2="578.0" y2="269.0" stroke="#ea580c" stroke-width="2" marker-end="url(#m_ea580c)"/>
+<line x1="578.0" y1="337.0" x2="828.0" y2="397.0" stroke="#ea580c" stroke-width="2" marker-end="url(#m_ea580c)"/>
+<rect x="146.2" y="477.0" width="18.0" height="18.0" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="172.2" y="486.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">61 entry của bảng tĩnh</text>
+<rect x="337.4" y="477.0" width="18.0" height="18.0" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="363.4" y="486.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">:authority</text>
+<rect x="458.9" y="477.0" width="18.0" height="18.0" rx="3" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="484.9" y="486.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">cache-control</text>
+<rect x="601.8" y="477.0" width="18.0" height="18.0" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="627.8" y="486.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">custom-key</text>
+<line x1="732.5" y1="486.0" x2="754.5" y2="486.0" stroke="#ea580c" stroke-width="2" marker-end="url(#m_ea580c)"/>
+<text x="762.5" y="486.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">vị trí mới của :authority</text>
+</svg>

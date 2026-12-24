@@ -1,0 +1,7 @@
+label: dos
+unit: sectors
+sector-size: 512
+
+start=32768, size=23967744, type=7
+start=24000512, size=1998848, type=ef, bootable
+start=25999360, type=83

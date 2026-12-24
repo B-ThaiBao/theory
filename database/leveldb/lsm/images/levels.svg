@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="480" viewBox="0 0 1080 480" role="img" aria-label="Dải key của các file theo level">
+<title>Dải key của các file theo level</title>
+<defs>
+</defs>
+<rect x="0.5" y="0.5" width="1079" height="479" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="364.1" y="34.0" font-size="21" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">Dải key của các file theo level</tspan></text>
+<text x="294.1" y="62.0" font-size="13" fill="#64748b" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">Database của lab mục 5.1: 58000 lần Put key ngẫu nhiên, value 1000 byte.</tspan></text>
+<rect x="110.0" y="96.0" width="730.0" height="60.0" rx="0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<rect x="110.0" y="166.0" width="730.0" height="60.0" rx="0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<rect x="110.0" y="236.0" width="730.0" height="60.0" rx="0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<rect x="110.0" y="306.0" width="730.0" height="34.0" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="110.0" y1="92" x2="110.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="183.0" y1="92" x2="183.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="256.0" y1="92" x2="256.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="329.0" y1="92" x2="329.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="402.0" y1="92" x2="402.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="475.0" y1="92" x2="475.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="548.0" y1="92" x2="548.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="621.0" y1="92" x2="621.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="694.0" y1="92" x2="694.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="767.0" y1="92" x2="767.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="840.0" y1="92" x2="840.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="110.04" y="104" width="729.50" height="22" rx="2" fill="#bae6fd" stroke="#ffffff" stroke-width="1"/>
+<text x="463.2" y="115.0" font-size="11" fill="#0c4a6e" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#60</tspan></text>
+<rect x="110.07" y="130" width="729.78" height="22" rx="2" fill="#bae6fd" stroke="#ffffff" stroke-width="1"/>
+<text x="463.3" y="141.0" font-size="11" fill="#0c4a6e" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#55</tspan></text>
+<text x="74.0" y="126.0" font-size="15" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">L0</tspan></text>
+<rect x="544.65" y="196" width="62.02" height="22" rx="2" fill="#c7d2fe" stroke="#ffffff" stroke-width="1"/>
+<text x="564.1" y="207.0" font-size="11" fill="#312e81" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#61</tspan></text>
+<rect x="606.69" y="196" width="62.12" height="22" rx="2" fill="#c7d2fe" stroke="#ffffff" stroke-width="1"/>
+<text x="626.1" y="207.0" font-size="11" fill="#312e81" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#62</tspan></text>
+<rect x="668.84" y="196" width="63.19" height="22" rx="2" fill="#c7d2fe" stroke="#ffffff" stroke-width="1"/>
+<text x="688.8" y="207.0" font-size="11" fill="#312e81" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#63</tspan></text>
+<rect x="731.04" y="196" width="4" height="22" fill="#c7d2fe" stroke="#312e81" stroke-width="1"/>
+<line x1="733.04" y1="187" x2="733.04" y2="195" stroke="#312e81" stroke-width="1.2"/>
+<text x="721.4" y="179.0" font-size="11" fill="#312e81" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#64</tspan></text>
+<rect x="734.06" y="196" width="62.53" height="22" rx="2" fill="#c7d2fe" stroke="#ffffff" stroke-width="1"/>
+<text x="753.7" y="207.0" font-size="11" fill="#312e81" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#65</tspan></text>
+<text x="74.0" y="207.0" font-size="15" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">L1</tspan></text>
+<rect x="110.01" y="266" width="31.02" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="113.9" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#69</tspan></text>
+<rect x="141.04" y="266" width="30.82" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="144.8" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#70</tspan></text>
+<rect x="171.87" y="266" width="31.37" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="175.9" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#72</tspan></text>
+<rect x="203.26" y="266" width="31.70" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="207.5" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#73</tspan></text>
+<rect x="234.96" y="266" width="31.83" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="239.3" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#75</tspan></text>
+<rect x="266.81" y="266" width="30.51" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="270.5" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#76</tspan></text>
+<rect x="297.34" y="266" width="30.65" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="301.1" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#78</tspan></text>
+<rect x="328.01" y="266" width="30.36" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="331.6" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#79</tspan></text>
+<rect x="358.41" y="266" width="31.46" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="362.5" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#81</tspan></text>
+<rect x="389.88" y="266" width="30.36" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="393.4" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#82</tspan></text>
+<rect x="420.24" y="266" width="31.31" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="424.3" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#84</tspan></text>
+<rect x="451.56" y="266" width="30.68" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="455.3" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#85</tspan></text>
+<rect x="482.26" y="266" width="31.33" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="486.3" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#87</tspan></text>
+<rect x="513.61" y="266" width="30.84" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="517.4" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#88</tspan></text>
+<rect x="544.46" y="266" width="62.43" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="564.1" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#89</tspan></text>
+<rect x="606.89" y="266" width="66.43" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="628.5" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#44</tspan></text>
+<rect x="673.41" y="266" width="60.64" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="692.1" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#45</tspan></text>
+<rect x="734.09" y="266" width="62.34" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="753.7" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#46</tspan></text>
+<rect x="796.46" y="266" width="31.20" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<text x="800.5" y="277.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#67</tspan></text>
+<rect x="827.67" y="266" width="12.33" height="22" rx="2" fill="#99f6e4" stroke="#ffffff" stroke-width="1"/>
+<line x1="833.83" y1="257" x2="833.83" y2="265" stroke="#134e4a" stroke-width="1.2"/>
+<text x="822.2" y="249.0" font-size="11" fill="#134e4a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">#68</tspan></text>
+<text x="74.0" y="277.0" font-size="15" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">L2</tspan></text>
+<text x="47.8" y="323.0" font-size="15" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">L3-L6</tspan></text>
+<text x="457.6" y="323.0" font-size="13" fill="#64748b" dominant-baseline="middle" xml:space="preserve" font-style="italic"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">trống</tspan></text>
+<text x="866.0" y="117.0" font-size="13" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">2 file, 7.87 MiB</tspan></text>
+<text x="866.0" y="136.0" font-size="12.5" fill="#64748b" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">compaction khi đủ 4 file</tspan></text>
+<text x="866.0" y="198.0" font-size="13" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">5 file, 8.13 MiB</tspan></text>
+<text x="866.0" y="217.0" font-size="12.5" fill="#64748b" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">giới hạn 10 MiB</tspan></text>
+<text x="866.0" y="268.0" font-size="13" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">20 file, 39.07 MiB</tspan></text>
+<text x="866.0" y="287.0" font-size="12.5" fill="#64748b" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">giới hạn 100 MiB</tspan></text>
+<text x="866.0" y="323.0" font-size="13" fill="#0f172a" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700">0 file</tspan></text>
+<line x1="110" y1="358" x2="840" y2="358" stroke="#64748b" stroke-width="1.2"/>
+<line x1="110.0" y1="358" x2="110.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="106.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">0</tspan></text>
+<line x1="183.0" y1="358" x2="183.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="179.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">1</tspan></text>
+<line x1="256.0" y1="358" x2="256.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="252.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">2</tspan></text>
+<line x1="329.0" y1="358" x2="329.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="325.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">3</tspan></text>
+<line x1="402.0" y1="358" x2="402.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="398.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">4</tspan></text>
+<line x1="475.0" y1="358" x2="475.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="471.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">5</tspan></text>
+<line x1="548.0" y1="358" x2="548.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="544.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">6</tspan></text>
+<line x1="621.0" y1="358" x2="621.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="617.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">7</tspan></text>
+<line x1="694.0" y1="358" x2="694.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="690.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">8</tspan></text>
+<line x1="767.0" y1="358" x2="767.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="763.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">9</tspan></text>
+<line x1="840.0" y1="358" x2="840.0" y2="364" stroke="#64748b" stroke-width="1.2"/>
+<text x="832.0" y="376.0" font-size="12.5" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">10</tspan></text>
+<text x="385.3" y="402.0" font-size="13" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">key (16 chữ số), đơn vị 10¹⁵</tspan></text>
+<rect x="175.1" y="437.0" width="26.0" height="18.0" rx="4" fill="#bae6fd" stroke="none" stroke-width="1.5"/>
+<text x="211.1" y="446.0" font-size="13" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">L0</tspan></text>
+<rect x="254.6" y="437.0" width="26.0" height="18.0" rx="4" fill="#c7d2fe" stroke="none" stroke-width="1.5"/>
+<text x="290.6" y="446.0" font-size="13" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">L1</tspan></text>
+<rect x="334.1" y="437.0" width="26.0" height="18.0" rx="4" fill="#99f6e4" stroke="none" stroke-width="1.5"/>
+<text x="370.1" y="446.0" font-size="13" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">L2</tspan></text>
+<text x="413.6" y="446.0" font-size="13" fill="#334155" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">Mỗi thanh là một file </tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-weight="400">.ldb</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400">, từ key nhỏ nhất tới key lớn nhất; nhãn là số file</tspan></text>
+</svg>

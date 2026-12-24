@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" aria-label="Bốn vòng khứ hồi trước byte đầu tiên">
+<defs><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><title>Bốn vòng khứ hồi trước byte đầu tiên</title></defs>
+<rect x="0.5" y="0.5" width="999" height="659" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Bốn vòng khứ hồi trước byte đầu tiên</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Request HTTPS mới với TLS 1.3 qua RTT 50 ms. Mốc thời gian đo bằng curl ở mục 6.</text>
+<text x="330" y="96" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Client c</text>
+<text x="820" y="96" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Server s</text>
+<text x="820" y="114" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">DNS, TCP, TLS, HTTP</text>
+<path d="M330,122 L330,577.4" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M820,122 L820,577.4" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,128 L820,180.5" fill="none" stroke="#4c1d95" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="575" y="142.25" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="normal" dominant-baseline="middle">DNS: hỏi demo.lab</text>
+<path d="M820,180.5 L330,233" fill="none" stroke="#4c1d95" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="575" y="194.75" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trả lời 10.0.2.2</text>
+<path d="M330,235.1 L820,287.6" fill="none" stroke="#0c4a6e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mb)"/>
+<text x="575" y="249.35" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">SYN</text>
+<path d="M820,287.6 L330,340.1" fill="none" stroke="#0c4a6e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mb)"/>
+<text x="575" y="301.85" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="normal" dominant-baseline="middle">SYN-ACK</text>
+<path d="M330,340.1 L820,392.6" fill="none" stroke="#312e81" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="575" y="354.35" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ACK, ClientHello</text>
+<path d="M820,407.3 L330,459.8" fill="none" stroke="#312e81" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="575" y="421.55" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ServerHello ... Finished</text>
+<path d="M330,459.8 L820,512.3" fill="none" stroke="#312e81" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="575" y="474.05" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Finished, GET /</text>
+<path d="M820,512.3 L330,564.8" fill="none" stroke="#4c1d95" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<text x="575" y="526.55" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4c1d95" text-anchor="middle" font-weight="normal" dominant-baseline="middle">HTTP 200</text>
+<rect x="200" y="130" width="14" height="103.1" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="188" y="172.55" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="end" font-weight="600" dominant-baseline="middle">DNS</text>
+<text x="188" y="190.55" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">xong ở 51 ms</text>
+<path d="M324,235.1 L336,235.1" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="200" y="237.1" width="14" height="101" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="188" y="278.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0c4a6e" text-anchor="end" font-weight="600" dominant-baseline="middle">TCP</text>
+<text x="188" y="296.6" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">xong ở 101 ms</text>
+<path d="M324,340.1 L336,340.1" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="200" y="342.1" width="14" height="115.7" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="188" y="390.95" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="end" font-weight="600" dominant-baseline="middle">TLS 1.3</text>
+<text x="188" y="408.95" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">xong ở 158 ms</text>
+<path d="M324,459.8 L336,459.8" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="200" y="461.8" width="14" height="101" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="188" y="503.3" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="end" font-weight="600" dominant-baseline="middle">HTTP</text>
+<text x="188" y="521.3" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">xong ở 208 ms</text>
+<path d="M324,564.8 L336,564.8" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="318" y="582.8" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="end" font-weight="600" dominant-baseline="middle">byte đầu tiên</text>
+<rect x="368.647" y="615" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="394.647" y="624" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">DNS và HTTP</text>
+<rect x="505.825" y="615" width="18" height="18" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="531.825" y="624" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">TCP</text>
+<rect x="581.919" y="615" width="18" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="607.919" y="624" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">TLS</text>
+</svg>

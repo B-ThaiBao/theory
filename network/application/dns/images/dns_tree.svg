@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Cây tên miền và các zone trên đường tới www.example.net">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><title>Cây tên miền và các zone trên đường tới www.example.net</title></defs>
+<rect x="0.5" y="0.5" width="999" height="599" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Cây tên miền và các zone trên đường tới www.example.net</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mỗi zone là một phần của cây do một server authoritative giữ. Zone cha ủy quyền cho zone con bằng bản ghi NS</text>
+<rect x="410.0" y="92.0" width="180.0" height="76.0" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+<text x="422.0" y="108.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#047857" text-anchor="start" font-weight="bold" dominant-baseline="middle">zone .</text>
+<text x="604.0" y="138.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#047857" text-anchor="start" font-weight="normal" dominant-baseline="middle">a.root-servers.net 192.0.2.10</text>
+<rect x="410.0" y="202.0" width="180.0" height="76.0" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+<text x="422.0" y="218.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#047857" text-anchor="start" font-weight="bold" dominant-baseline="middle">zone net</text>
+<text x="604.0" y="248.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#047857" text-anchor="start" font-weight="normal" dominant-baseline="middle">a.gtld-servers.net 192.0.2.20</text>
+<rect x="150.0" y="312.0" width="700.0" height="196.0" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+<text x="162.0" y="328.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#047857" text-anchor="start" font-weight="bold" dominant-baseline="middle">zone example.net</text>
+<text x="836.0" y="328.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#047857" text-anchor="end" font-weight="normal" dominant-baseline="middle">ns1.example.net 198.51.100.10</text>
+<line x1="500.0" y1="153.0" x2="100.0" y2="233.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="500.0" y1="153.0" x2="900.0" y2="233.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="500.0" y1="153.0" x2="500.0" y2="233.0" stroke="#ea580c" stroke-width="2.5"/>
+<text x="512.0" y="193.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold" dominant-baseline="middle">NS</text>
+<line x1="500.0" y1="263.0" x2="500.0" y2="345.0" stroke="#ea580c" stroke-width="2.5"/>
+<text x="512.0" y="303.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold" dominant-baseline="middle">NS</text>
+<line x1="500.0" y1="375.0" x2="255.0" y2="447.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="500.0" y1="375.0" x2="415.0" y2="447.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="500.0" y1="375.0" x2="585.0" y2="447.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="500.0" y1="375.0" x2="745.0" y2="447.0" stroke="#64748b" stroke-width="1.5"/>
+<rect x="468.0" y="123.0" width="64.0" height="30.0" rx="15" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="138.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">.</text>
+<rect x="68.0" y="233.0" width="64.0" height="30.0" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="100.0" y="248.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">com</text>
+<rect x="868.0" y="233.0" width="64.0" height="30.0" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="900.0" y="248.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">org</text>
+<rect x="468.0" y="233.0" width="64.0" height="30.0" rx="15" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="248.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">net</text>
+<rect x="457.5" y="345.0" width="85.0" height="30.0" rx="15" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="360.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">example</text>
+<rect x="223.0" y="447.0" width="64.0" height="30.0" rx="15" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="255.0" y="462.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">ns1</text>
+<rect x="383.0" y="447.0" width="64.0" height="30.0" rx="15" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="415.0" y="462.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">www</text>
+<rect x="553.0" y="447.0" width="64.0" height="30.0" rx="15" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="585.0" y="462.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">mail</text>
+<rect x="713.0" y="447.0" width="64.0" height="30.0" rx="15" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="745.0" y="462.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">api</text>
+<text x="500.0" y="532.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Tên đầy đủ đọc từ lá lên gốc: www.example.net. (dấu chấm cuối là root)</text>
+<rect x="111.7" y="561.5" width="26.0" height="16.0" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+<text x="145.7" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">zone, kèm địa chỉ server giữ nó</text>
+<rect x="377.6" y="561.5" width="26.0" height="16.0" rx="4" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="411.6" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">ủy quyền: bản ghi NS nằm ở zone cha</text>
+<rect x="687.1" y="561.5" width="26.0" height="16.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="721.1" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">nhánh không có trong lab</text>
+</svg>

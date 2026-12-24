@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Năm trang 262143 tới 262147 quanh offset 1 GiB. Trang 262145 là lock-byte page, phủ byte 1073741824 tới 1073745919. Chuỗi overflow nhảy từ 262144 sang 262146. Phóng to trang 262145: byte P, byte R, vùng S 510 byte, rồi 3584 byte không dùng.">
+<title>Lock-byte page của file database, page size 4096</title>
+<defs>
+<marker id="head_0369a1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+<marker id="head_94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Lock-byte page của file database, page size 4096</text>
+<text x="500" y="60" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Hàng trên: các trang quanh offset 1 GiB. Hàng dưới: trang 262145 phóng to, không theo tỉ lệ</text>
+<text x="122" y="185" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">...</text>
+<text x="878" y="185" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">...</text>
+<rect x="152" y="150" width="128" height="70" rx="10" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="216" y="174" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="700" dominant-baseline="middle">262143</text>
+<text x="216" y="196" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="400" dominant-baseline="middle">overflow 0xa7</text>
+<rect x="294" y="150" width="128" height="70" rx="10" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="358" y="174" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="700" dominant-baseline="middle">262144</text>
+<text x="358" y="196" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="400" dominant-baseline="middle">overflow 0xa8</text>
+<rect x="436" y="150" width="128" height="70" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="500" y="175" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">262145</text>
+<text x="500" y="197" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">lock-byte page</text>
+<rect x="578" y="150" width="128" height="70" rx="10" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="642" y="174" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="700" dominant-baseline="middle">262146</text>
+<text x="642" y="196" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="400" dominant-baseline="middle">overflow 0xa9</text>
+<rect x="720" y="150" width="128" height="70" rx="10" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="784" y="174" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0c4a6e" text-anchor="middle" font-weight="700" dominant-baseline="middle">262147</text>
+<text x="784" y="196" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="400" dominant-baseline="middle">overflow 0xaa</text>
+<path d="M282,185 L292,185" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#head_0369a1)"/>
+<path d="M708,185 L718,185" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#head_0369a1)"/>
+<path d="M358,147 C358,88 642,88 642,147" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#head_0369a1)"/>
+<text x="500" y="92" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0c4a6e" text-anchor="middle" font-weight="400" dominant-baseline="middle">con trỏ overflow ở 4 byte đầu trang 262144 là 0x00040002 = 262146</text>
+<text x="436" y="238" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">1073741824</text>
+<text x="564" y="254" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">1073745919</text>
+<path d="M436,264 L90,326" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M564,264 L910,326" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="90" y="330" width="70" height="66" rx="10" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="125" y="353" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7c2d12" text-anchor="middle" font-weight="700" dominant-baseline="middle">P</text>
+<text x="125" y="373" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7c2d12" text-anchor="middle" font-weight="400" dominant-baseline="middle">1 byte</text>
+<rect x="160" y="330" width="70" height="66" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="195" y="353" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">R</text>
+<text x="195" y="373" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="400" dominant-baseline="middle">1 byte</text>
+<rect x="230" y="330" width="300" height="66" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="380" y="353" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#14532d" text-anchor="middle" font-weight="700" dominant-baseline="middle">S, vùng shared</text>
+<text x="380" y="373" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#14532d" text-anchor="middle" font-weight="400" dominant-baseline="middle">510 byte</text>
+<rect x="530" y="330" width="380" height="66" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="720" y="353" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="700" dominant-baseline="middle">không dùng</text>
+<text x="720" y="373" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="400" dominant-baseline="middle">3584 byte</text>
+<text x="125" y="414" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">1073741824</text>
+<text x="195" y="430" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">1073741825</text>
+<text x="380" y="414" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">1073741826 .. 1073742335</text>
+<text x="720" y="414" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">1073742336 .. 1073745919</text>
+<text x="500" y="478" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">Mọi lock của SQLite trên file database nằm trong 512 byte đầu trang này.</text>
+<text x="500" y="498" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">SQLite không cấp trang 262145 cho b-tree nào, nên không bao giờ đọc hay ghi nó.</text>
+</svg>

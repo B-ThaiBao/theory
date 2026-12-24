@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Năm hàng. Không có reader thì file -wal tối đa 1001 frame, 3.9 MiB. R giữ snapshot ở frame 3 thì sau 20000 commit file có 21219 frame, 83.4 MiB, chỉ 3 frame đầu được chép. R commit xong thì PASSIVE chép hết. Thêm một commit thì log ghi lại từ frame 1 nhưng file vẫn 83.4 MiB. TRUNCATE đưa file về 0 byte">
+<title>Checkpoint không chép qua read mark của reader</title>
+<defs>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Checkpoint không chép qua read mark của reader</text>
+<text x="500" y="60" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">File -wal ở các bước của chương trình ở mục 4.3, chiều dài thanh theo cỡ file (1 frame = 4120 byte)</text>
+<text x="40.0" y="119.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Không có reader</text>
+<text x="40.0" y="137.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">autocheckpoint mỗi 1000 frame</text>
+<text x="40.0" y="191.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">R giữ snapshot</text>
+<text x="40.0" y="209.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">sau 20000 commit, PASSIVE</text>
+<text x="40.0" y="263.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">R COMMIT</text>
+<text x="40.0" y="281.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">rồi PASSIVE</text>
+<text x="40.0" y="335.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Thêm một commit</text>
+<text x="40.0" y="353.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">ghi lại log từ đầu</text>
+<text x="40.0" y="407.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">TRUNCATE</text>
+<text x="40.0" y="425.0" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">wal_checkpoint(TRUNCATE)</text>
+<rect x="270.0" y="112.0" width="27.4" height="30.0" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="307.4" y="127.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">tối đa 1001 frame: chép hết vào database rồi ghi lại từ frame 1</text>
+<text x="870.0" y="127.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">3.9 MiB</text>
+<rect x="270.0" y="184.0" width="4.0" height="30.0" rx="2" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="274.0" y="184.0" width="576.0" height="30.0" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="560.0" y="199.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">frame 4 tới 21219 chưa chép: checkpoint dừng ở read mark của R</text>
+<path d="M272.0,180.0 L272.0,168.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="268.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">read mark của R = nBackfill = 3</text>
+<text x="850.0" y="170.0" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#334155" text-anchor="end" font-weight="400" dominant-baseline="middle">mxFrame 21219</text>
+<text x="870.0" y="199.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">83.4 MiB</text>
+<rect x="270.0" y="256.0" width="580.0" height="30.0" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="560.0" y="271.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">nBackfill = mxFrame = 21219: mọi frame đã chép vào database</text>
+<text x="870.0" y="271.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">83.4 MiB</text>
+<rect x="270.0" y="328.0" width="4.0" height="30.0" rx="2" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<rect x="274.0" y="328.0" width="576.0" height="30.0" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="560.0" y="343.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">frame cũ còn mang salt cũ, reader bỏ qua</text>
+<path d="M272.0,324.0 L272.0,312.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="268.0" y="305.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">mxFrame 1, salt mới trong header</text>
+<text x="870.0" y="343.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">83.4 MiB</text>
+<path d="M270.0,402.0 L270.0,428.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="280.0" y="415.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">file -wal bị cắt về 0 byte</text>
+<text x="870.0" y="415.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">0 B</text>
+<rect x="150.0" y="474.0" width="22.0" height="16.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="180.0" y="482.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">frame chưa chép vào database</text>
+<rect x="403.2" y="474.0" width="22.0" height="16.0" rx="4" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="433.2" y="482.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">frame đã chép</text>
+<rect x="552.9" y="474.0" width="22.0" height="16.0" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="582.9" y="482.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">frame của log mới</text>
+<rect x="730.2" y="474.0" width="22.0" height="16.0" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="760.2" y="482.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">frame cũ không còn dùng</text>
+</svg>

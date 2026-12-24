@@ -1,0 +1,43 @@
+#! /bin/bash
+
+echo "Starting xstartup" >&2
+
+if [[ ${MDD_SUPPORT} == "1" ]]; then
+if [ -f /data/xstartup ]; then
+	echo "Running user xstartup"
+	source /data/xstartup
+	echo "Done user xstartup"
+fi
+fi
+
+# FD-7111: the splash owns the root window from here on -- it paints the same
+# product BootScreen plus the stage reported by boot-status.sh.
+/os/prod-scripts/mdd-boot-splash.sh &
+/os/prod-scripts/boot-status.sh "Starting desktop session"
+/os/prod-scripts/gensp-on-keyhold.sh "KEY_LEFTSHIFT,KEY_LEFTALT,KEY_F3" 2 &
+nice -n -1 /opt/ometadefender-drive/wsclient &
+
+# FD-7777: NetworkManager owned the SMC<->MDD link, ran DHCP on it (the SMC serves none) and tore
+# the address down on every 45s timeout -- the link IP flickered on that cycle and a host looking at
+# the wrong moment saw none. Hand the device over before anything configures it.
+mkdir -p /etc/NetworkManager/conf.d
+cp /os/prod-scripts/nm-mdd-guest-link.conf /etc/NetworkManager/conf.d/99-mdd-guest-link.conf
+nmcli general reload conf 2>/dev/null || true
+
+cp /os/prod-scripts/nm-dispatcher-setup-guest-network.sh /etc/NetworkManager/dispatcher.d/90-setup-guest-network
+chmod +x /etc/NetworkManager/dispatcher.d/90-setup-guest-network
+
+# Configures the SMC<->MDD link once the SMC binds the NCM gadget, then watches whether this host
+# should route its internet through the SMC. Exits immediately when not booted from an SMC.
+/os/prod-scripts/smc-link-boot.sh &
+
+/scripts/opd-scripts/mirror-monitors.sh # Mirror all connected
+/scripts/opd-scripts/scale-cursor.sh # Scale cursor size
+/os/prod-scripts/mdd-rm-gnome-panels.sh #remove unused setting panels
+# /os/prod-scripts/rm-old-settings.sh #edit drive old settings that is not compatible which version > 3.12
+if [ -f /data/upgrade_url ];then
+	echo "Loading user upgrade_url"
+	export OPSWAT_UPGRADE_URL=$(cat /data/upgrade_url)
+	echo "Done user upgrade_url"
+fi
+lxsession

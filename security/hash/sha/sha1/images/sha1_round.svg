@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-label="Một vòng nén SHA-1">
+<defs><marker id="m334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999.0" height="639.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Một vòng nén của SHA-1</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chỉ a nhận giá trị mới T. a, b, c, d dịch xuống một ô, b xoay trái 30 bit khi thành c, còn e chỉ đi vào phép cộng</text>
+<rect x="250.0" y="228.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="300.0" y="250.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">a</text>
+<rect x="700.0" y="228.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="250.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">a</text>
+<rect x="250.0" y="298.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="300.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">b</text>
+<rect x="700.0" y="298.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="320.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">b</text>
+<rect x="250.0" y="368.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="300.0" y="390.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">c</text>
+<rect x="700.0" y="368.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="390.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">c</text>
+<rect x="250.0" y="438.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="300.0" y="460.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">d</text>
+<rect x="700.0" y="438.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="460.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">d</text>
+<rect x="250.0" y="508.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="300.0" y="530.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">e</text>
+<rect x="700.0" y="508.0" width="100.0" height="44.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="530.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">e</text>
+<text x="300.0" y="575.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="bold" dominant-baseline="middle">trước vòng t</text>
+<text x="750.0" y="575.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="bold" dominant-baseline="middle">sau vòng t</text>
+<line x1="350.0" y1="250.0" x2="698.0" y2="320.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<rect x="477.0" y="340.0" width="96.0" height="30.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="525.0" y="355.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">ROTL30</text>
+<line x1="350.0" y1="320.0" x2="477.0" y2="345.4" stroke="#334155" stroke-width="2.0"/>
+<line x1="573.0" y1="364.6" x2="698.0" y2="390.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<line x1="350.0" y1="390.0" x2="698.0" y2="460.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<line x1="350.0" y1="460.0" x2="698.0" y2="530.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<rect x="250.0" y="160.0" width="100.0" height="34.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="300.0" y="177.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">ROTL5</text>
+<line x1="300.0" y1="228.0" x2="300.0" y2="196.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<circle cx="430.0" cy="177.0" r="13" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="430.0" y="178.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">+</text>
+<circle cx="520.0" cy="177.0" r="13" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="520.0" y="178.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">+</text>
+<circle cx="610.0" cy="177.0" r="13" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="610.0" y="178.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">+</text>
+<circle cx="700.0" cy="177.0" r="13" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="700.0" y="178.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">+</text>
+<line x1="350.0" y1="177.0" x2="415.0" y2="177.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<line x1="443.0" y1="177.0" x2="505.0" y2="177.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<line x1="533.0" y1="177.0" x2="595.0" y2="177.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<line x1="623.0" y1="177.0" x2="685.0" y2="177.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<rect x="70.0" y="298.0" width="104.0" height="184.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="122.0" y="372.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">f<tspan font-size="9" dy="4">t</tspan><tspan dy="-4">(b,c,d)</tspan></text>
+<text x="122.0" y="394.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Ch, Parity,</text>
+<text x="122.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Maj, Parity</text>
+<line x1="250.0" y1="320.0" x2="176.0" y2="320.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<line x1="250.0" y1="390.0" x2="176.0" y2="390.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<line x1="250.0" y1="460.0" x2="176.0" y2="460.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<path d="M122.0,298 L122.0,120 L430,120 L430,162" fill="none" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<path d="M250,530 L40,530 L40,104 L520,104 L520,162" fill="none" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<rect x="584.0" y="88.0" width="52.0" height="30.0" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="608.0" y="103.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">K<tspan font-size="11" dy="4">t</tspan></text>
+<line x1="610.0" y1="118.0" x2="610.0" y2="162.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<rect x="674.0" y="88.0" width="52.0" height="30.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="698.0" y="103.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">W<tspan font-size="11" dy="4">t</tspan></text>
+<line x1="700.0" y1="118.0" x2="700.0" y2="162.0" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<path d="M713,177 L750.0,177 L750.0,226.0" fill="none" stroke="#334155" stroke-width="2.0" marker-end="url(#m334155)"/>
+<text x="735.5" y="165.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">T</text>
+<text x="565.0" y="210.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">mọi phép + là cộng modulo 2³²</text>
+<rect x="90.0" y="604.0" width="22.0" height="16.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="120.0" y="612.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">biến làm việc 32 bit</text>
+<rect x="264.9" y="604.0" width="22.0" height="16.0" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+<text x="294.9" y="612.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">hàm logic, phép xoay</text>
+<rect x="449.9" y="604.0" width="22.0" height="16.0" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="479.9" y="612.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">hằng số của vòng</text>
+<rect x="612.4" y="604.0" width="22.0" height="16.0" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+<text x="642.4" y="612.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">word của message</text>
+<circle cx="792.0" cy="612.0" r="8" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="811.0" y="612.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">cộng modulo 2³²</text>
+</svg>

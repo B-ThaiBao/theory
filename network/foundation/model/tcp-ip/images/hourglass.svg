@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Thắt lưng hẹp IP">
+<defs><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0c4a6e"/></marker><title>Thắt lưng hẹp IP</title></defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Thắt lưng hẹp IP</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Nhiều giao thức ứng dụng ở trên, nhiều loại link ở dưới, và ở giữa chỉ có IP.</text>
+<path d="M154,94 L154,154 L314,164 L314,224 L484,234 L484,294 L314,304 L314,364 L154,374 L154,434 L986,434 L986,374 L826,364 L826,304 L656,294 L656,234 L826,224 L826,164 L986,154 L986,94 Z" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="30" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#4c1d95" text-anchor="start" font-weight="600" dominant-baseline="middle">Application</text>
+<rect x="290.479" y="104" width="67.9203" height="40" rx="20" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="324.439" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">HTTP</text>
+<rect x="368.399" y="104" width="112.455" height="40" rx="20" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="424.627" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">WebSocket</text>
+<rect x="490.854" y="104" width="60.2281" height="40" rx="20" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="520.968" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">DNS</text>
+<rect x="561.082" y="104" width="58.1375" height="40" rx="20" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="590.151" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">SSH</text>
+<rect x="629.22" y="104" width="70.2609" height="40" rx="20" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="664.35" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">SMTP</text>
+<rect x="709.48" y="104" width="71.6391" height="40" rx="20" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="745.3" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">MQTT</text>
+<rect x="791.12" y="104" width="58.4016" height="40" rx="20" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="820.32" y="124" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#4c1d95" text-anchor="middle" font-weight="600" dominant-baseline="middle">NTP</text>
+<text x="30" y="194" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0c4a6e" text-anchor="start" font-weight="600" dominant-baseline="middle">Transport</text>
+<rect x="468.778" y="174" width="57.0109" height="40" rx="20" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="497.284" y="194" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">TCP</text>
+<rect x="535.789" y="174" width="60.0625" height="40" rx="20" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="565.82" y="194" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">UDP</text>
+<rect x="605.852" y="174" width="65.3703" height="40" rx="20" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="638.537" y="194" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0c4a6e" text-anchor="middle" font-weight="600" dominant-baseline="middle">QUIC</text>
+<text x="30" y="264" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#064e3b" text-anchor="start" font-weight="600" dominant-baseline="middle">Internet</text>
+<rect x="548.541" y="244" width="42.9172" height="40" rx="20" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="570" y="264" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#064e3b" text-anchor="middle" font-weight="600" dominant-baseline="middle">IP</text>
+<text x="30" y="334" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#78350f" text-anchor="start" font-weight="600" dominant-baseline="middle">Link</text>
+<rect x="398.798" y="314" width="94.3203" height="40" rx="20" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="445.958" y="334" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">Ethernet</text>
+<rect x="503.118" y="314" width="66.9719" height="40" rx="20" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="536.604" y="334" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">Wi-Fi</text>
+<rect x="580.09" y="314" width="98.3156" height="40" rx="20" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="629.248" y="334" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">USB NCM</text>
+<rect x="688.405" y="314" width="52.7969" height="40" rx="20" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="714.804" y="334" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#78350f" text-anchor="middle" font-weight="600" dominant-baseline="middle">LTE</text>
+<text x="30" y="404" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="start" font-weight="600" dominant-baseline="middle">Physical</text>
+<rect x="339.515" y="384" width="97.6906" height="40" rx="20" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="388.36" y="404" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">cáp đồng</text>
+<rect x="447.205" y="384" width="107.136" height="40" rx="20" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500.773" y="404" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">cáp quang</text>
+<rect x="564.341" y="384" width="135.692" height="40" rx="20" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="632.188" y="404" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">sóng vô tuyến</text>
+<rect x="710.034" y="384" width="90.4516" height="40" rx="20" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="755.259" y="404" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">cáp USB</text>
+<text x="670" y="264" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">một giao thức duy nhất</text>
+<rect x="250.62" y="473" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="276.62" y="482" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Application</text>
+<rect x="375.256" y="473" width="18" height="18" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="401.256" y="482" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Transport</text>
+<rect x="488.256" y="473" width="18" height="18" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="514.256" y="482" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Internet</text>
+<rect x="591.875" y="473" width="18" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="617.875" y="482" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Link</text>
+<rect x="670.497" y="473" width="18" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="696.497" y="482" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Physical</text>
+</svg>

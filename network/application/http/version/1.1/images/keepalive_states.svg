@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="670" viewBox="0 0 1000 670" role="img" aria-label="Kết nối HTTP/1.x trong nginx">
+<defs><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="m_7c3aed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m_0369a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker><marker id="m_be123c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><title>Kết nối HTTP/1.x trong nginx</title></defs>
+<rect x="0.5" y="0.5" width="999" height="669" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Kết nối HTTP/1.x trong nginx</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Các state, timer của mỗi state và sự kiện chuyển state, theo debug log của mục 6.1</text>
+<rect x="25.0" y="244.0" width="230.0" height="84.0" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="140.0" y="265.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Chờ request đầu</text>
+<text x="140.0" y="286.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kết nối mới</text>
+<text x="140.0" y="304.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">timer client_header_timeout 60s</text>
+<rect x="290.0" y="244.0" width="190.0" height="84.0" rx="12" fill="#eff6ff" stroke="#0369a1" stroke-width="2"/>
+<text x="385.0" y="265.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đọc phần đầu, xử lý</text>
+<text x="385.0" y="286.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ghi response</text>
+<text x="385.0" y="304.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có đối tượng request</text>
+<rect x="515.0" y="254.0" width="150.0" height="64.0" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="590.0" y="278.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Sau response</text>
+<text x="590.0" y="298.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">finalize_connection</text>
+<rect x="740.0" y="114.0" width="230.0" height="102.0" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="855.0" y="135.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Keep-alive</text>
+<text x="855.0" y="156.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không còn đối tượng request</text>
+<text x="855.0" y="174.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">timer keepalive_timeout 75s</text>
+<rect x="740.0" y="264.0" width="230.0" height="102.0" rx="12" fill="#eff6ff" stroke="#0369a1" stroke-width="2"/>
+<text x="855.0" y="285.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đọc bỏ body</text>
+<text x="855.0" y="306.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">request vẫn còn</text>
+<text x="855.0" y="324.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">timer lingering_timeout 5s</text>
+<text x="855.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tối đa lingering_time 30s</text>
+<rect x="740.0" y="414.0" width="230.0" height="84.0" rx="12" fill="#eff6ff" stroke="#0369a1" stroke-width="2"/>
+<text x="855.0" y="435.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Lingering close</text>
+<text x="855.0" y="456.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đã tắt chiều gửi, đọc rồi bỏ</text>
+<text x="855.0" y="474.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">timer lingering_timeout 5s</text>
+<rect x="330.0" y="544.0" width="260.0" height="52.0" rx="12" fill="#fff1f2" stroke="#be123c" stroke-width="2"/>
+<text x="460.0" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đóng kết nối</text>
+<line x1="255.0" y1="286.0" x2="286.0" y2="286.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="240.3" y="264.0" width="64.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="272.5" y="272.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">request tới</text>
+<line x1="480.0" y1="286.0" x2="511.0" y2="286.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<path d="M665.0,270.0 C690.0,270.0 715.0,165.0 736.0,165.0" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<rect x="667.0" y="228.0" width="60.3" height="16.0" rx="3" fill="#ffffff"/>
+<text x="671.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="normal" dominant-baseline="middle">giữ kết nối</text>
+<line x1="665.0" y1="288.0" x2="736.0" y2="308.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="665.6" y="316.0" width="69.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="700.5" y="324.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đọc bỏ body</text>
+<path d="M635.0,318.0 C635.0,456.0 680.0,456.0 736.0,456.0" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="586.5" y="472.0" width="145.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="728.0" y="480.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="end" font-weight="normal" dominant-baseline="middle">còn byte, không giữ kết nối</text>
+<path d="M555.0,318.0 C555.0,504.0 540.0,504.0 540.0,540.0" fill="none" stroke="#be123c" stroke-width="2" marker-end="url(#m_be123c)"/>
+<rect x="508.0" y="476.0" width="41.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="545.0" y="484.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="end" font-weight="normal" dominant-baseline="middle">còn lại</text>
+<path d="M740.0,144.0 C480.0,84.0 385.0,134.0 385.0,240.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m_7c3aed)"/>
+<rect x="393.0" y="166.0" width="133.3" height="16.0" rx="3" fill="#ffffff"/>
+<text x="397.0" y="174.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="normal" dominant-baseline="middle">byte của request sau tới:</text>
+<rect x="393.0" y="184.0" width="143.7" height="16.0" rx="3" fill="#ffffff"/>
+<text x="397.0" y="192.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="normal" dominant-baseline="middle">xóa timer, tạo request mới</text>
+<path d="M740.0,348.0 C710.0,374.0 625.0,368.0 613.0,322.0" fill="none" stroke="#0369a1" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m_0369a1)"/>
+<rect x="660.3" y="378.0" width="69.4" height="16.0" rx="3" fill="#ffffff"/>
+<text x="695.0" y="386.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đọc bỏ xong</text>
+<line x1="970.0" y1="165.0" x2="986.0" y2="165.0" stroke="#be123c" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="970.0" y1="315.0" x2="986.0" y2="315.0" stroke="#be123c" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="970.0" y1="456.0" x2="986.0" y2="456.0" stroke="#be123c" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M986.0,165.0 L986.0,570.0 L594.0,570.0" fill="none" stroke="#be123c" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m_be123c)"/>
+<rect x="840.5" y="548.0" width="141.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="978.0" y="556.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="end" font-weight="normal" dominant-baseline="middle">timer hết hạn, client đóng</text>
+<path d="M140.0,328.0 C140.0,570.0 250.0,570.0 326.0,570.0" fill="none" stroke="#be123c" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m_be123c)"/>
+<rect x="146.0" y="360.0" width="141.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="150.0" y="368.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">timer hết hạn, client đóng</text>
+<rect x="40.0" y="629.0" width="22.0" height="14.0" rx="3" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="70.0" y="636.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">có request đang xử lý hay byte cần đọc</text>
+<rect x="320.3" y="629.0" width="22.0" height="14.0" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="350.3" y="636.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chỉ còn kết nối và một timer</text>
+<rect x="543.0" y="629.0" width="22.0" height="14.0" rx="3" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="573.0" y="636.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">đóng</text>
+<line x1="638.1" y1="636.0" x2="664.1" y2="636.0" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="672.1" y="636.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">sự kiện từ socket hay timer</text>
+</svg>

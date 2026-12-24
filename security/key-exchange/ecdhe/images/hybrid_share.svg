@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+</defs>
+<rect x="1" y="1" width="998" height="438" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="500.0" y="38.0" font-size="21" fill="#0f172a" font-weight="bold" text-anchor="middle">key_share của X25519MLKEM768</text>
+<text x="500.0" y="62.0" font-size="13" fill="#64748b" font-weight="normal" text-anchor="middle">Các thành phần ghép liền nhau, phần ML-KEM đứng trước. Ba hàng trên vẽ theo cùng tỷ lệ</text>
+<text x="40.0" y="135.0" font-size="14" fill="#0f172a" font-weight="bold" text-anchor="start">Client, 1216 byte</text>
+<rect x="210.0" y="110" width="740.0" height="40" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="580.0" y="135.0" font-size="13.5" fill="#0f172a" font-weight="normal" text-anchor="middle">khóa đóng gói ML-KEM-768, 1184 byte</text>
+<rect x="950.0" y="110" width="20.0" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="962.5" y="102.0" font-size="12.5" fill="#334155" font-weight="normal" text-anchor="end">X25519, 32 byte</text>
+<text x="40.0" y="215.0" font-size="14" fill="#0f172a" font-weight="bold" text-anchor="start">Server, 1120 byte</text>
+<rect x="210.0" y="190" width="680.0" height="40" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="550.0" y="215.0" font-size="13.5" fill="#0f172a" font-weight="normal" text-anchor="middle">bản mã ML-KEM-768, 1088 byte</text>
+<rect x="890.0" y="190" width="20.0" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="900.0" y="182.0" font-size="12.5" fill="#334155" font-weight="normal" text-anchor="middle">X25519, 32 byte</text>
+<text x="40.0" y="285.0" font-size="14" fill="#0f172a" font-weight="bold" text-anchor="start">x25519 riêng</text>
+<rect x="210.0" y="260" width="20.0" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="242.0" y="285.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">32 byte ở cả hai chiều</text>
+<text x="40.0" y="363.0" font-size="14" fill="#0f172a" font-weight="bold" text-anchor="start">Bí mật chung, 64 byte</text>
+<rect x="210.0" y="338" width="150.0" height="40" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="285.0" y="363.0" font-size="13.5" fill="#0f172a" font-weight="normal" text-anchor="middle">ML-KEM, 32 byte</text>
+<rect x="360.0" y="338" width="150.0" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="435.0" y="363.0" font-size="13.5" fill="#0f172a" font-weight="normal" text-anchor="middle">X25519, 32 byte</text>
+<text x="360.0" y="395.0" font-size="12" fill="#64748b" font-weight="normal" text-anchor="middle" font-style="italic">hàng này không theo tỷ lệ</text>
+<line x1="514.0" y1="358.0" x2="590.0" y2="358.0" stroke="#334155" stroke-width="2" marker-end="url(#a-ink)"/>
+<rect x="592" y="336" width="330" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="757.0" y="362.9" font-size="14" fill="#0f172a" font-weight="normal" text-anchor="middle">HKDF-Extract ra Handshake Secret</text>
+<rect x="304.0" y="412.0" width="20" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="332.0" y="425.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">ML-KEM-768</text>
+<rect x="440.0" y="412.0" width="20" height="16" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="468.0" y="425.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">X25519</text>
+<rect x="544.0" y="412.0" width="20" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="572.0" y="425.0" font-size="13" fill="#334155" font-weight="normal" text-anchor="start">key schedule</text>
+</svg>

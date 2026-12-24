@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Tranh chấp cache line">
+<title>Tranh chấp cache line</title>
+<defs>
+<marker id="head_9f1239" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker><marker id="head_064e3b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#064e3b"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Tranh chấp cache line</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Core nào ghi thì phải giữ riêng cả cache line 64 byte. Bốn biến chung một line thì line đó bị chuyển qua lại giữa các core.</text>
+<rect x="40" y="86" width="440" height="320" rx="14" fill="#f8fafc" stroke="#fda4af" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="260.0" y="106" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">Bốn biến chung một cache line</text>
+<rect x="64" y="124" width="84" height="40" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="106.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core 1</text>
+<rect x="166" y="124" width="84" height="40" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="208.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core 2</text>
+<rect x="268" y="124" width="84" height="40" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="310.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core 3</text>
+<rect x="370" y="124" width="84" height="40" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="412.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core 4</text>
+<rect x="96" y="266" width="328" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="100" y="270" width="36" height="40" rx="5" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="118.0" y="290" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c[0]</text>
+<rect x="140" y="270" width="36" height="40" rx="5" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="158.0" y="290" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c[1]</text>
+<rect x="180" y="270" width="36" height="40" rx="5" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="198.0" y="290" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c[2]</text>
+<rect x="220" y="270" width="36" height="40" rx="5" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="238.0" y="290" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c[3]</text>
+<rect x="260" y="270" width="36" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="300" y="270" width="36" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="340" y="270" width="36" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="380" y="270" width="36" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="260" y="334" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">một cache line 64 byte</text>
+<path d="M106,164 C106,215 118.0,215 118.0,266" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_9f1239)"/>
+<path d="M208,164 C208,215 158.0,215 158.0,266" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_9f1239)"/>
+<path d="M310,164 C310,215 198.0,215 198.0,266" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_9f1239)"/>
+<path d="M412,164 C412,215 238.0,215 238.0,266" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_9f1239)"/>
+<text x="260" y="372" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">Mỗi lần ghi phải giành lại cả line: 50-60 ns</text>
+<rect x="520" y="86" width="440" height="320" rx="14" fill="#f8fafc" stroke="#6ee7b7" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="740.0" y="106" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Mỗi biến một cache line</text>
+<rect x="544" y="124" width="84" height="40" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="586.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core 1</text>
+<rect x="646" y="124" width="84" height="40" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="688.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core 2</text>
+<rect x="748" y="124" width="84" height="40" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="790.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core 3</text>
+<rect x="850" y="124" width="84" height="40" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="892.0" y="144.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Core 4</text>
+<rect x="546" y="250" width="80" height="60" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="552" y="256" width="30" height="48" rx="5" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="567" y="280" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c[0]</text>
+<rect x="585" y="256" width="35" height="48" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M586,164 V246" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_064e3b)"/>
+<rect x="648" y="250" width="80" height="60" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="654" y="256" width="30" height="48" rx="5" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="669" y="280" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c[1]</text>
+<rect x="687" y="256" width="35" height="48" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M688,164 V246" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_064e3b)"/>
+<rect x="750" y="250" width="80" height="60" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="756" y="256" width="30" height="48" rx="5" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="771" y="280" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c[2]</text>
+<rect x="789" y="256" width="35" height="48" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M790,164 V246" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_064e3b)"/>
+<rect x="852" y="250" width="80" height="60" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="858" y="256" width="30" height="48" rx="5" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="873" y="280" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">c[3]</text>
+<rect x="891" y="256" width="35" height="48" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M892,164 V246" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_064e3b)"/>
+<text x="740" y="334" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">alignas(64): mỗi biến một line riêng</text>
+<text x="740" y="372" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Mỗi core giữ line của mình: 4-6 ns</text>
+<rect x="235.89999999999998" y="431" width="22" height="18" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="269.9" y="440" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Core</text>
+<rect x="335.5" y="431" width="22" height="18" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="369.5" y="440" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Biến atomic 8 byte</text>
+<rect x="538.7" y="431" width="22" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="572.7" y="440" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Phần còn lại của line</text>
+</svg>

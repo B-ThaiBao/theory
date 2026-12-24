@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="712" viewBox="0 0 1000 712" role="img" aria-label="Cấu trúc dữ liệu của page cache">
+<title>Cấu trúc dữ liệu của page cache</title>
+<defs>
+<marker id="head_334155_s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="711" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Cấu trúc dữ liệu của page cache</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">pcache1.c giữ bảng băm và danh sách LRU, pcache.c giữ cờ của page và danh sách page bẩn</text>
+<text x="40" y="100" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Một dòng cache ở page 4096 byte: 4368 byte cấp một lần</text>
+<rect x="40" y="116" width="470" height="44" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="275" y="132" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">nội dung page</text>
+<text x="275" y="150" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">4096 byte</text>
+<rect x="510" y="116" width="150" height="44" rx="0" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="585" y="132" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">PgHdr1</text>
+<text x="585" y="150" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">56 byte, pcache1</text>
+<rect x="660" y="116" width="150" height="44" rx="0" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="735" y="132" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">MemPage</text>
+<text x="735" y="150" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">136 byte, B-tree</text>
+<rect x="810" y="116" width="150" height="44" rx="0" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="885" y="132" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">PgHdr</text>
+<text x="885" y="150" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">80 byte, pcache</text>
+<rect x="30" y="186" width="420" height="418" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="50" y="210" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Bảng băm apHash (nHash = 256)</text>
+<text x="50" y="232" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">slot = số page mod nHash, page mới vào đầu chuỗi</text>
+<rect x="50" y="252" width="60" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="80" y="267" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">[0]</text>
+<rect x="50" y="290" width="60" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="80" y="305" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">[1]</text>
+<path d="M112,305 L139,305" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="140" y="290" width="50" height="30" rx="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="165" y="305" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<rect x="50" y="328" width="60" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="80" y="343" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">[2]</text>
+<path d="M112,343 L139,343" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="140" y="328" width="50" height="30" rx="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="165" y="343" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">2</text>
+<text x="80" y="378" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">…</text>
+<rect x="50" y="392" width="60" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="80" y="407" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">[19]</text>
+<path d="M112,407 L139,407" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="140" y="392" width="50" height="30" rx="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="165" y="407" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">531</text>
+<rect x="50" y="430" width="60" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="80" y="445" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">[20]</text>
+<path d="M112,445 L139,445" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="140" y="430" width="50" height="30" rx="6" fill="#ffe4e6" stroke="#fb7185" stroke-width="1.5"/>
+<text x="165" y="445" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">1044</text>
+<text x="80" y="480" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">…</text>
+<rect x="50" y="494" width="60" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="80" y="509" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">[44]</text>
+<path d="M112,509 L139,509" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="140" y="494" width="50" height="30" rx="6" fill="#ffe4e6" stroke="#fb7185" stroke-width="1.5"/>
+<text x="165" y="509" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">812</text>
+<path d="M200,509 L213,509" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="214" y="494" width="50" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="239" y="509" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">556</text>
+<path d="M274,509 L287,509" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="288" y="494" width="50" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="313" y="509" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">300</text>
+<path d="M348,509 L361,509" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="362" y="494" width="50" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="387" y="509" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">44</text>
+<text x="80" y="544" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">…</text>
+<rect x="50" y="558" width="60" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="80" y="573" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">[255]</text>
+<rect x="470" y="186" width="500" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="490" y="210" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Danh sách LRU (pcache1): page sạch, nRef = 0</text>
+<rect x="490" y="246" width="64" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="261" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">lru</text>
+<path d="M555,261 L599,261" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="600" y="246" width="50" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="625" y="261" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">556</text>
+<path d="M651,261 L695,261" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="696" y="246" width="50" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="721" y="261" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">300</text>
+<path d="M747,261 L791,261" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="792" y="246" width="50" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="817" y="261" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">44</text>
+<path d="M842,276 C868,318 540,318 522,277" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#head_334155_s)" stroke-dasharray="5 4"/>
+<text x="625" y="233" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">đầu: vừa thả</text>
+<text x="817" y="233" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">cuối: thay thế trước</text>
+<text x="720" y="316" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">danh sách vòng, lru là anchor</text>
+<rect x="470" y="348" width="500" height="120" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="490" y="372" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Danh sách page bẩn (pcache): không nằm trong LRU</text>
+<text x="490" y="413" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">pDirty</text>
+<rect x="600" y="398" width="50" height="30" rx="6" fill="#ffe4e6" stroke="#fb7185" stroke-width="1.5"/>
+<text x="625" y="413" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">1044</text>
+<path d="M545,413 L599,413" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<path d="M651,413 L695,413" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<rect x="696" y="398" width="50" height="30" rx="6" fill="#ffe4e6" stroke="#fb7185" stroke-width="1.5"/>
+<text x="721" y="413" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">812</text>
+<text x="820" y="413" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">pDirtyTail</text>
+<path d="M818,413 L747,413" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#head_334155_s)"/>
+<text x="625" y="448" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle" font-style="italic">mới nhất</text>
+<text x="721" y="448" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle" font-style="italic">cũ nhất, spill tìm từ đây</text>
+<rect x="470" y="480" width="500" height="124" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="490" y="504" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Page đang dùng: nRef &gt; 0</text>
+<rect x="490" y="524" width="50" height="30" rx="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="515" y="539" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<rect x="560" y="524" width="50" height="30" rx="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="585" y="539" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">2</text>
+<rect x="630" y="524" width="50" height="30" rx="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="655" y="539" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">531</text>
+<text x="706" y="531" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">page 1: B-tree giữ suốt transaction</text>
+<text x="706" y="549" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">page gốc 2, nhánh 531: cursor giữ</text>
+<text x="490" y="580" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">Không nằm trong LRU nên không bị thay thế</text>
+<text x="500" y="630" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">nPage = 8, nRecyclable = 3, nPinned = nPage - nRecyclable = 5</text>
+<text x="500" y="652" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">8 page trong bảng băm, 3 page trong LRU, 5 page bị ghim: ba page đang dùng và hai page bẩn</text>
+<circle cx="302.4" cy="686" r="5.5" fill="#60a5fa"/>
+<text x="316.4" y="686" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">page đang dùng</text>
+<circle cx="452.725" cy="686" r="5.5" fill="#94a3b8"/>
+<text x="466.725" y="686" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">page sạch trong LRU</text>
+<circle cx="630.893" cy="686" r="5.5" fill="#fb7185"/>
+<text x="644.893" y="686" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">page bẩn</text>
+</svg>

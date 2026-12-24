@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="599" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <text x="500" y="40" text-anchor="middle" font-size="21" font-weight="bold" fill="#0f172a">HMAC-SHA-256: lần băm trong và lần băm ngoài</text>
+  <text x="500" y="62" text-anchor="middle" font-size="13" fill="#64748b">Ca 2 của RFC 4231: khóa Jefe (4 byte), message 28 byte. Mỗi ô f là một lần gọi hàm nén SHA-256.</text>
+
+  <!-- key column -->
+  <rect x="24" y="150" width="172" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="110" y="173" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">Khóa K</text>
+  <text x="110" y="193" text-anchor="middle" font-size="13" fill="#334155">Jefe, 4 byte</text>
+  <line x1="110" y1="206" x2="110" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="24" y="246" width="172" height="74" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="110" y="270" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">K0, 64 byte</text>
+  <text x="110" y="290" text-anchor="middle" font-size="13" fill="#334155">Jefe + 60 byte 00</text>
+  <text x="110" y="308" text-anchor="middle" font-size="11" fill="#64748b">khóa dài hơn 64 byte: băm trước</text>
+
+  <!-- K0 to the two key blocks -->
+  <path d="M196,265 H214 V131 H318" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="222" y="123" font-size="12" fill="#334155">XOR ipad (36)</text>
+  <path d="M196,300 H214 V331 H318" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="222" y="323" font-size="12" fill="#334155">XOR opad (5c)</text>
+
+  <!-- inner hash -->
+  <text x="230" y="96" font-size="14" font-weight="bold" fill="#0f172a">Lần băm trong</text>
+  <rect x="320" y="106" width="130" height="50" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="385" y="128" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">K0 ⊕ ipad</text>
+  <text x="385" y="146" text-anchor="middle" font-size="12" fill="#334155">64 byte</text>
+  <rect x="560" y="106" width="190" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="655" y="128" text-anchor="middle" font-size="13" fill="#0f172a">message 28 byte</text>
+  <text x="655" y="146" text-anchor="middle" font-size="12" fill="#334155">+ padding 36 byte</text>
+
+  <rect x="230" y="196" width="70" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="265" y="223" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">IV</text>
+  <rect x="355" y="196" width="60" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="385" y="224" text-anchor="middle" font-size="16" font-style="italic" fill="#0f172a">f</text>
+  <rect x="460" y="196" width="120" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="520" y="214" text-anchor="middle" font-size="13" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">k2</text>
+  <text x="520" y="231" text-anchor="middle" font-size="11" fill="#334155">chỉ phụ thuộc khóa</text>
+  <rect x="625" y="196" width="60" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="655" y="224" text-anchor="middle" font-size="16" font-style="italic" fill="#0f172a">f</text>
+  <rect x="730" y="196" width="170" height="44" rx="8" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="815" y="214" text-anchor="middle" font-size="13" fill="#0f172a">inner digest, 32 byte</text>
+  <text x="815" y="231" text-anchor="middle" font-size="11" fill="#334155">không gửi đi</text>
+
+  <line x1="300" y1="218" x2="353" y2="218" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="385" y1="156" x2="385" y2="194" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="415" y1="218" x2="458" y2="218" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="580" y1="218" x2="623" y2="218" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="655" y1="156" x2="655" y2="194" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="685" y1="218" x2="728" y2="218" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- inner digest feeds the outer hash -->
+  <path d="M815,240 V272 H700 V304" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- outer hash -->
+  <text x="230" y="296" font-size="14" font-weight="bold" fill="#0f172a">Lần băm ngoài</text>
+  <rect x="320" y="306" width="130" height="50" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="385" y="328" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">K0 ⊕ opad</text>
+  <text x="385" y="346" text-anchor="middle" font-size="12" fill="#334155">64 byte</text>
+  <rect x="560" y="306" width="190" height="50" rx="8" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="655" y="328" text-anchor="middle" font-size="13" fill="#0f172a">inner digest 32 byte</text>
+  <text x="655" y="346" text-anchor="middle" font-size="12" fill="#334155">+ padding 32 byte</text>
+
+  <rect x="230" y="396" width="70" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="265" y="423" text-anchor="middle" font-size="13" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">IV</text>
+  <rect x="355" y="396" width="60" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="385" y="424" text-anchor="middle" font-size="16" font-style="italic" fill="#0f172a">f</text>
+  <rect x="460" y="396" width="120" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="520" y="414" text-anchor="middle" font-size="13" font-weight="bold" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" fill="#0f172a">k1</text>
+  <text x="520" y="431" text-anchor="middle" font-size="11" fill="#334155">chỉ phụ thuộc khóa</text>
+  <rect x="625" y="396" width="60" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="655" y="424" text-anchor="middle" font-size="16" font-style="italic" fill="#0f172a">f</text>
+  <rect x="730" y="396" width="170" height="44" rx="8" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="815" y="414" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">tag, 32 byte</text>
+  <text x="815" y="431" text-anchor="middle" font-size="11" fill="#334155">gửi kèm message</text>
+
+  <line x1="300" y1="418" x2="353" y2="418" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="385" y1="356" x2="385" y2="394" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="415" y1="418" x2="458" y2="418" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="580" y1="418" x2="623" y2="418" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="655" y1="356" x2="655" y2="394" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="685" y1="418" x2="728" y2="418" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- notes -->
+  <text x="230" y="474" font-size="12" fill="#334155">Lần băm trong: 64 + 28 = 92 byte, 2 lần nén. Lần băm ngoài: 64 + 32 = 96 byte, 2 lần nén, với mọi message.</text>
+  <text x="230" y="494" font-size="12" fill="#334155">k2 và k1 là hai khóa NMAC (mục 6.2). Tính trước chúng một lần cho mỗi khóa thì mỗi message bớt 2 lần nén (mục 8).</text>
+
+  <!-- legend -->
+  <rect x="70" y="540" width="14" height="14" rx="3" fill="#fef3c7" stroke="#d97706"/>
+  <text x="90" y="552" font-size="12" fill="#334155">Khóa và block khóa</text>
+  <rect x="250" y="540" width="14" height="14" rx="3" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="270" y="552" font-size="12" fill="#334155">Message</text>
+  <rect x="380" y="540" width="14" height="14" rx="3" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="400" y="552" font-size="12" fill="#334155">Hàm nén f</text>
+  <rect x="520" y="540" width="14" height="14" rx="3" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="540" y="552" font-size="12" fill="#334155">IV và chaining value</text>
+  <rect x="710" y="540" width="14" height="14" rx="3" fill="#ffe4e6" stroke="#e11d48"/>
+  <text x="730" y="552" font-size="12" fill="#334155">Inner digest và tag</text>
+</svg>

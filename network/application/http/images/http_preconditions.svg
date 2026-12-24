@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="647" viewBox="0 0 1000 647" role="img" aria-label="Thứ tự đánh giá điều kiện">
+<defs><marker id="m_be123c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="m_b45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="m_047857" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><title>Thứ tự đánh giá điều kiện</title></defs>
+<rect x="0.5" y="0.5" width="999" height="646" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Thứ tự đánh giá điều kiện</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Trái: RFC 9110 mục 13.2.2 cho GET, HEAD và PUT (bỏ bước 5, If-Range). Phải: filter not-modified của nginx 1.30.9. Viền đỏ là chỗ nginx đánh giá một field mà</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">RFC bắt phải bỏ qua.</text>
+<text x="260.0" y="120.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">RFC 9110 mục 13.2.2</text>
+<text x="745.0" y="120.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">nginx 1.30.9</text>
+<rect x="40.0" y="142.0" width="326.0" height="70.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="52.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">1. Có If-Match</text>
+<text x="52.0" y="180.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">So sánh mạnh với ETag hiện tại.</text>
+<text x="52.0" y="197.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Sai thì dừng, đúng thì sang bước 3.</text>
+<rect x="384.0" y="150.0" width="96.0" height="24.0" rx="12" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="432.0" y="162.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">412</text>
+<line x1="366.0" y1="162.0" x2="382.0" y2="162.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<line x1="203.0" y1="212.0" x2="203.0" y2="236.0" stroke="#334155" stroke-width="1.8" marker-end="url(#m_334155)"/>
+<rect x="40.0" y="238.0" width="326.0" height="70.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="52.0" y="256.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">2. Không If-Match, có If-Unmodified-Since</text>
+<text x="52.0" y="276.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Ngày sai cú pháp thì bỏ qua field.</text>
+<text x="52.0" y="293.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Đổi sau ngày đó thì sai.</text>
+<rect x="384.0" y="246.0" width="96.0" height="24.0" rx="12" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="432.0" y="258.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">412</text>
+<line x1="366.0" y1="258.0" x2="382.0" y2="258.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<line x1="203.0" y1="308.0" x2="203.0" y2="332.0" stroke="#334155" stroke-width="1.8" marker-end="url(#m_334155)"/>
+<rect x="40.0" y="334.0" width="326.0" height="104.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="52.0" y="352.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">3. Có If-None-Match</text>
+<text x="52.0" y="372.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">So sánh yếu. Khớp, hoặc * khi đã có</text>
+<text x="52.0" y="389.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">representation, thì sai: GET, HEAD nhận 304,</text>
+<text x="52.0" y="406.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">phương thức khác nhận 412.</text>
+<text x="52.0" y="423.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Đúng thì bỏ qua bước 4.</text>
+<rect x="384.0" y="342.0" width="96.0" height="24.0" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="432.0" y="354.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="bold" dominant-baseline="middle">304</text>
+<line x1="366.0" y1="354.0" x2="382.0" y2="354.0" stroke="#b45309" stroke-width="1.5" marker-end="url(#m_b45309)"/>
+<rect x="384.0" y="372.0" width="96.0" height="24.0" rx="12" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="432.0" y="384.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">412</text>
+<line x1="366.0" y1="384.0" x2="382.0" y2="384.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<line x1="203.0" y1="438.0" x2="203.0" y2="462.0" stroke="#334155" stroke-width="1.8" marker-end="url(#m_334155)"/>
+<rect x="40.0" y="464.0" width="326.0" height="70.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="52.0" y="482.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">4. GET/HEAD, không If-None-Match, có IMS</text>
+<text x="52.0" y="502.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">IMS là If-Modified-Since; ngày sai thì bỏ qua.</text>
+<text x="52.0" y="519.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Không đổi sau ngày đó thì sai.</text>
+<rect x="384.0" y="472.0" width="96.0" height="24.0" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="432.0" y="484.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="bold" dominant-baseline="middle">304</text>
+<line x1="366.0" y1="484.0" x2="382.0" y2="484.0" stroke="#b45309" stroke-width="1.5" marker-end="url(#m_b45309)"/>
+<line x1="203.0" y1="534.0" x2="203.0" y2="558.0" stroke="#334155" stroke-width="1.8" marker-end="url(#m_334155)"/>
+<rect x="40.0" y="560.0" width="326.0" height="53.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="52.0" y="578.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">6. Thực hiện phương thức</text>
+<text x="52.0" y="598.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Trả status của phương thức.</text>
+<rect x="384.0" y="568.0" width="96.0" height="24.0" rx="12" fill="#dcfce7" stroke="#047857" stroke-width="1.5"/>
+<text x="432.0" y="580.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle" font-weight="bold" dominant-baseline="middle">200, 201, 204</text>
+<line x1="366.0" y1="580.0" x2="382.0" y2="580.0" stroke="#047857" stroke-width="1.5" marker-end="url(#m_047857)"/>
+<rect x="530.0" y="142.0" width="316.0" height="70.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="542.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">a. Response là 200 của request chính</text>
+<text x="542.0" y="180.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Status khác 200 thì bỏ qua mọi điều kiện,</text>
+<text x="542.0" y="197.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">kể cả 201, 204 của PUT trong module dav.</text>
+<line x1="688.0" y1="212.0" x2="688.0" y2="236.0" stroke="#334155" stroke-width="1.8" marker-end="url(#m_334155)"/>
+<rect x="530.0" y="238.0" width="316.0" height="70.0" rx="8" fill="#f8fafc" stroke="#be123c" stroke-width="2"/>
+<text x="542.0" y="256.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">b. Có If-Unmodified-Since</text>
+<text x="542.0" y="276.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Xét cả khi có If-Match.</text>
+<text x="542.0" y="293.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Ngày sai cú pháp thành -1, nên sai.</text>
+<rect x="864.0" y="246.0" width="96.0" height="24.0" rx="12" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="912.0" y="258.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">412</text>
+<line x1="846.0" y1="258.0" x2="862.0" y2="258.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<line x1="688.0" y1="308.0" x2="688.0" y2="332.0" stroke="#334155" stroke-width="1.8" marker-end="url(#m_334155)"/>
+<rect x="530.0" y="334.0" width="316.0" height="70.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="542.0" y="352.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">c. Có If-Match</text>
+<text x="542.0" y="372.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">So từng byte với ETag hiện tại,</text>
+<text x="542.0" y="389.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không bỏ W/.</text>
+<rect x="864.0" y="342.0" width="96.0" height="24.0" rx="12" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="912.0" y="354.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#be123c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">412</text>
+<line x1="846.0" y1="354.0" x2="862.0" y2="354.0" stroke="#be123c" stroke-width="1.5" marker-end="url(#m_be123c)"/>
+<line x1="688.0" y1="404.0" x2="688.0" y2="428.0" stroke="#334155" stroke-width="1.8" marker-end="url(#m_334155)"/>
+<rect x="530.0" y="430.0" width="316.0" height="104.0" rx="8" fill="#f8fafc" stroke="#be123c" stroke-width="2"/>
+<text x="542.0" y="448.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">d. Có If-Modified-Since hoặc If-None-Match</text>
+<text x="542.0" y="468.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">IMS nói đã đổi thì cho qua ngay,</text>
+<text x="542.0" y="485.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không xét If-None-Match.</text>
+<text x="542.0" y="502.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">If-None-Match không khớp thì cho qua.</text>
+<text x="542.0" y="519.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Còn lại là 304.</text>
+<rect x="864.0" y="438.0" width="96.0" height="24.0" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="912.0" y="450.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="bold" dominant-baseline="middle">304</text>
+<line x1="846.0" y1="450.0" x2="862.0" y2="450.0" stroke="#b45309" stroke-width="1.5" marker-end="url(#m_b45309)"/>
+<line x1="688.0" y1="534.0" x2="688.0" y2="558.0" stroke="#334155" stroke-width="1.8" marker-end="url(#m_334155)"/>
+<rect x="530.0" y="560.0" width="316.0" height="53.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="542.0" y="578.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">e. Gửi response 200</text>
+<text x="542.0" y="598.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Response đi tiếp như bình thường.</text>
+<rect x="864.0" y="568.0" width="96.0" height="24.0" rx="12" fill="#dcfce7" stroke="#047857" stroke-width="1.5"/>
+<text x="912.0" y="580.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle" font-weight="bold" dominant-baseline="middle">200</text>
+<line x1="846.0" y1="580.0" x2="862.0" y2="580.0" stroke="#047857" stroke-width="1.5" marker-end="url(#m_047857)"/>
+</svg>

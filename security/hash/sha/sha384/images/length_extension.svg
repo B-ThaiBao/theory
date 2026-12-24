@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Length extension chạy được trên tag SHA-512, không chạy được trên tag SHA-384">
+<defs><marker id="m_ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="m_rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="m_violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="559" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Length extension cần đủ 8 word chaining value</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Tag SHA-512 là cả chaining value nên chạy tiếp được; tag SHA-384 thiếu H6, H7 (128 bit) nên tag giả sai</text>
+<text x="40.0" y="113.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">SHA-512: tag là H0..H7</text>
+<rect x="40.0" y="183.0" width="92.0" height="44.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="86.0" y="196.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">IV SHA-512</text>
+<text x="86.0" y="213.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8 word</text>
+<line x1="132.0" y1="205.0" x2="178.0" y2="205.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="180.0" y="185.0" width="40.0" height="40.0" rx="20" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="200.0" y="205.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C</text>
+<rect x="126.0" y="123.0" width="148.0" height="40.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="200.0" y="134.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">block 1</text>
+<text x="200.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">secret ‖ data ‖ glue</text>
+<line x1="200.0" y1="163.0" x2="200.0" y2="183.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="220.0" y1="205.0" x2="248.0" y2="205.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="250.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="276.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="302.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="328.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="354.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="380.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="406.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="432.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<text x="354.0" y="235.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chaining value sau block 1</text>
+<line x1="480.0" y1="130.0" x2="480.0" y2="257.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="462.0" y1="205.0" x2="498.0" y2="205.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="446.0" y="175.0" width="68" height="15" fill="#ffffff"/>
+<text x="480.0" y="183.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">tag 64 byte</text>
+<rect x="502.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="528.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="554.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="580.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="606.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="632.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="658.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="684.0" y="191.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<text x="606.0" y="235.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kẻ tấn công nạp làm chaining value</text>
+<line x1="712.0" y1="205.0" x2="738.0" y2="205.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="740.0" y="185.0" width="40.0" height="40.0" rx="20" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="760.0" y="205.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C</text>
+<rect x="686.0" y="123.0" width="148.0" height="40.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="760.0" y="134.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">block 2</text>
+<text x="760.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">"&amp;role=admin" ‖ padding</text>
+<line x1="760.0" y1="163.0" x2="760.0" y2="183.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="780.0" y1="205.0" x2="808.0" y2="205.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="810.0" y="179.0" width="160.0" height="52.0" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="890.0" y="196.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#047857" text-anchor="middle" font-weight="bold" dominant-baseline="middle">tag giả đúng</text>
+<text x="890.0" y="213.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#047857" text-anchor="middle" font-weight="normal" dominant-baseline="middle">server chấp nhận</text>
+<text x="40.0" y="318.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">SHA-384: tag là H0..H5, H6 và H7 ở lại server</text>
+<rect x="40.0" y="388.0" width="92.0" height="44.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="86.0" y="401.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">IV SHA-384</text>
+<text x="86.0" y="418.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8 word</text>
+<line x1="132.0" y1="410.0" x2="178.0" y2="410.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="180.0" y="390.0" width="40.0" height="40.0" rx="20" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="200.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C</text>
+<rect x="126.0" y="328.0" width="148.0" height="40.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="200.0" y="339.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">block 1</text>
+<text x="200.0" y="356.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">secret ‖ data ‖ glue</text>
+<line x1="200.0" y1="368.0" x2="200.0" y2="388.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="220.0" y1="410.0" x2="248.0" y2="410.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="250.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="276.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="302.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="328.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="354.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="380.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="406.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="432.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<text x="354.0" y="440.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chaining value sau block 1</text>
+<line x1="480.0" y1="335.0" x2="480.0" y2="462.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="462.0" y1="410.0" x2="498.0" y2="410.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="446.0" y="380.0" width="68" height="15" fill="#ffffff"/>
+<text x="480.0" y="388.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">tag 48 byte</text>
+<rect x="502.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="528.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="554.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="580.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="606.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="632.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<rect x="658.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#fff1f2" stroke="#e11d48" stroke-width="1.2"/>
+<text x="671.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">?</text>
+<rect x="684.0" y="396.0" width="26.0" height="28.0" rx="3" fill="#fff1f2" stroke="#e11d48" stroke-width="1.2"/>
+<text x="697.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">?</text>
+<text x="606.0" y="440.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">kẻ tấn công nạp làm chaining value</text>
+<line x1="712.0" y1="410.0" x2="738.0" y2="410.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="740.0" y="390.0" width="40.0" height="40.0" rx="20" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="760.0" y="410.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4c1d95" text-anchor="middle" font-weight="bold" dominant-baseline="middle">C</text>
+<rect x="686.0" y="328.0" width="148.0" height="40.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="760.0" y="339.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">block 2</text>
+<text x="760.0" y="356.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">"&amp;role=admin" ‖ padding</text>
+<line x1="760.0" y1="368.0" x2="760.0" y2="388.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<line x1="780.0" y1="410.0" x2="808.0" y2="410.0" stroke="#0f172a" stroke-width="2.0" marker-end="url(#m_ink)"/>
+<rect x="810.0" y="384.0" width="160.0" height="52.0" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+<text x="890.0" y="401.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#be123c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">tag giả sai</text>
+<text x="890.0" y="418.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#be123c" text-anchor="middle" font-weight="normal" dominant-baseline="middle">server từ chối</text>
+<text x="500.0" y="488.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Muốn tag giả đúng thì phải đoán trúng 128 bit của H6, H7: xác suất 1/2¹²⁸ cho mỗi lần thử.</text>
+<rect x="94.3" y="520.0" width="26" height="16" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="128.3" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">block dữ liệu</text>
+<rect x="239.0" y="520.0" width="26" height="16" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="273.0" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">hàm nén</text>
+<rect x="358.5" y="520.0" width="26" height="16" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="392.5" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chaining value của server</text>
+<rect x="588.2" y="520.0" width="26" height="16" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+<text x="622.2" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">kẻ tấn công biết</text>
+<rect x="756.0" y="520.0" width="26" height="16" rx="4" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+<text x="790.0" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">thiếu hay thất bại</text>
+</svg>

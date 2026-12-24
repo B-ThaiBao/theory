@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Ranh giới p1/p2 trong image MDD">
+<title>Ranh giới p1/p2 trong image MDD</title>
+<defs></defs>
+<rect x="0.5" y="0.5" width="999" height="599" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Ranh giới p1/p2 trong image MDD</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Island chứa ranh giới bắt đầu ở block hoặc record đầu tiên có data. Hình không theo tỉ lệ.</text>
+<text x="40.0" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Partition</text>
+<text x="40.0" y="149.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">sector 512 byte</text>
+<text x="214.0" y="106.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">24000256</text>
+<text x="444.0" y="106.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">24000504</text>
+<text x="594.0" y="106.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">24000512</text>
+<text x="820.0" y="106.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">24000768</text>
+<rect x="214" y="118" width="380" height="40" rx="0" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<rect x="594" y="118" width="342" height="40" rx="0" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<line x1="444" y1="118" x2="444" y2="158" stroke="#a5b4fc" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="820" y1="118" x2="820" y2="158" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="329.0" y="138.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">p1 NTFS, chưa ghi</text>
+<text x="513.0" y="138.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#312e81" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4 KiB cuối của p1</text>
+<text x="713.0" y="138.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">p2 FAT32</text>
+<text x="878.0" y="138.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">...</text>
+<rect x="582" y="118" width="12" height="40" rx="0" fill="#6366f1" stroke="#6366f1" stroke-width="1"/>
+<rect x="594" y="118" width="12" height="40" rx="0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1"/>
+<line x1="588" y1="160" x2="588" y2="172" stroke="#6366f1" stroke-width="1.5"/>
+<line x1="600" y1="160" x2="600" y2="172" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="582.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#312e81" text-anchor="end" font-weight="normal" dominant-baseline="middle">boot sector dự phòng NTFS (24000511)</text>
+<text x="606.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78350f" text-anchor="start" font-weight="normal" dominant-baseline="middle">boot sector FAT32 (24000512)</text>
+<text x="40.0" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">ext4, tmpfs</text>
+<text x="40.0" y="245.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">block 4 KiB</text>
+<rect x="214" y="214" width="230" height="40" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="329.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole</text>
+<rect x="444" y="214" width="150" height="40" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="519.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data</text>
+<rect x="594" y="214" width="342" height="40" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="765.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data, tới sector 24004455</text>
+<path d="M446,264 L446,270 L934,270 L934,264" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="690.0" y="284.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">island [24000504, 24004455]</text>
+<rect x="446" y="306" width="146" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="519.0" y="321.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">24000504</text>
+<text x="519.0" y="350.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8 sector</text>
+<rect x="596" y="306" width="338" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="765.0" y="321.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">24000512</text>
+<text x="765.0" y="350.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3944 sector</text>
+<text x="40.0" y="321.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">chunk sau dòng 56-58</text>
+<text x="40.0" y="406.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">ZFS</text>
+<text x="40.0" y="425.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">record 128 KiB</text>
+<rect x="214" y="394" width="380" height="40" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="404.0" y="414.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data, cả record</text>
+<rect x="594" y="394" width="226" height="40" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="707.0" y="414.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data, cả record</text>
+<rect x="820" y="394" width="116" height="40" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="878.0" y="414.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole</text>
+<path d="M216,444 L216,450 L818,450 L818,444" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="517.0" y="464.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">island [24000256, 24000767]</text>
+<rect x="216" y="486" width="602" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="517.0" y="501.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">24000256</text>
+<text x="517.0" y="530.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">512 sector</text>
+<text x="40.0" y="501.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">chunk của mdd</text>
+<text x="830.0" y="483.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">gen_dd.sh dòng 56</text>
+<text x="830.0" y="501.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">dd if=24000504</text>
+<text x="830.0" y="519.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">không có file này</text>
+<rect x="248.2421875" y="561" width="22" height="18" rx="3" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="278.2" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">p1 NTFS</text>
+<rect x="368.0390625" y="561" width="22" height="18" rx="3" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="398.0" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">p2 FAT32</text>
+<rect x="493.3046875" y="561" width="22" height="18" rx="3" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="523.3" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">data</text>
+<rect x="588.5859375" y="561" width="22" height="18" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="618.6" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">hole</text>
+<rect x="682.3828125" y="561" width="22" height="18" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="712.4" y="570.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chunk</text>
+</svg>

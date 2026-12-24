@@ -1,0 +1,91 @@
+#export OPSWAT_UPGRADE_URL="https://metascanbucket.s3-us-west-1.amazonaws.com/MD_Drive/3.0/update_infra/beta/"
+export OPSWAT_UPGRADE_URL="https://installer-cdn.opswat.com/MD_Drive/3.0/update_infra/main/"
+export OPSWAT_UPGRADE_YAML="mdd-pkg.yml"
+export OPSWAT_UPGRADE_PACKAGE="mdd-pkg.tgz"
+export OPSWAT_UPGRADE_RESET_METHOD="softreboot"
+
+# hide cursor
+#export OPSWAT_HIDE_CURSOR_ON_TOUCH_SCREEN="true"
+
+# Perform data reset to the system initial state while booting
+export DATA_RESET_ON_BOOT="false"
+export OPSWAT_RESET_PROTECTION_ON="false"
+
+# Perform data reset to the system initial state while hotkey hold for 2s
+export DATA_RESET_ON_HOTKEY="true"
+
+# Provide a list of file paths like Linux PATH var, colon (:) separated; if a colon is encountered use escape char ( \: )
+# Wildcard patterns (e.g. syslog*) are supported and matched by find's -wholename.
+export OPSWAT_DATA_RESET_EXCLUDE_FILES="\
+/os/rw/opt/ometadefender-drive/hash_cache:\
+/os/rw/opt/ometadefender-drive/Log/logfile:\
+/os/rw/opt/ometadefender-drive/Log:\
+/os/rw/var/log/opd-start.log:\
+/os/rw/var/log/ometascan:\
+/os/rw/var/crash:\
+/os/rw/var/log/syslog*:\
+/os/rw/var/log/kernel.log*:\
+/os/rw/var/log/dmesg*"
+export OPSWAT_UPGRADE_EXCLUDE_FILES="$OPSWAT_DATA_RESET_EXCLUDE_FILES:/os/rw/opt/ometadefender-drive/settings.json"
+
+export SUPPORT_PACKAGE_INCLUDE_LIST="\
+/os/rw/opt/ometadefender-drive/:\
+/os/rw/var/lib/dpkg/status:\
+/os/rw/etc/logrotate.d/ometascan:\
+/os/rw/root/.config/:\
+/os/rw/var/lib/ometascan/configs/loggers/SysLog:\
+/os/rw/var/log/:\
+/efi:\
+/data/license:\
+/data/deployment_id.txt:\
+/data/MetaDefender/:\
+/data/tools/state/logs/:\
+/etc/opd_version:\
+/os/persistence.conf:\
+/os/opd_board:\
+/os/fs_uuid:\
+/os/fs_label:\
+/os/prod_id:\
+/os/rw/etc/:\
+/os/rw/var/lib/dpkg/info/:\
+/os/rw/var/crash/:\
+/os/rw/var/lib/NetworkManager/"
+
+# hashes.db3 is the Skip-by-Hash list: customer file hashes that support does
+# not need. The trailing wildcard is deliberate (FD-7680) -- devices demoted out
+# of WAL can still have -wal/-shm/-journal sidecars next to the main file, and a
+# sidecar can hold hashes that never made it into the main file.
+export SUPPORT_PACKAGE_EXCLUDE_LIST="\
+/os/rw/opt/ometadefender-drive/ui:\
+/os/rw/opt/ometadefender-drive/resources:\
+/os/rw/opt/ometadefender-drive/vpack:\
+/os/rw/opt/ometadefender-drive/fonts:\
+/os/rw/opt/ometadefender-drive/filetype_7z:\
+/os/rw/var/tmp/ometascan/resources:\
+/os/rw/var/log/ometascan:\
+/os/rw/swapfile:\
+/os/rw/swapfile2:\
+/os/rw/swapfile3:\
+/os/rw/var/lib/ometascan:\
+/os/rw/var/lib/apt/lists/:\
+/data/settings/hashes.db3*"
+
+# Set to 1 to enter development mode
+export DEV_MODE=""
+
+# Supported screen resolution
+#export SCREEN_RESOLUTION="1920x1080"
+
+# Enable reset hold on hotkey KEY_LEFTSHIFT,KEY_LEFTALT,KEY_F7
+export DATA_RESET_ON_HOTKEY="true"
+
+# Enable auto extend os partition size
+export OPSWAT_AUTO_EXTEND_OS_FS_SIZE="true"
+
+# FD-6708 | OPTEL (OpenTelemetry) collector endpoint. When mdd is built with
+# MDD_ENABLE_OPTEL (deb built via build_linux.sh --optel), it exports metrics/traces
+# over gRPC OTLP to this collector. Leave empty to DISABLE telemetry (default).
+# Set to the collector URL to enable. Use an explicit scheme: plaintext gRPC requires
+# http:// (https:// for TLS) -- a bare host:port is silently treated as TLS and fails.
+#   e.g. export OTEL_EXPORTER_OTLP_ENDPOINT="http://collector.example.com:4317"
+export OTEL_EXPORTER_OTLP_ENDPOINT="http://localhost:4317"

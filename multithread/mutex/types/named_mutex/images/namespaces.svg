@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="1" y="1" width="998" height="598" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="500.0" y="40" font-size="21" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Không gian tên của kernel object trên Windows</tspan></text>
+<text x="500.0" y="64" font-size="13" font-weight="normal" fill="#64748b" text-anchor="middle"><tspan>Hai bản DTK ở hai session: tên Global\ trỏ tới một object, tên không tiền tố trỏ tới hai object</tspan></text>
+<rect x="220" y="92" width="560" height="80" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2"/>
+<text x="500.0" y="125.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Namespace toàn cục: một object</tspan></text>
+<text x="500.0" y="147.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">Global\MetaDefenderClientRunning</tspan></text>
+<rect x="60" y="250" width="380" height="100" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="250.0" y="293.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Namespace của session 1</tspan></text>
+<text x="250.0" y="315.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">MetaDefenderDriveToolkitUI</tspan></text>
+<rect x="560" y="250" width="380" height="100" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="750.0" y="293.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>Namespace của session 2</tspan></text>
+<text x="750.0" y="315.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">MetaDefenderDriveToolkitUI</tspan></text>
+<rect x="110" y="430" width="280" height="70" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="250.0" y="458.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>DTK backend thứ nhất</tspan></text>
+<text x="250.0" y="480.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan>user A, session 1</tspan></text>
+<rect x="610" y="430" width="280" height="70" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="750.0" y="458.9" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan>DTK backend thứ hai</tspan></text>
+<text x="750.0" y="480.9" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle"><tspan>user B, session 2</tspan></text>
+<line x1="250" y1="428" x2="250" y2="352" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="750" y1="428" x2="750" y2="352" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 390 445 L 460 445 L 460 174" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 610 445 L 540 445 L 540 174" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="452" y="400" font-size="13" font-weight="normal" fill="#334155" text-anchor="end"><tspan>tên </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">Global\</tspan></text>
+<text x="548" y="400" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>tên </tspan><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">Global\</tspan></text>
+<text x="258" y="400" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>tên không tiền tố</tspan></text>
+<text x="758" y="400" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>tên không tiền tố</tspan></text>
+<text x="552" y="205" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start"><tspan>Bản thứ hai mở object đã có:</tspan></text>
+<text x="552" y="223" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start"><tspan font-family="'DejaVu Sans Mono', Menlo, Consolas, 'Liberation Mono', monospace">ERROR_ALREADY_EXISTS</tspan></text>
+<text x="500" y="530" font-size="13" font-weight="normal" fill="#64748b" text-anchor="middle"><tspan>Service ở session 0: tên không tiền tố mặc định nằm trong namespace toàn cục</tspan></text>
+<rect x="229.0" y="558" width="18" height="18" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2"/>
+<text x="255.0" y="572" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>namespace toàn cục</tspan></text>
+<rect x="431.0" y="558" width="18" height="18" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+<text x="457.0" y="572" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>namespace của session</tspan></text>
+<rect x="657.0" y="558" width="18" height="18" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="2"/>
+<text x="683.0" y="572" font-size="13" font-weight="normal" fill="#334155" text-anchor="start"><tspan>process</tspan></text>
+</svg>

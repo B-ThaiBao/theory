@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Một transaction trong journal">
+<title>Một transaction trong journal</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="559" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Một transaction trong journal</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lab ở mục 8.1: tạo a.txt rồi fsync. Journal block 0 tới 8 là block 15 tới 23 của filesystem.</text>
+<text x="50.0" y="96.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">journal block</text>
+<rect x="50.0" y="120.0" width="120.0" height="80.0" rx="0" fill="#fecdd3" stroke="#fb7185" stroke-width="1.5"/>
+<text x="110.0" y="134.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#881337" text-anchor="middle" font-weight="700" dominant-baseline="middle">superblock</text>
+<text x="110.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">của journal</text>
+<text x="110.0" y="168.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">s_start 1</text>
+<text x="110.0" y="185.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">s_sequence 2</text>
+<text x="110.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<rect x="170.0" y="120.0" width="110.0" height="80.0" rx="0" fill="#fecdd3" stroke="#fb7185" stroke-width="1.5"/>
+<text x="225.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#881337" text-anchor="middle" font-weight="700" dominant-baseline="middle">descriptor</text>
+<text x="225.0" y="168.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">seq 2, 6 tag</text>
+<text x="225.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+<rect x="280.0" y="120.0" width="96.0" height="80.0" rx="0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="328.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">bản sao</text>
+<text x="328.0" y="168.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 25</text>
+<text x="328.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+<rect x="376.0" y="120.0" width="96.0" height="80.0" rx="0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="424.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">bản sao</text>
+<text x="424.0" y="168.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 1</text>
+<text x="424.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+<rect x="472.0" y="120.0" width="96.0" height="80.0" rx="0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="520.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">bản sao</text>
+<text x="520.0" y="168.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 41</text>
+<text x="520.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+<rect x="568.0" y="120.0" width="96.0" height="80.0" rx="0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="616.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">bản sao</text>
+<text x="616.0" y="168.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 10</text>
+<text x="616.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+<rect x="664.0" y="120.0" width="96.0" height="80.0" rx="0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="712.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">bản sao</text>
+<text x="712.0" y="168.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 0</text>
+<text x="712.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+<rect x="760.0" y="120.0" width="96.0" height="80.0" rx="0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="808.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">bản sao</text>
+<text x="808.0" y="168.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 9</text>
+<text x="808.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+<rect x="856.0" y="120.0" width="100.0" height="80.0" rx="0" fill="#fecdd3" stroke="#fb7185" stroke-width="1.5"/>
+<text x="906.0" y="151.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#881337" text-anchor="middle" font-weight="700" dominant-baseline="middle">commit</text>
+<text x="906.0" y="168.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">seq 2</text>
+<text x="906.0" y="110.0" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+<rect x="283.0" y="330.0" width="90.0" height="62.0" rx="0" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="328.0" y="352.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 25</text>
+<text x="328.0" y="369.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">inode bitmap</text>
+<path d="M 328.0 202.0 L 328.0 326.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="379.0" y="330.0" width="90.0" height="62.0" rx="0" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="424.0" y="352.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 1</text>
+<text x="424.0" y="369.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">GDT</text>
+<path d="M 424.0 202.0 L 424.0 326.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="475.0" y="330.0" width="90.0" height="62.0" rx="0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="520.0" y="352.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 41</text>
+<text x="520.0" y="369.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#075985" text-anchor="middle" font-weight="700" dominant-baseline="middle">bảng inode</text>
+<path d="M 520.0 202.0 L 520.0 326.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="571.0" y="330.0" width="90.0" height="62.0" rx="0" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="616.0" y="352.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 10</text>
+<text x="616.0" y="369.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">thư mục /</text>
+<path d="M 616.0 202.0 L 616.0 326.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="667.0" y="330.0" width="90.0" height="62.0" rx="0" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="712.0" y="352.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 0</text>
+<text x="712.0" y="369.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">superblock</text>
+<path d="M 712.0 202.0 L 712.0 326.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="763.0" y="330.0" width="90.0" height="62.0" rx="0" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="808.0" y="352.5" font-family="'DejaVu Sans Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">block 9</text>
+<text x="808.0" y="369.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">block bitmap</text>
+<path d="M 808.0 202.0 L 808.0 326.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="50.0" y="361.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">vị trí chính</text>
+<text x="50.0" y="381.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">(home location)</text>
+<text x="268.0" y="290.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">checkpoint hay replay:</text>
+<text x="268.0" y="308.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">ghi bản sao về vị trí chính</text>
+<path d="M 225.0 202 L 225.0 222 L 808.0 222" fill="none" stroke="#9f1239" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="54.0" y="240.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="start" font-weight="normal" dominant-baseline="middle">tag của descriptor ghi</text>
+<text x="54.0" y="258.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="start" font-weight="normal" dominant-baseline="middle">vị trí chính của từng bản sao</text>
+<text x="50.0" y="432.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">1. Ghi descriptor và các bản sao vào journal (block 1 tới 7).</text>
+<text x="50.0" y="454.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">2. Chỉ khi cả transaction đã nằm trong journal mới ghi commit (block 8). Có commit thì transaction có hiệu lực.</text>
+<text x="50.0" y="476.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">3. Checkpoint: về sau mới ghi các block về vị trí chính. Mất điện trước bước này thì replay làm lại đúng việc đó.</text>
+<text x="50.0" y="498.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">4. Checkpoint xong, s_start dời qua transaction này và vùng journal được dùng lại.</text>
+<rect x="91.4" y="520.0" width="18.0" height="16.0" rx="3" fill="#fecdd3" stroke="#fb7185" stroke-width="1.5"/>
+<text x="115.4" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">superblock của journal, descriptor, commit</text>
+<rect x="394.8" y="520.0" width="18.0" height="16.0" rx="3" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="418.8" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bản sao</text>
+<rect x="488.2" y="520.0" width="18.0" height="16.0" rx="3" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="512.2" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">superblock, GDT</text>
+<rect x="633.3" y="520.0" width="18.0" height="16.0" rx="3" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="657.3" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bitmap</text>
+<rect x="721.7" y="520.0" width="18.0" height="16.0" rx="3" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="745.7" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bảng inode</text>
+<rect x="835.0" y="520.0" width="18.0" height="16.0" rx="3" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="859.0" y="528.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">thư mục</text>
+</svg>

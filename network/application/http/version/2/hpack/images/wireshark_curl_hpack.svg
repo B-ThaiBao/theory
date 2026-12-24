@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="977" viewBox="0 0 1000 977" role="img" aria-label="Request 2 của curl trong Wireshark">
+<defs><title>Request 2 của curl trong Wireshark</title></defs>
+<rect x="0.5" y="0.5" width="999" height="976" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Request 2 của curl trong Wireshark</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Capture của mục 8.1, giải mã bằng file key của lab. Gói 19 là HEADERS của stream 3 (GET /a.css). Khung dưới là cây dissect của khối field, mỗi dòng Header là</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">một field. Ô vàng đánh dấu index và cách biểu diễn của năm field mà mục 8.1 nhắc tới.</text>
+<rect x="30.0" y="112.0" width="940.0" height="28.0" rx="6" fill="#e9e9ed" stroke="#c7c7cc" stroke-width="1.5"/>
+<text x="42.0" y="126.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">real_curl.pcap</text>
+<text x="958.0" y="126.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6e7781" text-anchor="end" font-weight="normal" dominant-baseline="middle">Wireshark 3.6</text>
+<rect x="30.0" y="140.0" width="940.0" height="26.0" rx="0" fill="#afffaf" stroke="#c7c7cc" stroke-width="1.5"/>
+<text x="40.0" y="153.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">http2</text>
+<rect x="30.0" y="166.0" width="940.0" height="22.0" rx="0" fill="#f3f3f5" stroke="#c7c7cc" stroke-width="1.5"/>
+<text x="36.0" y="177.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">No.</text>
+<text x="76.0" y="177.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">Time</text>
+<text x="176.0" y="177.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">Source</text>
+<text x="288.0" y="177.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">Destination</text>
+<text x="400.0" y="177.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">Protocol</text>
+<text x="470.0" y="177.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">Length</text>
+<text x="526.0" y="177.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" dominant-baseline="middle">Info</text>
+<rect x="30.0" y="188.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="199.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">9</text>
+<text x="76.0" y="199.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.047713239</text>
+<text x="176.0" y="199.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="288.0" y="199.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="400.0" y="199.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="199.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">112</text>
+<text x="526.0" y="199.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">Magic</text>
+<rect x="30.0" y="210.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="221.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">10</text>
+<text x="76.0" y="221.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.047735227</text>
+<text x="176.0" y="221.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="288.0" y="221.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="400.0" y="221.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="221.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">115</text>
+<text x="526.0" y="221.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">SETTINGS[0]</text>
+<rect x="30.0" y="232.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="243.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">11</text>
+<text x="76.0" y="243.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.047747123</text>
+<text x="176.0" y="243.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="288.0" y="243.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="400.0" y="243.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="243.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">101</text>
+<text x="526.0" y="243.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">WINDOW_UPDATE[0]</text>
+<rect x="30.0" y="254.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="265.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">12</text>
+<text x="76.0" y="265.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.047794619</text>
+<text x="176.0" y="265.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="288.0" y="265.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="400.0" y="265.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="265.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">156</text>
+<text x="526.0" y="265.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS[1]: GET /</text>
+<rect x="30.0" y="276.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="287.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">16</text>
+<text x="76.0" y="287.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.067991086</text>
+<text x="176.0" y="287.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="288.0" y="287.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="400.0" y="287.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="287.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">250</text>
+<text x="526.0" y="287.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">SETTINGS[0], WINDOW_UPDATE[0], SETTINGS[0], HEADERS[1]: 200 OK</text>
+<rect x="30.0" y="298.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">17</text>
+<text x="76.0" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.068022103</text>
+<text x="176.0" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="288.0" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="400.0" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">103</text>
+<text x="526.0" y="309.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">DATA[1] (text/html)</text>
+<rect x="30.0" y="320.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="331.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">18</text>
+<text x="76.0" y="331.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.068185953</text>
+<text x="176.0" y="331.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="288.0" y="331.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="400.0" y="331.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="331.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">97</text>
+<text x="526.0" y="331.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">SETTINGS[0]</text>
+<rect x="30.0" y="342.0" width="940.0" height="22.0" rx="0" fill="#cce4f7"/>
+<text x="36.0" y="353.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">19</text>
+<text x="76.0" y="353.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.068478950</text>
+<text x="176.0" y="353.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="288.0" y="353.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="400.0" y="353.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="353.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">135</text>
+<text x="526.0" y="353.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS[3]: GET /a.css</text>
+<rect x="30.0" y="364.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="375.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">21</text>
+<text x="76.0" y="375.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.088683651</text>
+<text x="176.0" y="375.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="288.0" y="375.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="400.0" y="375.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="375.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">227</text>
+<text x="526.0" y="375.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS[3]: 200 OK, DATA[3] (text/css)</text>
+<rect x="30.0" y="386.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="397.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">22</text>
+<text x="76.0" y="397.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.089028503</text>
+<text x="176.0" y="397.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="288.0" y="397.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="400.0" y="397.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="397.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">135</text>
+<text x="526.0" y="397.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS[5]: GET /b.js</text>
+<rect x="30.0" y="408.0" width="940.0" height="22.0" rx="0" fill="#e4ffc7"/>
+<text x="36.0" y="419.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">23</text>
+<text x="76.0" y="419.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">0.109267753</text>
+<text x="176.0" y="419.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">198.51.100.10</text>
+<text x="288.0" y="419.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">192.168.1.10</text>
+<text x="400.0" y="419.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HTTP2</text>
+<text x="470.0" y="419.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">231</text>
+<text x="526.0" y="419.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#12272e" text-anchor="start" font-weight="normal" dominant-baseline="middle">HEADERS[5]: 200 OK, DATA[5]</text>
+<rect x="30.0" y="166.0" width="940.0" height="264.0" rx="0" fill="none" stroke="#c7c7cc" stroke-width="1"/>
+<rect x="30.0" y="440.0" width="940.0" height="513.0" rx="0" fill="#ffffff" stroke="#c7c7cc" stroke-width="1.5"/>
+<path d="M42.0,451.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="56.0" y="455.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">HyperText Transfer Protocol 2</text>
+<path d="M60.0,472.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="74.0" y="476.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Stream: HEADERS, Stream ID: 3, Length 38, GET /a.css</text>
+<text x="92.0" y="497.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Length: 38</text>
+<text x="92.0" y="518.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Type: HEADERS (1)</text>
+<text x="92.0" y="539.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header Block Fragment: 820484606b910887c01f0891ba34188a73e5e6be62e0e13de9e84a7883bfbe1f11843490…</text>
+<text x="92.0" y="560.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">[Header Count: 8]</text>
+<path d="M79.5,576.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="92.0" y="581.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header: :method: GET</text>
+<path d="M79.5,597.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="92.0" y="602.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header: :path: /a.css</text>
+<path d="M79.5,618.0 l0,9 l6,-4.5 z" fill="#57606a"/>
+<text x="92.0" y="623.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header: :scheme: https</text>
+<path d="M78.0,640.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="92.0" y="644.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header: :authority: www.example.net</text>
+<text x="110.0" y="665.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Representation: Indexed Header Field</text>
+<rect x="107.0" y="676.0" width="55.3" height="20.0" rx="3" fill="#ffe08a"/>
+<text x="110.0" y="686.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Index: 64</text>
+<path d="M78.0,703.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="92.0" y="707.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header: authorization: Basic YWxpY2U6czNjcmV0</text>
+<rect x="107.0" y="718.0" width="370.4" height="20.0" rx="3" fill="#ffe08a"/>
+<text x="110.0" y="728.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Representation: Literal Header Field never Indexed - Indexed Name</text>
+<text x="110.0" y="749.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Index: 23</text>
+<path d="M78.0,766.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="92.0" y="770.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header: user-agent: curl/7.81.0</text>
+<text x="110.0" y="791.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Representation: Indexed Header Field</text>
+<rect x="107.0" y="802.0" width="55.3" height="20.0" rx="3" fill="#ffe08a"/>
+<text x="110.0" y="812.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Index: 63</text>
+<path d="M78.0,829.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="92.0" y="833.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header: accept: */*</text>
+<text x="110.0" y="854.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Representation: Indexed Header Field</text>
+<rect x="107.0" y="865.0" width="55.3" height="20.0" rx="3" fill="#ffe08a"/>
+<text x="110.0" y="875.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Index: 62</text>
+<path d="M78.0,892.5 l8,0 l-4,6 z" fill="#57606a"/>
+<text x="92.0" y="896.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Header: cookie: id=42</text>
+<rect x="107.0" y="907.0" width="370.4" height="20.0" rx="3" fill="#ffe08a"/>
+<text x="110.0" y="917.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Representation: Literal Header Field never Indexed - Indexed Name</text>
+<text x="110.0" y="938.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal" dominant-baseline="middle">Index: 32</text>
+</svg>

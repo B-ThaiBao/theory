@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Ba làn R, W, N theo thời gian 0 tới 440 ms. R giữ SHARED tới 301.1 ms. W giữ PENDING từ 1.0 ms, thử lại theo lịch ngủ, có EXCLUSIVE ở 329.9 ms, ghi xong ở 337.3 ms. N bị từ chối 13 lần, có SHARED ở 429.9 ms">
+<title>Dòng thời gian một COMMIT ở rollback journal</title>
+<defs>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Dòng thời gian một COMMIT ở rollback journal</text>
+<text x="500" y="60" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Lần chạy 1 của chương trình ở mục 3.1: R đang đọc, W commit, N tới khi W đã giữ PENDING</text>
+<text x="40.0" y="119.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">R</text>
+<text x="40.0" y="136.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">reader cũ</text>
+<text x="40.0" y="209.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">W</text>
+<text x="40.0" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">writer</text>
+<text x="40.0" y="299.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">N</text>
+<text x="40.0" y="316.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">reader mới</text>
+<path d="M693.7,100.0 L693.7,246.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M693.7,286.0 L693.7,345.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="688.7" y="90.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="400" dominant-baseline="middle">R COMMIT, 301.1 ms</text>
+<path d="M744.8,100.0 L744.8,246.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M744.8,286.0 L744.8,345.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="749.8" y="90.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">W có EXCLUSIVE, 329.9 ms</text>
+<path d="M922.1,268.0 L922.1,345.0" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="161.0" y="110.0" width="532.7" height="30.0" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="427.4" y="125.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">SHARED: đọc sum 69000 ba lần</text>
+<rect x="161.3" y="200.0" width="4.0" height="30.0" rx="2" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="163.3" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">UPDATE lấy RESERVED ở 0.75 ms, COMMIT lên PENDING ở 0.97 ms</text>
+<rect x="165.7" y="200.0" width="579.0" height="30.0" rx="6" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="453.2" y="215.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">PENDING 328.9 ms: chờ R bỏ SHARED</text>
+<rect x="744.8" y="200.0" width="13.1" height="30.0" rx="2" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="765.9" y="208.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">EXCLUSIVE 7.4 ms</text>
+<text x="765.9" y="224.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">4 fdatasync, xoá journal</text>
+<path d="M161.7,233.0 L161.7,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M163.6,233.0 L163.6,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M167.3,233.0 L167.3,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M176.2,233.0 L176.2,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M194.1,233.0 L194.1,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M220.8,233.0 L220.8,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M256.4,233.0 L256.4,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M300.8,233.0 L300.8,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M345.3,233.0 L345.3,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M389.8,233.0 L389.8,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M478.6,233.0 L478.6,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M567.3,233.0 L567.3,243.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M744.8,233.0 L744.8,243.0" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<text x="452.4" y="256.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">12 lần thử bị từ chối ở các mốc 0, 1, 3, 8, 18, 33, 53, 78, 103, 128, 178, 228 ms sau PENDING; lần ở mốc 328 ms được</text>
+<rect x="161.8" y="290.0" width="760.4" height="30.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="542.0" y="305.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="400" dominant-baseline="middle">chờ SHARED: ngủ 13 lần, mọi lần thử bị từ chối vì W giữ PENDING hay EXCLUSIVE</text>
+<rect x="922.1" y="290.0" width="4.0" height="30.0" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<path d="M161.8,323.0 L161.8,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M163.6,323.0 L163.6,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M167.3,323.0 L167.3,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M176.3,323.0 L176.3,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M194.1,323.0 L194.1,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M220.8,323.0 L220.8,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M256.4,323.0 L256.4,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M300.8,323.0 L300.8,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M345.3,323.0 L345.3,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M389.7,323.0 L389.7,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M478.5,323.0 L478.5,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M567.3,323.0 L567.3,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M744.7,323.0 L744.7,333.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M922.1,323.0 L922.1,333.0" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<text x="916.1" y="278.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="400" dominant-baseline="middle">N có SHARED ở 429.9 ms, đọc sum 69100</text>
+<path d="M160.0,362.0 L940.0,362.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<path d="M160.0,362.0 L160.0,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="160.0" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">0</text>
+<path d="M248.6,362.0 L248.6,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="248.6" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">50</text>
+<path d="M337.3,362.0 L337.3,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="337.3" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">100</text>
+<path d="M425.9,362.0 L425.9,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="425.9" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">150</text>
+<path d="M514.5,362.0 L514.5,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="514.5" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">200</text>
+<path d="M603.2,362.0 L603.2,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="603.2" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">250</text>
+<path d="M691.8,362.0 L691.8,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="691.8" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">300</text>
+<path d="M780.5,362.0 L780.5,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="780.5" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">350</text>
+<path d="M869.1,362.0 L869.1,368.0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="869.1" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">400</text>
+<text x="962.0" y="380.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">ms</text>
+<rect x="70.0" y="417.0" width="22.0" height="16.0" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="100.0" y="425.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">SHARED</text>
+<rect x="171.6" y="417.0" width="22.0" height="16.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="201.6" y="425.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">RESERVED</text>
+<rect x="288.4" y="417.0" width="22.0" height="16.0" rx="4" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="318.4" y="425.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">PENDING</text>
+<rect x="397.6" y="417.0" width="22.0" height="16.0" rx="4" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="427.6" y="425.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">EXCLUSIVE</text>
+<rect x="522.0" y="417.0" width="22.0" height="16.0" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="552.0" y="425.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">chờ lock</text>
+<path d="M642.8,417.0 L642.8,433.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<text x="652.8" y="425.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">lần thử lock bị từ chối</text>
+<path d="M832.4,417.0 L832.4,433.0" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<text x="842.4" y="425.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">lần thử được lock</text>
+</svg>

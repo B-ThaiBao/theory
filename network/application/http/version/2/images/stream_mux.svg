@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="424" viewBox="0 0 1000 424" role="img" aria-label="Frame của hai stream trên một kết nối TCP">
+<defs><marker id="m_0f172a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><title>Frame của hai stream trên một kết nối TCP</title></defs>
+<rect x="0.5" y="0.5" width="999" height="423" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Frame của hai stream trên một kết nối TCP</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Ca equal của lab thứ tự DATA ở mục 8.4: client xin /a trên stream 1 và /b trên stream 3, mỗi file 256 KiB. nginx cắt mỗi response thành frame DATA 8 KiB và gửi</text>
+<text x="500.0" y="80.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8 frame của stream này rồi 8 frame của stream kia, cùng thứ tự ở 10/10 lần chạy.</text>
+<rect x="210.0" y="125.0" width="22.0" height="14.0" rx="3" fill="#0369a1"/>
+<text x="240.0" y="132.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">stream 1, response của /a</text>
+<rect x="419.2" y="125.0" width="22.0" height="14.0" rx="3" fill="#ea580c"/>
+<text x="449.2" y="132.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">stream 3, response của /b</text>
+<text x="30.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Kết nối TCP</text>
+<text x="30.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">nginx tới client</text>
+<rect x="210.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="222.6" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="234.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="246.1" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="257.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="269.6" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="281.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="293.1" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<text x="257.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8 frame</text>
+<rect x="304.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="316.6" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="328.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="340.1" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="351.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="363.6" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="375.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="387.1" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<text x="351.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#ea580c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8 frame</text>
+<rect x="398.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="410.6" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="422.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="434.1" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="445.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="457.6" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="469.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="481.1" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<text x="445.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8 frame</text>
+<rect x="492.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="504.6" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="516.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="528.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="539.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="551.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="563.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="575.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<text x="539.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#ea580c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8 frame</text>
+<rect x="586.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="598.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="610.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="622.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="633.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="645.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="657.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="669.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<text x="633.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8 frame</text>
+<rect x="680.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="692.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="704.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="716.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="727.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="739.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="751.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="763.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<text x="727.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#ea580c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8 frame</text>
+<rect x="774.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="786.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="798.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="810.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="821.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="833.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="845.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<rect x="857.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#0369a1"/>
+<text x="821.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8 frame</text>
+<rect x="868.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="880.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="892.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="904.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="915.8" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="927.5" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="939.3" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<rect x="951.0" y="172.0" width="10.2" height="36.0" rx="2" fill="#ea580c"/>
+<text x="915.0" y="161.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#ea580c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8 frame</text>
+<line x1="210.0" y1="220.0" x2="962.0" y2="220.0" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="210.0" y1="220.0" x2="210.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="210.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<line x1="304.0" y1="220.0" x2="304.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="304.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">64</text>
+<line x1="398.0" y1="220.0" x2="398.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="398.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">128</text>
+<line x1="492.0" y1="220.0" x2="492.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="492.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">192</text>
+<line x1="586.0" y1="220.0" x2="586.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="586.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">256</text>
+<line x1="680.0" y1="220.0" x2="680.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="680.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">320</text>
+<line x1="774.0" y1="220.0" x2="774.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="774.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">384</text>
+<line x1="868.0" y1="220.0" x2="868.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="868.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">448</text>
+<line x1="962.0" y1="220.0" x2="962.0" y2="225.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="962.0" y="236.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">512</text>
+<text x="586.0" y="256.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">KiB client đã nhận, theo thứ tự byte trên kết nối</text>
+<rect x="210.8" y="172.0" width="10.2" height="36.0" rx="2" fill="none" stroke="#0f172a" stroke-width="2"/>
+<line x1="215.9" y1="210.0" x2="215.9" y2="292.0" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#m_0f172a)"/>
+<text x="30.0" y="308.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Frame DATA đầu tiên</text>
+<text x="30.0" y="326.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">phóng to</text>
+<rect x="210.0" y="294.0" width="430.0" height="40.0" rx="3" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<rect x="640.0" y="294.0" width="322.0" height="40.0" rx="3" fill="#0369a1"/>
+<text x="259.0" y="307.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">độ dài</text>
+<text x="259.0" y="323.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">8192</text>
+<line x1="308.0" y1="300.0" x2="308.0" y2="328.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="354.0" y="307.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">loại</text>
+<text x="354.0" y="323.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">DATA</text>
+<line x1="400.0" y1="300.0" x2="400.0" y2="328.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="435.0" y="307.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cờ</text>
+<text x="435.0" y="323.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<line x1="470.0" y1="300.0" x2="470.0" y2="328.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="555.0" y="307.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">stream</text>
+<text x="555.0" y="323.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<text x="801.0" y="314.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">payload: 8192 byte của /a</text>
+<text x="425.0" y="350.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">header 9 byte</text>
+<text x="801.0" y="350.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">payload</text>
+<text x="30.0" y="382.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Bên nhận đọc 9 byte header của từng frame, lấy độ dài để biết frame kết thúc ở đâu, rồi theo số stream ghép payload vào đúng response.</text>
+</svg>

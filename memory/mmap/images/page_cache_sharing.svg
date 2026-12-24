@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img" aria-label="Một page trong page cache, ba process">
+<title>Một page trong page cache, ba process</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="headm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="headr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="569" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Một page trong page cache, ba process</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Process A và B map resources.pak, process C gọi read() trên cùng file</text>
+<rect x="40.0" y="110.0" width="180.0" height="80.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="130.0" y="132.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Process A</text>
+<text x="130.0" y="156.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">mmap(MAP_SHARED)</text>
+<text x="130.0" y="176.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">đọc ghi qua PTE</text>
+<rect x="40.0" y="230.0" width="180.0" height="80.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="130.0" y="252.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Process B</text>
+<text x="130.0" y="276.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">mmap(MAP_SHARED)</text>
+<text x="130.0" y="296.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">đọc ghi qua PTE</text>
+<rect x="330.0" y="96.0" width="390.0" height="300.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="525.0" y="118.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">struct address_space</text>
+<text x="525.0" y="140.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">inode-&gt;i_mapping</tspan><tspan> của </tspan><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">resources.pak</tspan></text>
+<rect x="360.0" y="165.0" width="160.0" height="34.0" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="440.0" y="182.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">i_pages[0]</tspan><tspan>  folio</tspan></text>
+<rect x="360.0" y="205.0" width="160.0" height="34.0" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="440.0" y="222.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">i_pages[1]</tspan><tspan>  folio</tspan></text>
+<rect x="360.0" y="245.0" width="160.0" height="34.0" rx="6" fill="#dcfce7" stroke="#334155" stroke-width="2.5"/>
+<text x="440.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">i_pages[2]</tspan><tspan>  folio</tspan></text>
+<rect x="360.0" y="285.0" width="160.0" height="34.0" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="440.0" y="302.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">i_pages[3]</tspan><tspan>  folio</tspan></text>
+<rect x="360.0" y="325.0" width="160.0" height="34.0" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="440.0" y="342.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">i_pages[4]</tspan><tspan fill="#64748b">  trống</tspan></text>
+<rect x="545.0" y="290.0" width="160.0" height="90.0" rx="6" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="625.0" y="308.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">i_mmap</text>
+<text x="625.0" y="328.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">cây các VMA</text>
+<text x="625.0" y="346.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">đang map file:</text>
+<text x="625.0" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">VMA của A và B</text>
+<rect x="780.0" y="180.0" width="180.0" height="90.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="870.0" y="202.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" font-weight="700">Process C</text>
+<text x="870.0" y="226.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">read(fd, buf, 4096)</text>
+<text x="870.0" y="248.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">buf: bản chép riêng</text>
+<line x1="220.0" y1="150.0" x2="356.0" y2="256.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="300.0" y="190.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle">PTE</text>
+<line x1="220.0" y1="270.0" x2="356.0" y2="270.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="289.0" y="258.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">PTE</text>
+<line x1="522.0" y1="262.0" x2="776.0" y2="225.0" stroke="#64748b" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#headm)"/>
+<text x="650.0" y="272.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" dominant-baseline="middle">read(): chép sang buf</text>
+<rect x="400.0" y="448.0" width="250.0" height="50.0" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="525.0" y="473.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="middle"><tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">resources.pak</tspan><tspan> trên ext4</tspan></text>
+<line x1="440.0" y1="446.0" x2="440.0" y2="362.0" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="452.0" y="421.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" dominant-baseline="middle">miss: đọc từ đĩa vào folio mới (mục 3.2)</text>
+<rect x="35.6" y="530.0" width="20.0" height="16.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="63.6" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">process</text>
+<rect x="140.0" y="530.0" width="20.0" height="16.0" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="168.0" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">page cache của file</text>
+<rect x="330.8" y="530.0" width="20.0" height="16.0" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="358.8" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">cây i_mmap</text>
+<rect x="456.8" y="530.0" width="20.0" height="16.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="484.8" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">file trên đĩa</text>
+<line x1="604.4" y1="538.0" x2="624.4" y2="538.0" stroke="#334155" stroke-width="2"/>
+<text x="632.4" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">PTE trỏ vào page</text>
+<line x1="773.6" y1="538.0" x2="793.6" y2="538.0" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="801.6" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" dominant-baseline="middle">read() chép dữ liệu</text>
+</svg>

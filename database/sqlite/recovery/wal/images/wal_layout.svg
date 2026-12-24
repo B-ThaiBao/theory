@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-label="File -wal sau bốn transaction">
+<title>File -wal sau bốn transaction</title>
+<defs>
+<marker id="head_94a3b8_s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="609" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">File -wal sau bốn transaction</text>
+<text x="500" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Lab mục 2.1: 32992 byte, frame thứ k bắt đầu ở 32 + (k - 1) · 4120. Hình không theo tỉ lệ</text>
+<rect x="30" y="136" width="74" height="64" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="67" y="159" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">header</text>
+<text x="67" y="177.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">32 byte</text>
+<rect x="107" y="136" width="105.25" height="64" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<rect x="107" y="136" width="14" height="64" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="166.625" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 1</text>
+<text x="166.625" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 1</text>
+<text x="166.625" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">commit 0</text>
+<rect x="215.25" y="136" width="105.25" height="64" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<rect x="215.25" y="136" width="14" height="64" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="274.875" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 2</text>
+<text x="274.875" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 2</text>
+<text x="274.875" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">commit 0</text>
+<rect x="323.5" y="136" width="105.25" height="64" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<rect x="323.5" y="136" width="14" height="64" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="383.125" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 3</text>
+<text x="383.125" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 3</text>
+<text x="383.125" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">commit 0</text>
+<rect x="431.75" y="136" width="105.25" height="64" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<rect x="431.75" y="136" width="14" height="64" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="491.375" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 4</text>
+<text x="491.375" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 4</text>
+<text x="491.375" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">commit 0</text>
+<rect x="540" y="136" width="105.25" height="64" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2.6"/>
+<rect x="540" y="136" width="14" height="64" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="599.625" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 5</text>
+<text x="599.625" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 5</text>
+<text x="599.625" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle" font-weight="700" dominant-baseline="middle">commit 5</text>
+<rect x="648.25" y="136" width="105.25" height="64" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2.6"/>
+<rect x="648.25" y="136" width="14" height="64" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="707.875" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 6</text>
+<text x="707.875" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 3</text>
+<text x="707.875" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle" font-weight="700" dominant-baseline="middle">commit 5</text>
+<rect x="756.5" y="136" width="105.25" height="64" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2.6"/>
+<rect x="756.5" y="136" width="14" height="64" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="816.125" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 7</text>
+<text x="816.125" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 5</text>
+<text x="816.125" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle" font-weight="700" dominant-baseline="middle">commit 5</text>
+<rect x="864.75" y="136" width="105.25" height="64" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2.6"/>
+<rect x="864.75" y="136" width="14" height="64" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="924.375" y="152" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">frame 8</text>
+<text x="924.375" y="170" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">page 3</text>
+<text x="924.375" y="187" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle" font-weight="700" dominant-baseline="middle">commit 5</text>
+<text x="500" y="92" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Checksum nối tiếp: frame tính tiếp từ checksum của frame trước, bắt đầu từ checksum của header</text>
+<path d="M75,134 Q113.312,110 151.625,133" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#head_94a3b8_s)"/>
+<path d="M167.625,134 Q213.75,110 259.875,133" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#head_94a3b8_s)"/>
+<path d="M275.875,134 Q322,110 368.125,133" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#head_94a3b8_s)"/>
+<path d="M384.125,134 Q430.25,110 476.375,133" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#head_94a3b8_s)"/>
+<path d="M492.375,134 Q538.5,110 584.625,133" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#head_94a3b8_s)"/>
+<path d="M600.625,134 Q646.75,110 692.875,133" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#head_94a3b8_s)"/>
+<path d="M708.875,134 Q755,110 801.125,133" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#head_94a3b8_s)"/>
+<path d="M817.125,134 Q863.25,110 909.375,133" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#head_94a3b8_s)"/>
+<text x="30" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">0</text>
+<text x="104" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">32</text>
+<text x="215.25" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">4152</text>
+<text x="323.5" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">8272</text>
+<text x="431.75" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">12392</text>
+<text x="540" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">16512</text>
+<text x="648.25" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">20632</text>
+<text x="756.5" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">24752</text>
+<text x="864.75" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">28872</text>
+<text x="970" y="214" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">32992</text>
+<path d="M110,225 L110,230 L642.25,230 L642.25,225" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="376.125" y="245" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">T1: tạo bảng, 5 page</text>
+<path d="M651.25,225 L651.25,230 L750.5,230 L750.5,225" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="700.875" y="245" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">T2</text>
+<path d="M759.5,225 L759.5,230 L858.75,230 L858.75,225" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="809.125" y="245" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">T3</text>
+<path d="M867.75,225 L867.75,230 L967,230 L967,225" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="917.375" y="245" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">T4</text>
+<text x="30" y="284" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Header (offset 0-31)</text>
+<rect x="30" y="298" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="42" y="312" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">magic</text>
+<text x="42" y="331" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0x377f0682</text>
+<text x="247" y="312" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">0</text>
+<rect x="267" y="298" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="279" y="312" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">version</text>
+<text x="279" y="331" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">3007000</text>
+<text x="484" y="312" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">4</text>
+<rect x="504" y="298" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="516" y="312" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">page size</text>
+<text x="516" y="331" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">4096</text>
+<text x="721" y="312" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">8</text>
+<rect x="741" y="298" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="753" y="312" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">checkpoint sequence</text>
+<text x="753" y="331" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0</text>
+<text x="958" y="312" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">12</text>
+<rect x="30" y="352" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="42" y="366" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">salt-1</text>
+<text x="42" y="385" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0x55415356</text>
+<text x="247" y="366" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">16</text>
+<rect x="267" y="352" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="279" y="366" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">salt-2</text>
+<text x="279" y="385" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0xa60369f1</text>
+<text x="484" y="366" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">20</text>
+<rect x="504" y="352" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="516" y="366" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">checksum-1</text>
+<text x="516" y="385" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0x2b3a4468</text>
+<text x="721" y="366" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">24</text>
+<rect x="741" y="352" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="753" y="366" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">checksum-2</text>
+<text x="753" y="385" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0xd48b1fb3</text>
+<text x="958" y="366" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">28</text>
+<text x="30" y="432" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Frame 5 (offset 16512-20631): frame header 24 byte, rồi page</text>
+<rect x="30" y="446" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="42" y="460" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">số page</text>
+<text x="42" y="479" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">5</text>
+<text x="247" y="460" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">0</text>
+<rect x="267" y="446" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="279" y="460" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">commit size</text>
+<text x="279" y="479" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">5</text>
+<text x="484" y="460" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">4</text>
+<rect x="504" y="446" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="516" y="460" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">salt-1</text>
+<text x="516" y="479" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0x55415356</text>
+<text x="721" y="460" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">8</text>
+<rect x="741" y="446" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="753" y="460" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">salt-2</text>
+<text x="753" y="479" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0xa60369f1</text>
+<text x="958" y="460" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">12</text>
+<rect x="30" y="500" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="42" y="514" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">checksum-1</text>
+<text x="42" y="533" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0x09fa9210</text>
+<text x="247" y="514" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">16</text>
+<rect x="267" y="500" width="229" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="279" y="514" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">checksum-2</text>
+<text x="279" y="533" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">0x58cdd6e3</text>
+<text x="484" y="514" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">20</text>
+<rect x="504" y="500" width="466" height="46" rx="8" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="516" y="514" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#064e3b" text-anchor="start" font-weight="700" dominant-baseline="middle">nội dung page 5</text>
+<text x="516" y="533" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="400" dominant-baseline="middle">4096 byte</text>
+<text x="958" y="514" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" dominant-baseline="middle">24</text>
+<circle cx="195.711" cy="586" r="5.5" fill="#cbd5e1"/>
+<text x="209.711" y="586" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">header và frame header</text>
+<circle cx="395.836" cy="586" r="5.5" fill="#6ee7b7"/>
+<text x="409.836" y="586" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">frame, nội dung page</text>
+<circle cx="578.77" cy="586" r="5.5" fill="#047857"/>
+<text x="592.77" y="586" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" dominant-baseline="middle">commit frame: commit size khác 0</text>
+</svg>

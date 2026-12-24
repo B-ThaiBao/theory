@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Memory order chặn đổi thứ tự theo chiều nào">
+<title>Memory order chặn đổi thứ tự theo chiều nào</title>
+<defs>
+<marker id="head_059669" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="head_e11d48" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Memory order chặn đổi thứ tự theo chiều nào</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mỗi cột là một phép atomic. Mũi tên xanh: đọc ghi khác được đổi thứ tự qua phép đó. Mũi tên đỏ: bị chặn.</text>
+<text x="115.0" y="100" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">relaxed</text>
+<rect x="25" y="118" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="115.0" y="137.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía trước</text>
+<rect x="25" y="206" width="180" height="44" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="115.0" y="228.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">phép relaxed</text>
+<rect x="25" y="300" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="115.0" y="319.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía sau</text>
+<path d="M75.0,158 V294" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#head_059669)"/>
+<path d="M155.0,298 V162" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#head_059669)"/>
+<text x="115.0" y="362" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Không chặn chiều nào</text>
+<text x="307.0" y="100" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15.5" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">acquire</text>
+<rect x="217" y="118" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="307.0" y="137.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía trước</text>
+<rect x="217" y="206" width="180" height="44" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="307.0" y="228.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">load acquire</text>
+<rect x="217" y="300" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="307.0" y="319.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía sau</text>
+<path d="M267.0,158 V294" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#head_059669)"/>
+<path d="M347.0,298 V256" fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_e11d48)"/>
+<path d="M357.0,270 L369.0,282" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M357.0,282 L369.0,270" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<text x="307.0" y="362" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chặn đọc ghi phía sau</text>
+<text x="307.0" y="380" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">vượt lên trước</text>
+<text x="499.0" y="100" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15.5" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">release</text>
+<rect x="409" y="118" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="499.0" y="137.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía trước</text>
+<rect x="409" y="206" width="180" height="44" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="499.0" y="228.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">store release</text>
+<rect x="409" y="300" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="499.0" y="319.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía sau</text>
+<path d="M459.0,158 V200" fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_e11d48)"/>
+<path d="M437.0,176 L449.0,188" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M437.0,188 L449.0,176" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M539.0,298 V162" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#head_059669)"/>
+<text x="499.0" y="362" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chặn đọc ghi phía trước</text>
+<text x="499.0" y="380" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tụt xuống sau</text>
+<text x="691.0" y="100" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">acq_rel</text>
+<rect x="601" y="118" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="691.0" y="137.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía trước</text>
+<rect x="601" y="206" width="180" height="44" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="691.0" y="228.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">RMW acq_rel</text>
+<rect x="601" y="300" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="691.0" y="319.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía sau</text>
+<path d="M651.0,158 V200" fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_e11d48)"/>
+<path d="M629.0,176 L641.0,188" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M629.0,188 L641.0,176" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M731.0,298 V256" fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_e11d48)"/>
+<path d="M741.0,270 L753.0,282" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M741.0,282 L753.0,270" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<text x="691.0" y="362" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chặn cả hai chiều</text>
+<text x="883.0" y="100" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15.5" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">seq_cst</text>
+<rect x="793" y="118" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="883.0" y="137.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía trước</text>
+<rect x="793" y="206" width="180" height="44" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="883.0" y="228.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">phép seq_cst</text>
+<rect x="793" y="300" width="180" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="883.0" y="319.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Đọc ghi phía sau</text>
+<path d="M843.0,158 V200" fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_e11d48)"/>
+<path d="M821.0,176 L833.0,188" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M821.0,188 L833.0,176" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M923.0,298 V256" fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head_e11d48)"/>
+<path d="M933.0,270 L945.0,282" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M933.0,282 L945.0,270" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<text x="883.0" y="362" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Chặn cả hai chiều, và mọi</text>
+<text x="883.0" y="380" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">phép seq_cst có chung</text>
+<text x="883.0" y="398" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">một thứ tự</text>
+<path d="M318.6484375,437 H338.6484375" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#head_059669)"/>
+<text x="352.6484375" y="437" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Được đổi thứ tự qua phép atomic</text>
+<path d="M599.1171875,437 H619.1171875" fill="none" stroke="#e11d48" stroke-width="2" marker-end="url(#head_e11d48)"/>
+<text x="633.1171875" y="437" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Bị chặn</text>
+</svg>

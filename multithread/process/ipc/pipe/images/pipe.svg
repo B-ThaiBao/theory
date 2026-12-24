@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-label="Bộ đệm pipe trong kernel">
+<title>Bộ đệm pipe trong kernel</title>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_ext" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker>
+<marker id="head_soft" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="head_good" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="409" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Bộ đệm pipe trong kernel</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" dominant-baseline="middle">Kernel lo phần chờ: không cần mutex hay condition variable ở user space.</text>
+<rect x="50.0" y="156.0" width="200.0" height="64.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="150.0" y="179.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">Process ghi</text>
+<text x="150.0" y="200.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">write(fd[1], buf, n)</text>
+<rect x="750.0" y="156.0" width="200.0" height="64.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="850.0" y="179.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">Process đọc</text>
+<text x="850.0" y="200.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">read(fd[0], buf, n)</text>
+<rect x="296.0" y="96.0" width="408.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="316.0" y="118.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="700" dominant-baseline="middle">KERNEL</text>
+<text x="500.0" y="142.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">Bộ đệm pipe, mặc định 64 KiB</text>
+<rect x="326.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 2"/>
+<rect x="348.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 2"/>
+<rect x="370.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 2"/>
+<rect x="392.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 2"/>
+<rect x="414.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 2"/>
+<rect x="436.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 2"/>
+<rect x="458.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="480.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="502.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="524.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="546.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="568.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="590.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="612.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="634.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<rect x="656.0" y="162.0" width="18.0" height="44.0" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<text x="500.0" y="226.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">16 page x 4 KiB, đổi bằng F_SETPIPE_SZ</text>
+<text x="500.0" y="262.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600" dominant-baseline="middle">Dòng byte một chiều, không có ranh giới message</text>
+<path d="M254,188 L318.0,188" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head)"/>
+<text x="288.0" y="172.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">fd[1]</text>
+<path d="M680.0,188 L744,188" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head)"/>
+<text x="712.0" y="172.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">fd[0]</text>
+<rect x="72.6" y="237.0" width="154.8" height="26.0" rx="13.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+<circle cx="86.6" cy="250.0" r="4.5" fill="#059669"/>
+<text x="97.6" y="250.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="700" dominant-baseline="middle">đầy: write() chặn</text>
+<rect x="771.3" y="237.0" width="157.4" height="26.0" rx="13.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+<circle cx="785.3" cy="250.0" r="4.5" fill="#059669"/>
+<text x="796.3" y="250.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="700" dominant-baseline="middle">rỗng: read() chặn</text>
+<rect x="257.3" y="311.0" width="485.5" height="26.0" rx="13.0" fill="#f1f5f9" stroke="#334155" stroke-width="1.2"/>
+<circle cx="271.3" cy="324.0" r="4.5" fill="#334155"/>
+<text x="282.3" y="324.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">mỗi lần ghi tối đa 4096 byte (PIPE_BUF) thì không bị xen dữ liệu</text>
+<rect x="170.0" y="367.0" width="22.0" height="18.0" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.2"/>
+<text x="202.0" y="376.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Process ghi</text>
+<rect x="303.6" y="366.0" width="14.0" height="20.0" rx="3" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+<text x="331.6" y="376.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Page có dữ liệu</text>
+<rect x="458.5" y="366.0" width="14.0" height="20.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="486.5" y="376.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Page trống</text>
+<rect x="581.0" y="367.0" width="22.0" height="18.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="613.0" y="376.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Process đọc</text>
+</svg>

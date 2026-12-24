@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="940" viewBox="0 0 1000 940" role="img" aria-label="Hai đường sinh khóa RSA của OpenSSL 3.0.2: đường legacy và đường SP 800-56B">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><title>Hai đường sinh khóa RSA trong OpenSSL 3.0.2</title></defs>
+<rect x="0.5" y="0.5" width="999" height="939" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Hai đường sinh khóa RSA trong OpenSSL 3.0.2</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">b là số bit của n, ℓ là số bit của một thừa số; khóa hai thừa số có ℓ = b/2</text>
+<rect x="330.0" y="86.0" width="340.0" height="40.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="500.0" y="106.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Tham số vào: b, số thừa số, e</text>
+<path d="M500.0,126.0 L500.0,150.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M500.0,152.0 L665.0,190.0 L500.0,228.0 L335.0,190.0 z" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="500.0" y="190.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2 thừa số và b ≥ 2048?</text>
+<path d="M335.0,190.0 L250.0,190.0 L250.0,244.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="292.0" y="177.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không</text>
+<path d="M665.0,190.0 L750.0,190.0 L750.0,244.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="707.0" y="177.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có</text>
+<rect x="30.0" y="244" width="440.0" height="548" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="250.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#334155" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đường legacy</text>
+<text x="250.0" y="287.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">rsa_multiprime_keygen</text>
+<rect x="50.0" y="304.0" width="400.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="250.0" y="318.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Số ℓ bit ngẫu nhiên, lẻ</text>
+<text x="250.0" y="337.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hai bit cao nhất bằng 1</text>
+<path d="M250.0,352.0 L250.0,374.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="50.0" y="374.0" width="400.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="250.0" y="388.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Sàng: cộng 2 nhiều lần</text>
+<text x="250.0" y="407.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tới khi không chia hết số nguyên tố lẻ nhỏ nào</text>
+<path d="M250.0,422.0 L250.0,444.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="50.0" y="444.0" width="400.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="250.0" y="458.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Miller-Rabin 64 vòng</text>
+<text x="250.0" y="477.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">128 vòng khi ℓ &gt; 2048; trượt thì rút số mới</text>
+<path d="M250.0,492.0 L250.0,514.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="50.0" y="514.0" width="400.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="250.0" y="528.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gcd(p − 1, e) = 1?</text>
+<text x="250.0" y="547.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không thì tìm số khác</text>
+<path d="M250.0,562.0 L250.0,584.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="50.0" y="584.0" width="400.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="250.0" y="598.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lặp cho từng thừa số</text>
+<text x="250.0" y="617.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">rồi đổi chỗ để p &gt; q</text>
+<path d="M250.0,632.0 L250.0,654.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="50.0" y="654.0" width="400.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="250.0" y="668.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">d = e<tspan dy="-5" font-size="10.4">−1</tspan><tspan dy="5"> mod φ(n)</tspan></text>
+<text x="250.0" y="687.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không kiểm độ dài của d</text>
+<path d="M250.0,702.0 L250.0,724.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="50.0" y="724.0" width="400.0" height="48.0" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="250.0" y="738.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">d<tspan dy="3.6" font-size="10.4">P</tspan><tspan dy="-3.6">, d</tspan><tspan dy="3.6" font-size="10.4">Q</tspan><tspan dy="-3.6">, q</tspan><tspan dy="3.6" font-size="10.4">Inv</tspan></text>
+<text x="250.0" y="757.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không có phép kiểm cặp khóa</text>
+<rect x="530.0" y="244" width="440.0" height="548" rx="12" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="750.0" y="266.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#065f46" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Đường SP 800-56B</text>
+<text x="750.0" y="287.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ossl_rsa_sp800_56b_generate_key</text>
+<rect x="550.0" y="304.0" width="400.0" height="48.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="318.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Hai số nguyên tố phụ r<tspan dy="3.6" font-size="10.4">1</tspan><tspan dy="-3.6">, r</tspan><tspan dy="3.6" font-size="10.4">2</tspan></text>
+<text x="750.0" y="337.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ít nhất 141, 171, 201 bit khi b = 2048, 3072, 4096</text>
+<path d="M750.0,352.0 L750.0,374.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="550.0" y="374.0" width="400.0" height="48.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="388.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">X ngẫu nhiên trong [2<tspan dy="-5" font-size="10.4">ℓ</tspan><tspan dy="5">/√2, 2</tspan><tspan dy="-5" font-size="10.4">ℓ</tspan><tspan dy="5">)</tspan></text>
+<text x="750.0" y="407.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Y: số đầu tiên ≥ X có Y ≡ R (mod 2r<tspan dy="3.2" font-size="9.2">1</tspan><tspan dy="-3.2">r</tspan><tspan dy="3.2" font-size="9.2">2</tspan><tspan dy="-3.2">)</tspan></text>
+<path d="M750.0,422.0 L750.0,444.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="550.0" y="444.0" width="400.0" height="48.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="458.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gcd(Y − 1, e) = 1, rồi BN_check_prime</text>
+<text x="750.0" y="477.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trượt thì thử Y + 2r<tspan dy="3.2" font-size="9.2">1</tspan><tspan dy="-3.2">r</tspan><tspan dy="3.2" font-size="9.2">2</tspan></text>
+<path d="M750.0,492.0 L750.0,514.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="550.0" y="514.0" width="400.0" height="48.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="528.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Tìm q cùng cách</text>
+<text x="750.0" y="547.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">|p − q| hay |X<tspan dy="3.2" font-size="9.2">p</tspan><tspan dy="-3.2"> − X</tspan><tspan dy="3.2" font-size="9.2">q</tspan><tspan dy="-3.2">| ≤ 2</tspan><tspan dy="-4.5" font-size="9.2">ℓ−100</tspan><tspan dy="4.5">: tìm lại q</tspan></text>
+<path d="M750.0,562.0 L750.0,584.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="550.0" y="584.0" width="400.0" height="48.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="598.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">d = e<tspan dy="-5" font-size="10.4">−1</tspan><tspan dy="5"> mod λ(n)</tspan></text>
+<text x="750.0" y="617.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">d ≤ 2<tspan dy="-4.5" font-size="9.2">b/2</tspan><tspan dy="4.5">: tìm lại cả p và q</tspan></text>
+<path d="M750.0,632.0 L750.0,654.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="550.0" y="654.0" width="400.0" height="48.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="668.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">d<tspan dy="3.6" font-size="10.4">P</tspan><tspan dy="-3.6">, d</tspan><tspan dy="3.6" font-size="10.4">Q</tspan><tspan dy="-3.6">, q</tspan><tspan dy="3.6" font-size="10.4">Inv</tspan></text>
+<text x="750.0" y="687.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cùng công thức với đường legacy</text>
+<path d="M750.0,702.0 L750.0,724.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="550.0" y="724.0" width="400.0" height="48.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="738.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Kiểm cặp khóa</text>
+<text x="750.0" y="757.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">(2<tspan dy="-4.5" font-size="9.2">e</tspan><tspan dy="4.5"> mod n)</tspan><tspan dy="-4.5" font-size="9.2">d</tspan><tspan dy="4.5"> mod n = 2</tspan></text>
+<path d="M250.0,772.0 L250.0,822.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M750.0,772.0 L750.0,822.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="180.0" y="822.0" width="640.0" height="50.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="500.0" y="837.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Khóa gồm 8 số</text>
+<text x="500.0" y="856.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">n, e, d, p, q, d<tspan dy="3.5" font-size="10">P</tspan><tspan dy="-3.5">, d</tspan><tspan dy="3.5" font-size="10">Q</tspan><tspan dy="-3.5">, q</tspan><tspan dy="3.5" font-size="10">Inv</tspan></text>
+<rect x="199.4" y="900.0" width="26" height="16" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="233.4" y="908.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">tham số, phép chọn đường, khóa ra</text>
+<rect x="501.0" y="900.0" width="26" height="16" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="535.0" y="908.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">đường legacy</text>
+<rect x="651.4" y="900.0" width="26" height="16" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="685.4" y="908.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">đường SP 800-56B</text>
+</svg>

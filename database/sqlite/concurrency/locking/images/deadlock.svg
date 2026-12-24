@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="Hai process A và B cùng BEGIN, SELECT rồi UPDATE. UPDATE của B nhận SQLITE_BUSY ngay vì A giữ RESERVED. COMMIT của A chờ B unlock SHARED tới hết timeout rồi nhận SQLITE_BUSY. B ROLLBACK, COMMIT lần nữa của A thành công">
+<title>Deadlock giữa hai transaction DEFERRED</title>
+<defs>
+<marker id="head_cbd5e1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cbd5e1"/></marker>
+<marker id="head_64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="head_b91c1c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="699" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Deadlock giữa hai transaction DEFERRED</text>
+<text x="500" y="60" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Kịch bản s1 của mục 7: hai process, rollback journal, busy handler của sqlite3_busy_timeout(), timeout 2000 ms</text>
+<rect x="140" y="84" width="180" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="230" y="101" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Process A</text>
+<path d="M230,120 L230,608" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="680" y="84" width="180" height="34" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="770" y="101" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Process B</text>
+<path d="M770,120 L770,608" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="60" y="132" width="340" height="50" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="230" y="147.5" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">BEGIN; SELECT</text>
+<text x="230" y="166.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14532d" text-anchor="middle" font-weight="400" dominant-baseline="middle">SHARED</text>
+<rect x="600" y="194" width="340" height="50" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="770" y="209.5" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">BEGIN; SELECT</text>
+<text x="770" y="228.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14532d" text-anchor="middle" font-weight="400" dominant-baseline="middle">SHARED</text>
+<rect x="60" y="256" width="340" height="50" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="230" y="271.5" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">UPDATE</text>
+<text x="230" y="290.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#78350f" text-anchor="middle" font-weight="400" dominant-baseline="middle">RESERVED</text>
+<rect x="600" y="318" width="340" height="68" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="770" y="333" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">UPDATE</text>
+<text x="770" y="352" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14532d" text-anchor="middle" font-weight="400" dominant-baseline="middle">SQLITE_BUSY ngay, 0 lần gọi handler</text>
+<text x="770" y="371" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14532d" text-anchor="middle" font-weight="400" dominant-baseline="middle">vẫn giữ SHARED</text>
+<rect x="60" y="398" width="340" height="68" rx="10" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="230" y="413" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">COMMIT</text>
+<text x="230" y="432" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7c2d12" text-anchor="middle" font-weight="400" dominant-baseline="middle">SQLITE_BUSY sau 2002.5 ms, 30 lần gọi</text>
+<text x="230" y="451" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7c2d12" text-anchor="middle" font-weight="400" dominant-baseline="middle">ở lại PENDING</text>
+<rect x="600" y="478" width="340" height="50" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="493.5" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">ROLLBACK</text>
+<text x="770" y="512.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">UNLOCKED</text>
+<rect x="60" y="540" width="340" height="68" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="230" y="555" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', Consolas, monospace" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">COMMIT</text>
+<text x="230" y="574" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">chạy lại: xong sau 6.1 ms, 0 lần gọi</text>
+<text x="230" y="593" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">UNLOCKED</text>
+<path d="M597,352 L403,281" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#head_64748b)"/>
+<text x="500" y="262" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="400" dominant-baseline="middle">B cần R, A đang giữ</text>
+<text x="500" y="279" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">không chờ</text>
+<path d="M403,432 L597,378" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#head_b91c1c)"/>
+<text x="500" y="454" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7f1d1d" text-anchor="middle" font-weight="400" dominant-baseline="middle">A cần S, B đang giữ</text>
+<text x="500" y="471" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7f1d1d" text-anchor="middle" font-weight="700" dominant-baseline="middle">chờ tới hết timeout</text>
+<text x="70" y="640" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">Màu khối: mức lock sau bước</text>
+<rect x="290" y="632" width="22" height="16" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="320" y="640" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">UNLOCKED</text>
+<rect x="420" y="632" width="22" height="16" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="450" y="640" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">SHARED</text>
+<rect x="540" y="632" width="22" height="16" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="570" y="640" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">RESERVED</text>
+<rect x="680" y="632" width="22" height="16" rx="4" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5"/>
+<text x="710" y="640" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">PENDING</text>
+<path d="M170,674 L204,674" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#head_b91c1c)"/>
+<text x="212" y="674" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">chờ bằng busy handler</text>
+<path d="M500,674 L534,674" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#head_64748b)"/>
+<text x="542" y="674" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">không gọi busy handler, trả SQLITE_BUSY ngay</text>
+</svg>

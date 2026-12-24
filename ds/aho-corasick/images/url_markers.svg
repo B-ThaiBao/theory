@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="470" viewBox="0 0 1040 470" role="img" aria-label="Một URL sau khi chèn byte đánh dấu">
+<title>Một URL sau khi chèn byte đánh dấu</title>
+<rect x="0.5" y="0.5" width="1039" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="520.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Một URL sau khi chèn byte đánh dấu</text>
+<text x="520.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">https://api.github.com/settings thành chuỗi dưới đây. Mỗi điều kiện trên host hay path thành một chuỗi con</text>
+<rect x="250.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="262.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#92400e" text-anchor="middle" font-weight="700" dominant-baseline="middle">FF</text>
+<rect x="276.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="288.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">.</text>
+<rect x="302.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="314.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">a</text>
+<rect x="328.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="340.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">p</text>
+<rect x="354.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="366.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">i</text>
+<rect x="380.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="392.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">.</text>
+<rect x="406.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="418.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">g</text>
+<rect x="432.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="444.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">i</text>
+<rect x="458.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="470.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">t</text>
+<rect x="484.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="496.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">h</text>
+<rect x="510.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="522.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">u</text>
+<rect x="536.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="548.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">b</text>
+<rect x="562.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="574.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">.</text>
+<rect x="588.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="600.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">c</text>
+<rect x="614.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="626.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">o</text>
+<rect x="640.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="652.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">m</text>
+<rect x="666.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="678.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">.</text>
+<rect x="692.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="704.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#92400e" text-anchor="middle" font-weight="700" dominant-baseline="middle">FE</text>
+<rect x="718.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="730.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">/</text>
+<rect x="744.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="756.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">s</text>
+<rect x="770.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="782.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">e</text>
+<rect x="796.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="808.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">t</text>
+<rect x="822.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="834.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">t</text>
+<rect x="848.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="860.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">i</text>
+<rect x="874.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="886.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">n</text>
+<rect x="900.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="912.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">g</text>
+<rect x="926.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="938.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">s</text>
+<rect x="952.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="964.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#92400e" text-anchor="middle" font-weight="700" dominant-baseline="middle">FD</text>
+<rect x="978.0" y="112.0" width="24.0" height="32.0" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="990.0" y="128.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#92400e" text-anchor="middle" font-weight="700" dominant-baseline="middle">FB</text>
+<text x="262.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">đầu URL</text>
+<text x="704.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">hết host</text>
+<text x="964.0" y="160.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">hết path</text>
+<text x="990.0" y="174.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">hết URL</text>
+<text x="40.0" y="128.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="700" dominant-baseline="middle">Chuỗi được quét</text>
+<text x="40.0" y="230.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">host kết thúc bằng github.com</text>
+<rect x="406.0" y="215.0" width="310.0" height="30.0" rx="6" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="561.0" y="230.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#4c1d95" text-anchor="middle" font-weight="700" dominant-baseline="middle">github.com. FE</text>
+<text x="40.0" y="278.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">host bắt đầu bằng api</text>
+<rect x="250.0" y="263.0" width="128.0" height="30.0" rx="6" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="314.0" y="278.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#4c1d95" text-anchor="middle" font-weight="700" dominant-baseline="middle">FF .api</text>
+<text x="40.0" y="326.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">host đúng bằng api.github.com</text>
+<rect x="250.0" y="311.0" width="466.0" height="30.0" rx="6" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="483.0" y="326.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#4c1d95" text-anchor="middle" font-weight="700" dominant-baseline="middle">FF .api.github.com. FE</text>
+<text x="40.0" y="374.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">path bắt đầu bằng /settings</text>
+<rect x="692.0" y="359.0" width="258.0" height="30.0" rx="6" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="821.0" y="374.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#4c1d95" text-anchor="middle" font-weight="700" dominant-baseline="middle">FE /settings</text>
+<circle cx="158.8" cy="438" r="5" fill="#f59e0b"/>
+<text x="173.8" y="438.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">byte đánh dấu, không có trong URL</text>
+<circle cx="434.8" cy="438" r="5" fill="#93c5fd"/>
+<text x="449.8" y="438.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">host</text>
+<circle cx="515.8" cy="438" r="5" fill="#6ee7b7"/>
+<text x="530.8" y="438.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">path</text>
+<circle cx="598.2" cy="438" r="5" fill="#a78bfa"/>
+<text x="613.2" y="438.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">pattern của điều kiện, khớp ở đúng chỗ này</text>
+</svg>

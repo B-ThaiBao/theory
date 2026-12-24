@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="890" viewBox="0 0 1000 890" role="img" aria-label="Pipeline quét file của MDD">
+<title>Pipeline quét file của MDD</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="head_ext" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c1d95"/></marker><marker id="head_soft" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="head_red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="head_green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="889" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700">Pipeline quét file của MDD</tspan></text>
+<text x="500.0" y="62.0" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">Mỗi chỗ chứa có giới hạn. Bên đẩy chờ khi chỗ sau đầy, bên lấy ra báo khi vừa có chỗ.</tspan></text>
+<rect x="560.0" y="86.0" width="390.0" height="50.0" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="755.0" y="100.5" fill="#4c1d95" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">MD Core</tspan></text>
+<text x="755.0" y="121.5" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">mỗi worker giữ một file đang quét</tspan></text>
+<rect x="20.0" y="160.0" width="960.0" height="430.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="40.0" y="180.0" fill="#64748b" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700">PROCESS MDPROXY</tspan></text>
+<rect x="20.0" y="640.0" width="960.0" height="180.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="40.0" y="660.0" fill="#64748b" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700">PROCESS BACKEND </tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">mdd</tspan></text>
+<rect x="60.0" y="250.0" width="180.0" height="56.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="150.0" y="267.5" fill="#312e81" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">Thread duyệt file</tspan></text>
+<text x="150.0" y="288.5" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">FileSystemWorker</tspan></text>
+<rect x="290.0" y="253.0" width="180.0" height="50.0" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<rect x="302.0" y="263.0" width="26" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="334.5" y="263.0" width="26" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="367.0" y="263.0" width="26" height="30" rx="5" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.2"/>
+<rect x="399.5" y="263.0" width="26" height="30" rx="5" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.2"/>
+<rect x="432.0" y="263.0" width="26" height="30" rx="5" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="380.0" y="238.0" fill="#78350f" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="normal">_taskQueue</tspan></text>
+<text x="380.0" y="320.0" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">cùng </tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">_finishedTasks</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal"> dưới 2000</tspan></text>
+<rect x="522.0" y="250.0" width="196.0" height="56.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="620.0" y="267.5" fill="#064e3b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">Worker, mặc định 10</tspan></text>
+<text x="620.0" y="288.5" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">ThreadProcessorImpl</tspan></text>
+<rect x="800.0" y="250.0" width="160.0" height="56.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="880.0" y="267.5" fill="#312e81" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">Server webhook</tspan></text>
+<text x="880.0" y="288.5" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">HandleResult</tspan></text>
+<path d="M240.0,278.0 L288.0,278.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<path d="M470.0,278.0 L520.0,278.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<path d="M800.0,278.0 L720.0,278.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="759.0" y="264.0" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">set_value</tspan></text>
+<path d="M640.0,250.0 L640.0,138.0" fill="none" stroke="#4c1d95" stroke-width="2" marker-end="url(#head_ext)"/>
+<text x="632.0" y="196.0" fill="#4c1d95" text-anchor="end" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700">POST /file</tspan></text>
+<path d="M880.0,136.0 L880.0,248.0" fill="none" stroke="#4c1d95" stroke-width="2" marker-end="url(#head_ext)"/>
+<text x="872.0" y="196.0" fill="#4c1d95" text-anchor="end" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700">POST </tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">/result/&lt;id&gt;</tspan></text>
+<path d="M550,250 L550,214 L150,214 L150,248" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#head)"/>
+<text x="350.0" y="202.0" fill="#475569" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">Signal()</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal"> sau mỗi lần lấy file khỏi hàng</tspan></text>
+<rect x="47.1" y="325.0" width="205.8" height="26" rx="13" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+<circle cx="62.1" cy="338.0" r="4.5" fill="#059669"/>
+<text x="156.0" y="338.0" fill="#065f46" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700">hàng đầy: chờ </tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">WakeSignal</tspan></text>
+<rect x="631.1" y="325.0" width="207.8" height="26" rx="13" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+<circle cx="646.1" cy="338.0" r="4.5" fill="#059669"/>
+<text x="741.0" y="338.0" fill="#065f46" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700">chờ kết quả: </tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">future.get()</tspan></text>
+<rect x="609.9" y="359.0" width="300.3" height="26" rx="13" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+<circle cx="624.9" cy="372.0" r="4.5" fill="#059669"/>
+<text x="766.0" y="372.0" fill="#065f46" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">_finishedTasks</tspan><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700"> đầy: chờ condvar, 50 ms</tspan></text>
+<path d="M580.0,306.0 L580.0,408.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="490.0" y="410.0" width="180.0" height="50.0" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<rect x="502.0" y="420.0" width="26" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="534.5" y="420.0" width="26" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="567.0" y="420.0" width="26" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="599.5" y="420.0" width="26" height="30" rx="5" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.2"/>
+<rect x="632.0" y="420.0" width="26" height="30" rx="5" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="476.0" y="424.0" fill="#78350f" text-anchor="end" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="normal">_finishedTasks</tspan></text>
+<text x="476.0" y="445.0" fill="#64748b" text-anchor="end" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">tối đa 20 MiB</tspan></text>
+<path d="M580.0,460.0 L580.0,498.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<rect x="490.0" y="500.0" width="180.0" height="56.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="580.0" y="517.5" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="normal">PullScanResults()</tspan></text>
+<text x="580.0" y="538.5" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">khi nhận method 180005</tspan></text>
+<path d="M670,528 L770,528 L770,388" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#head)"/>
+<text x="780.0" y="470.0" fill="#475569" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">notify_all</tspan></text>
+<path d="M490,528 L40,528 L40,278 L58,278" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#head)"/>
+<text x="265.0" y="516.0" fill="#475569" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">Signal()</tspan></text>
+<path d="M580.0,556.0 L580.0,698.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="592.0" y="615.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">kết quả, qua stdout của mdproxy</tspan></text>
+<rect x="490.0" y="700.0" width="180.0" height="56.0" rx="10" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="580.0" y="717.5" fill="#312e81" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">Thread poll</tspan></text>
+<text x="580.0" y="738.5" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">PullData()</tspan></text>
+<rect x="280.0" y="703.0" width="160.0" height="50.0" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<rect x="292.0" y="713.0" width="26" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="328.7" y="713.0" width="26" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="365.3" y="713.0" width="26" height="30" rx="5" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.2"/>
+<rect x="402.0" y="713.0" width="26" height="30" rx="5" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.2"/>
+<rect x="60.0" y="700.0" width="180.0" height="56.0" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="150.0" y="717.5" fill="#064e3b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">5 thread xử lý</tspan></text>
+<text x="150.0" y="738.5" fill="#334155" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">ParsingResult()</tspan></text>
+<path d="M490.0,728.0 L442.0,728.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<path d="M280.0,728.0 L242.0,728.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="360.0" y="770.0" fill="#78350f" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="normal">_workloads</tspan></text>
+<text x="360.0" y="791.0" fill="#64748b" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal">quá 2000 file thì thôi poll</tspan></text>
+<rect x="55.3" y="778.0" width="189.3" height="26" rx="13" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+<circle cx="70.3" cy="791.0" r="4.5" fill="#059669"/>
+<text x="156.0" y="791.0" fill="#065f46" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700">rỗng: chờ condvar, 1 s</tspan></text>
+<rect x="452.5" y="778.0" width="254.9" height="26" rx="13" fill="#fff7ed" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="467.5" cy="791.0" r="4.5" fill="#ea580c"/>
+<text x="586.0" y="791.0" fill="#9a3412" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700">chờ bằng polling, 25 ms đến 1 s</tspan></text>
+<path d="M510,700 L510,676 L150,676 L150,698" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#head)"/>
+<text x="330.0" y="664.0" fill="#475569" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="normal">notify_all</tspan></text>
+<circle cx="87.1" cy="858" r="5" fill="#059669"/>
+<text x="100.1" y="858.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">Chờ bằng tín hiệu</tspan></text>
+<circle cx="250.4" cy="858" r="5" fill="#ea580c"/>
+<text x="263.4" y="858.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">Chờ bằng polling</tspan></text>
+<rect x="403.2" y="849" width="18" height="18" rx="4" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="429.2" y="858.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">Chỗ chứa có giới hạn</tspan></text>
+<path d="M595.5,858.0 L623.5,858.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head)"/>
+<text x="633.5" y="858.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">File và kết quả</tspan></text>
+<path d="M758.3,858.0 L786.3,858.0" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#head)"/>
+<text x="796.3" y="858.0" fill="#334155" text-anchor="start" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal">Tín hiệu đánh thức</tspan></text>
+</svg>

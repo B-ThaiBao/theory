@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Data và hole trong một file">
+<title>Data và hole trong một file</title>
+<defs><marker id="head_d97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="head_2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="head_94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Data và hole trong một file</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Các lần ghi 1 byte ở sector 0, 16, 40, 48, 80 trên filesystem block 4 KiB. Hình không theo tỉ lệ.</text>
+<text x="40.0" y="192.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">File</text>
+<text x="40.0" y="211.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">mỗi ô là 4 KiB</text>
+<rect x="214.0" y="178" width="56" height="44" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="242.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data</text>
+<rect x="270.0" y="178" width="56" height="44" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="298.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole</text>
+<rect x="326.0" y="178" width="56" height="44" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="354.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data</text>
+<rect x="382.0" y="178" width="56" height="44" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="410.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole</text>
+<rect x="438.0" y="178" width="56" height="44" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="466.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole</text>
+<rect x="494.0" y="178" width="56" height="44" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="522.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data</text>
+<rect x="550.0" y="178" width="56" height="44" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="578.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data</text>
+<rect x="606.0" y="178" width="56" height="44" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="634.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole</text>
+<rect x="662.0" y="178" width="56" height="44" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="690.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole</text>
+<rect x="718.0" y="178" width="56" height="44" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="746.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole</text>
+<rect x="774.0" y="178" width="56" height="44" rx="0" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="802.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#134e4a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">data</text>
+<rect x="830.0" y="178" width="110" height="44" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="885.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hole tới EOF</text>
+<text x="214.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<text x="270.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+<text x="326.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">16</text>
+<text x="382.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">24</text>
+<text x="438.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">32</text>
+<text x="494.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">40</text>
+<text x="550.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">48</text>
+<text x="606.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">56</text>
+<text x="662.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">64</text>
+<text x="718.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">72</text>
+<text x="774.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">80</text>
+<text x="830.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">88</text>
+<text x="940.0" y="238.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">EOF</text>
+<path d="M217.0,174 Q242.0,122 267.0,172" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#head_d97706)"/>
+<path d="M273.0,174 Q298.0,122 323.0,172" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#head_2563eb)"/>
+<path d="M329.0,174 Q354.0,122 379.0,172" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#head_d97706)"/>
+<path d="M385.0,174 Q438.0,94 491.0,172" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#head_2563eb)"/>
+<path d="M497.0,174 Q550.0,94 603.0,172" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#head_d97706)"/>
+<path d="M609.0,174 Q690.0,94 771.0,172" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#head_2563eb)"/>
+<path d="M777.0,174 Q802.0,122 827.0,172" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#head_d97706)"/>
+<path d="M833.0,174 Q885.0,94 937.0,172" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#head_94a3b8)"/>
+<text x="885.0" y="124.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#be123c" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ENXIO</text>
+<text x="885.0" y="106.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#be123c" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hết data</text>
+<text x="40.0" y="284.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Island</text>
+<text x="40.0" y="303.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">FindDataWithHoles</text>
+<path d="M216.0,266 L216.0,272 L268.0,272 L268.0,266" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="242.0" y="288.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">[0, 7]</text>
+<path d="M328.0,266 L328.0,272 L380.0,272 L380.0,266" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="354.0" y="288.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">[16, 23]</text>
+<path d="M496.0,266 L496.0,272 L604.0,272 L604.0,266" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="550.0" y="288.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">[40, 55]</text>
+<path d="M776.0,266 L776.0,272 L828.0,272 L828.0,266" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="802.0" y="288.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">[80, 87]</text>
+<text x="40.0" y="352.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Chunk</text>
+<text x="40.0" y="371.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">WriteImageWithHoles</text>
+<rect x="216.0" y="340" width="52.0" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="242.0" y="355.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">0</text>
+<text x="242.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4 KiB</text>
+<rect x="328.0" y="340" width="52.0" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="354.0" y="355.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">16</text>
+<text x="354.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4 KiB</text>
+<rect x="496.0" y="340" width="108.0" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="550.0" y="355.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">40</text>
+<text x="550.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8 KiB</text>
+<rect x="776.0" y="340" width="52.0" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="802.0" y="355.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">80</text>
+<text x="802.0" y="384.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4 KiB</text>
+<text x="885.0" y="355.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">tên = sector đầu</text>
+<rect x="124.140625" y="427" width="22" height="18" rx="3" fill="#ccfbf1" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="154.1" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">data</text>
+<rect x="219.421875" y="427" width="22" height="18" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="249.4" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">hole</text>
+<path d="M313.21875,441 Q324.21875,425 335.21875,441" fill="none" stroke="#d97706" stroke-width="2"/>
+<text x="343.2" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">SEEK_HOLE: tới hole kế tiếp</text>
+<path d="M560.234375,441 Q571.234375,425 582.234375,441" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="590.2" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">SEEK_DATA: tới data kế tiếp</text>
+<rect x="806.484375" y="427" width="22" height="18" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="836.5" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chunk</text>
+</svg>

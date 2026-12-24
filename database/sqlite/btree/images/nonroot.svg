@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img" aria-label="balance_nonroot khi chèn id 601 vào page lá 7">
+<title>balance_nonroot khi chèn id 601 vào page lá 7</title>
+<defs>
+
+</defs>
+<rect x="0.5" y="0.5" width="1039.0" height="619.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="520.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">balance_nonroot khi chèn id 601 vào page lá 7</text>
+<text x="520.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400" dominant-baseline="middle">Số byte cell và con trỏ của từng page qua các bước, trên 4088 byte mỗi page lá</text>
+<text x="380.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 6</text>
+<text x="560.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 7</text>
+<text x="740.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 8</text>
+<text x="920.0" y="100.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">page 11, mới</text>
+<text x="40.0" y="138.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Trước khi chèn</text>
+<text x="40.0" y="158.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">cell mới 88 byte tràn ở page 7</text>
+<rect x="300.0" y="116.0" width="160.0" height="62.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="312.0" y="128.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+<rect x="312.0" y="128.0" width="135.1" height="10.0" rx="3" fill="#93c5fd" stroke="#93c5fd" stroke-width="1"/>
+<text x="380.0" y="159.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">4061 byte</text>
+<rect x="480.0" y="116.0" width="160.0" height="62.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<rect x="492.0" y="128.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#f59e0b" stroke-width="1"/>
+<rect x="492.0" y="128.0" width="134.6" height="10.0" rx="3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1"/>
+<text x="560.0" y="159.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">4046 byte + 88 tràn</text>
+<rect x="660.0" y="116.0" width="160.0" height="62.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="672.0" y="128.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+<rect x="672.0" y="128.0" width="135.6" height="10.0" rx="3" fill="#93c5fd" stroke="#93c5fd" stroke-width="1"/>
+<text x="740.0" y="159.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">4075 byte</text>
+<text x="40.0" y="214.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Bước 3: dồn trái</text>
+<text x="40.0" y="234.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">page đầu lấy cell tới khi đầy</text>
+<rect x="300.0" y="192.0" width="160.0" height="62.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="312.0" y="204.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+<rect x="312.0" y="204.0" width="135.1" height="10.0" rx="3" fill="#93c5fd" stroke="#93c5fd" stroke-width="1"/>
+<text x="380.0" y="235.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">4061 byte</text>
+<rect x="480.0" y="192.0" width="160.0" height="62.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="492.0" y="204.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+<rect x="492.0" y="204.0" width="134.9" height="10.0" rx="3" fill="#93c5fd" stroke="#93c5fd" stroke-width="1"/>
+<text x="560.0" y="235.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">4055 byte</text>
+<rect x="660.0" y="192.0" width="160.0" height="62.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="672.0" y="204.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+<rect x="672.0" y="204.0" width="135.1" height="10.0" rx="3" fill="#93c5fd" stroke="#93c5fd" stroke-width="1"/>
+<text x="740.0" y="235.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">4061 byte</text>
+<rect x="840.0" y="192.0" width="160.0" height="62.0" rx="8" fill="#d1fae5" stroke="#34d399" stroke-width="1.5"/>
+<rect x="852.0" y="204.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#34d399" stroke-width="1"/>
+<rect x="852.0" y="204.0" width="3.1" height="10.0" rx="3" fill="#34d399" stroke="#34d399" stroke-width="1"/>
+<text x="920.0" y="235.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">93 byte</text>
+<text x="40.0" y="290.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Bước 4: cặp 8 và 11</text>
+<text x="40.0" y="310.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">chuyển cell sang phải</text>
+<rect x="300.0" y="268.0" width="160.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="312.0" y="280.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="312.0" y="280.0" width="135.1" height="10.0" rx="3" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="1"/>
+<text x="380.0" y="311.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">4061 byte</text>
+<rect x="480.0" y="268.0" width="160.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="492.0" y="280.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="492.0" y="280.0" width="134.9" height="10.0" rx="3" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="1"/>
+<text x="560.0" y="311.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">4055 byte</text>
+<rect x="660.0" y="268.0" width="160.0" height="62.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<rect x="672.0" y="280.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#f59e0b" stroke-width="1"/>
+<rect x="672.0" y="280.0" width="69.9" height="10.0" rx="3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1"/>
+<text x="740.0" y="311.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">2101 byte</text>
+<rect x="840.0" y="268.0" width="160.0" height="62.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<rect x="852.0" y="280.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#f59e0b" stroke-width="1"/>
+<rect x="852.0" y="280.0" width="68.3" height="10.0" rx="3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1"/>
+<text x="920.0" y="311.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">2053 byte</text>
+<text x="40.0" y="366.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Bước 4: cặp 7 và 8</text>
+<text x="40.0" y="386.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">chuyển cell sang phải</text>
+<rect x="300.0" y="344.0" width="160.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="312.0" y="356.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="312.0" y="356.0" width="135.1" height="10.0" rx="3" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="1"/>
+<text x="380.0" y="387.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">4061 byte</text>
+<rect x="480.0" y="344.0" width="160.0" height="62.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<rect x="492.0" y="356.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#f59e0b" stroke-width="1"/>
+<rect x="492.0" y="356.0" width="102.9" height="10.0" rx="3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1"/>
+<text x="560.0" y="387.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">3093 byte</text>
+<rect x="660.0" y="344.0" width="160.0" height="62.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<rect x="672.0" y="356.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#f59e0b" stroke-width="1"/>
+<rect x="672.0" y="356.0" width="101.9" height="10.0" rx="3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1"/>
+<text x="740.0" y="387.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">3063 byte</text>
+<rect x="840.0" y="344.0" width="160.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="852.0" y="356.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="852.0" y="356.0" width="68.3" height="10.0" rx="3" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="1"/>
+<text x="920.0" y="387.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">2053 byte</text>
+<text x="40.0" y="442.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Bước 4: cặp 6 và 7</text>
+<text x="40.0" y="462.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">chuyển cell sang phải</text>
+<rect x="300.0" y="420.0" width="160.0" height="62.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<rect x="312.0" y="432.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#f59e0b" stroke-width="1"/>
+<rect x="312.0" y="432.0" width="119.6" height="10.0" rx="3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1"/>
+<text x="380.0" y="463.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">3594 byte</text>
+<rect x="480.0" y="420.0" width="160.0" height="62.0" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<rect x="492.0" y="432.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#f59e0b" stroke-width="1"/>
+<rect x="492.0" y="432.0" width="118.4" height="10.0" rx="3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1"/>
+<text x="560.0" y="463.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle">3560 byte</text>
+<rect x="660.0" y="420.0" width="160.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="672.0" y="432.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="672.0" y="432.0" width="101.9" height="10.0" rx="3" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="1"/>
+<text x="740.0" y="463.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">3063 byte</text>
+<rect x="840.0" y="420.0" width="160.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="852.0" y="432.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="852.0" y="432.0" width="68.3" height="10.0" rx="3" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="1"/>
+<text x="920.0" y="463.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="700" dominant-baseline="middle">2053 byte</text>
+<text x="40.0" y="518.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700" dominant-baseline="middle">Kết quả</text>
+<text x="40.0" y="538.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">87.9%, 87.1%, 74.9%, 50.2%</text>
+<rect x="300.0" y="496.0" width="160.0" height="62.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="312.0" y="508.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+<rect x="312.0" y="508.0" width="119.6" height="10.0" rx="3" fill="#93c5fd" stroke="#93c5fd" stroke-width="1"/>
+<text x="380.0" y="539.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">3594 byte, 62 cell</text>
+<rect x="480.0" y="496.0" width="160.0" height="62.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="492.0" y="508.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+<rect x="492.0" y="508.0" width="118.4" height="10.0" rx="3" fill="#93c5fd" stroke="#93c5fd" stroke-width="1"/>
+<text x="560.0" y="539.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">3560 byte, 61 cell</text>
+<rect x="660.0" y="496.0" width="160.0" height="62.0" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="672.0" y="508.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+<rect x="672.0" y="508.0" width="101.9" height="10.0" rx="3" fill="#93c5fd" stroke="#93c5fd" stroke-width="1"/>
+<text x="740.0" y="539.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle">3063 byte, 53 cell</text>
+<rect x="840.0" y="496.0" width="160.0" height="62.0" rx="8" fill="#d1fae5" stroke="#34d399" stroke-width="1.5"/>
+<rect x="852.0" y="508.0" width="136.0" height="10.0" rx="3" fill="#ffffff" stroke="#34d399" stroke-width="1"/>
+<rect x="852.0" y="508.0" width="68.3" height="10.0" rx="3" fill="#34d399" stroke="#34d399" stroke-width="1"/>
+<text x="920.0" y="539.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#065f46" text-anchor="middle" font-weight="700" dominant-baseline="middle">2053 byte, 35 cell</text>
+<circle cx="110.5" cy="590" r="5.5" fill="#93c5fd"/>
+<text x="126.5" y="590.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">page sau bước dồn trái hay kết quả</text>
+<circle cx="387.0" cy="590" r="5.5" fill="#f59e0b"/>
+<text x="403.0" y="590.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">page vừa đổi hay đang tràn</text>
+<circle cx="614.2" cy="590" r="5.5" fill="#cbd5e1"/>
+<text x="630.2" y="590.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">page không đổi ở bước đó</text>
+<circle cx="830.6" cy="590" r="5.5" fill="#34d399"/>
+<text x="846.6" y="590.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="400" dominant-baseline="middle">page mới cấp</text>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-label="Ba trạng thái của futex word">
+<title>Ba trạng thái của futex word</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="head_9f1239" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9f1239"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="609" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle">Ba trạng thái của futex word</text>
+<text x="500.0" y="62" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mutex thường của glibc là một int 4 byte. Chỉ các mũi tên đỏ gọi vào kernel, nên khi không ai tranh chấp thì lock và unlock không có syscall nào.</text>
+<rect x="40" y="268" width="240" height="104" rx="14" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="160" y="298" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#064e3b" text-anchor="middle" font-weight="700" dominant-baseline="middle">0</text>
+<text x="160" y="330" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Tự do</text>
+<rect x="380" y="268" width="240" height="104" rx="14" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="500" y="298" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#312e81" text-anchor="middle" font-weight="700" dominant-baseline="middle">1</text>
+<text x="500" y="330" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Bị giữ</text>
+<text x="500" y="350" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không thread nào chờ</text>
+<rect x="720" y="268" width="240" height="104" rx="14" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="840" y="298" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#9f1239" text-anchor="middle" font-weight="700" dominant-baseline="middle">2</text>
+<text x="840" y="330" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Bị giữ</text>
+<text x="840" y="350" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">có thể có thread đang ngủ</text>
+<path d="M230,266 Q330,208 430,266" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="330" y="222" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">lock: CAS 0 thành 1</text>
+<path d="M430,374 Q330,432 230,374" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="330" y="418" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">unlock: exchange về 0, thấy 1</text>
+<path d="M570,266 Q670,208 770,266" fill="none" stroke="#9f1239" stroke-width="2" marker-end="url(#head_9f1239)"/>
+<text x="670" y="222" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">lock thấy 1: exchange 2, futex_wait</text>
+<path d="M790,374 Q500,620 210,374" fill="none" stroke="#9f1239" stroke-width="2" marker-end="url(#head_9f1239)"/>
+<rect x="331.5" y="487.0" width="337.0" height="20.0" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="500" y="497" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="normal" dominant-baseline="middle">unlock: exchange về 0, thấy 2: futex_wake một thread</text>
+<path d="M120,266 Q500,50 880,266" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#head_334155)"/>
+<rect x="315.9" y="148.0" width="368.2" height="20.0" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="500" y="158" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">thread vừa thức: exchange 2, giữ khóa nếu giá trị cũ là 0</text>
+<path d="M962,298 C1004,280 1004,360 962,342" fill="none" stroke="#9f1239" stroke-width="2" marker-end="url(#head_9f1239)"/>
+<text x="950" y="396" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9f1239" text-anchor="end" font-weight="normal" dominant-baseline="middle">lock thấy 2: futex_wait</text>
+<rect x="193.39999999999998" y="576" width="22" height="16" rx="4" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="223.39999999999998" y="584" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Tự do</text>
+<rect x="275.4" y="576" width="22" height="16" rx="4" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="305.4" y="584" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Bị giữ, unlock không cần syscall</text>
+<rect x="551.8" y="576" width="22" height="16" rx="4" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.5"/>
+<text x="581.8" y="584" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Bị giữ, unlock phải đánh thức</text>
+</svg>
