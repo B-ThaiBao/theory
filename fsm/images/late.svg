@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="566" viewBox="0 0 1000 566" role="img" aria-label="finish của job đã hủy tới muộn">
+<defs><marker id="m_be123c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="m_059669" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><title>finish của job đã hủy tới muộn</title></defs>
+<rect x="0.5" y="0.5" width="999" height="565" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">finish của job đã hủy tới muộn</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Người dùng cancel job 1 rồi start job 2. Worker của job 1 đang ở giữa một file nên không biết.</text>
+<line x1="196.0" y1="102.0" x2="196.0" y2="108.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="196.0" y="92.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<line x1="260.8" y1="102.0" x2="260.8" y2="108.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="260.8" y="92.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">20</text>
+<line x1="293.2" y1="102.0" x2="293.2" y2="108.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="293.2" y="92.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">30</text>
+<line x1="390.4" y1="102.0" x2="390.4" y2="108.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="390.4" y="92.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">60</text>
+<line x1="941.2" y1="102.0" x2="941.2" y2="108.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="941.2" y="92.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">230</text>
+<line x1="196.0" y1="108.0" x2="960.6" y2="108.0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="960.6" y="92.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">ms</text>
+<text x="30.0" y="140.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Người dùng</text>
+<circle cx="196.0" cy="140" r="5" fill="#334155"/>
+<circle cx="260.8" cy="140" r="5" fill="#334155"/>
+<circle cx="293.2" cy="140" r="5" fill="#334155"/>
+<text x="206.0" y="140.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">start</text>
+<text x="258.8" y="158.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cancel</text>
+<text x="303.2" y="140.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">start</text>
+<text x="30.0" y="195.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Worker của job 1</text>
+<rect x="196.0" y="180.0" width="194.4" height="30.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="293.2" y="195.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file, 60 ms</text>
+<text x="400.4" y="195.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">cờ dừng chỉ được đọc ở 0 ms, trước file. Nó được đặt ở 20 ms.</text>
+<text x="30.0" y="247.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Worker của job 2</text>
+<rect x="293.2" y="232.0" width="162.0" height="30.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="374.2" y="247.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file 1</text>
+<rect x="455.2" y="232.0" width="162.0" height="30.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="536.2" y="247.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file 2</text>
+<rect x="617.2" y="232.0" width="162.0" height="30.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="698.2" y="247.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file 3</text>
+<rect x="779.2" y="232.0" width="162.0" height="30.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="860.2" y="247.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file 4</text>
+<text x="30.0" y="336.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Không kiểm số job</text>
+<text x="30.0" y="354.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">state của máy</text>
+<line x1="390.4" y1="304.0" x2="390.4" y2="323.0" stroke="#be123c" stroke-width="2" marker-end="url(#m_be123c)"/>
+<text x="390.4" y="294.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#be123c" text-anchor="middle" font-weight="normal" dominant-baseline="middle">finish, job 1</text>
+<line x1="941.2" y1="304.0" x2="941.2" y2="323.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<text x="957.2" y="294.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">finish, job 2</text>
+<text x="452.4" y="294.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#be123c" text-anchor="start" font-weight="normal" dominant-baseline="middle">có dòng running + finish, nên event được nhận</text>
+<rect x="196.0" y="330.0" width="64.8" height="30.0" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.4"/>
+<text x="228.4" y="345.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">running</text>
+<rect x="260.8" y="330.0" width="32.4" height="30.0" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="277.0" y="345.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">idle</text>
+<rect x="293.2" y="330.0" width="97.2" height="30.0" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.4"/>
+<text x="341.8" y="345.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">running</text>
+<rect x="390.4" y="330.0" width="550.8" height="30.0" rx="5" fill="#fff1f2" stroke="#be123c" stroke-width="1.4"/>
+<text x="665.8" y="345.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">done, trong khi job 2 còn đang chép</text>
+<text x="941.2" y="375.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">bị từ chối: done không có dòng cho finish</text>
+<text x="30.0" y="456.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Có kiểm số job</text>
+<text x="30.0" y="474.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">state của máy</text>
+<line x1="390.4" y1="424.0" x2="390.4" y2="443.0" stroke="#059669" stroke-width="2" marker-end="url(#m_059669)"/>
+<text x="390.4" y="414.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#059669" text-anchor="middle" font-weight="normal" dominant-baseline="middle">finish, job 1</text>
+<line x1="941.2" y1="424.0" x2="941.2" y2="443.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<text x="957.2" y="414.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">finish, job 2</text>
+<text x="452.4" y="414.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="normal" dominant-baseline="middle">số 1 khác số hiện tại 2, nên event bị bỏ</text>
+<rect x="196.0" y="450.0" width="64.8" height="30.0" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.4"/>
+<text x="228.4" y="465.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">running</text>
+<rect x="260.8" y="450.0" width="32.4" height="30.0" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="277.0" y="465.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">idle</text>
+<rect x="293.2" y="450.0" width="648.0" height="30.0" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.4"/>
+<text x="617.2" y="465.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">running</text>
+<rect x="941.2" y="450.0" width="32.4" height="30.0" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="957.4" y="465.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle"></text>
+<text x="941.2" y="495.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="end" font-weight="normal" dominant-baseline="middle">số 2 đúng số hiện tại: vào done</text>
+<rect x="190.0" y="531.0" width="20.0" height="14.0" rx="4" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="218.0" y="538.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">worker chép file</text>
+<rect x="347.3" y="531.0" width="20.0" height="14.0" rx="4" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="375.3" y="538.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">running</text>
+<rect x="457.2" y="531.0" width="20.0" height="14.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="485.2" y="538.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">idle</text>
+<rect x="544.1" y="531.0" width="20.0" height="14.0" rx="4" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="572.1" y="538.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">done quá sớm</text>
+<rect x="688.4" y="531.0" width="20.0" height="14.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="716.4" y="538.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">done đúng lúc</text>
+</svg>

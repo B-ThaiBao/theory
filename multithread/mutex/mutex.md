@@ -1316,8 +1316,8 @@ Các mục trên mô tả mutex thường (normal mutex), loại mà `std::mutex
 | Loại | C++ | POSIX, glibc | Khác mutex thường ở đâu |
 |:---|:---|:---|:---|
 | Thường | `std::mutex` | `PTHREAD_MUTEX_NORMAL`, `PTHREAD_MUTEX_DEFAULT` | Là mốc so sánh: lock lại thì treo, unlock sai chủ vẫn trả `0` |
-| [Kiểm lỗi](types/errorcheck/errorcheck.md) | Không có | `PTHREAD_MUTEX_ERRORCHECK` | Lock lại trả `EDEADLK`, unlock sai chủ trả `EPERM` |
-| [Đệ quy](types/recursive/recursive.md) | `std::recursive_mutex` | `PTHREAD_MUTEX_RECURSIVE` | Chủ lock lại được, phải unlock đủ số lần |
+| [Kiểm lỗi](types/errorcheck_mutex/errorcheck_mutex.md) | Không có | `PTHREAD_MUTEX_ERRORCHECK` | Lock lại trả `EDEADLK`, unlock sai chủ trả `EPERM` |
+| [Đệ quy](types/recursive_mutex/recursive_mutex.md) | `std::recursive_mutex` | `PTHREAD_MUTEX_RECURSIVE` | Chủ lock lại được, phải unlock đủ số lần |
 | [Có hẹn giờ](types/timed_mutex/timed_mutex.md) | `std::timed_mutex`, `std::recursive_timed_mutex` | `pthread_mutex_timedlock`, `pthread_mutex_clocklock` | Chờ có giới hạn thời gian |
 | [Đọc-ghi](types/shared_mutex/shared_mutex.md) | `std::shared_mutex`, `std::shared_timed_mutex` | `pthread_rwlock_t` | Nhiều thread đọc cùng lúc, hoặc một thread ghi |
 | [Bền vững](types/robust/robust.md) | Không có | `PTHREAD_MUTEX_ROBUST` | Chủ chết khi đang giữ: thread sau nhận `EOWNERDEAD` thay vì treo |
@@ -1378,7 +1378,7 @@ MDD có bản Windows, và DTK chỉ chạy trên Windows. Đây là các khóa 
 </div>
 
 - **`std::mutex` của MSVC là `SRWLOCK`.** Nó chỉ dùng chế độ exclusive, giống `base::Lock` của Chromium ([`stl/src/mutex.cpp`, dòng 76-147](https://github.com/microsoft/STL/blob/vs-2022-17.14/stl/src/mutex.cpp#L76-L147), [`lock_impl.h`, dòng 121-129](https://github.com/chromium/chromium/blob/155.0.8059.39/base/synchronization/lock_impl.h#L121-L129)). DTK build bằng MSVC, nên mọi `std::mutex` của DTK là `SRWLOCK`.
-- **MSVC giữ thêm owner.** Chủ lock lại thì `lock()` ném `std::system_error` mã `resource_deadlock_would_occur`, giống `EDEADLK` của [note kiểm lỗi](types/errorcheck/errorcheck.md). `base::Lock` của Chromium thì treo. Từ VS 2022 17.10, constructor của `std::mutex` là `constexpr` ([`stl/inc/mutex`, dòng 35-55](https://github.com/microsoft/STL/blob/vs-2022-17.14/stl/inc/mutex#L35-L55)). Build như vậy mà chạy với `msvcp140.dll` cũ hơn thì crash trong `lock()` ([STL #4730](https://github.com/microsoft/STL/issues/4730)).
+- **MSVC giữ thêm owner.** Chủ lock lại thì `lock()` ném `std::system_error` mã `resource_deadlock_would_occur`, giống `EDEADLK` của [note kiểm lỗi](types/errorcheck_mutex/errorcheck_mutex.md). `base::Lock` của Chromium thì treo. Từ VS 2022 17.10, constructor của `std::mutex` là `constexpr` ([`stl/inc/mutex`, dòng 35-55](https://github.com/microsoft/STL/blob/vs-2022-17.14/stl/inc/mutex#L35-L55)). Build như vậy mà chạy với `msvcp140.dll` cũ hơn thì crash trong `lock()` ([STL #4730](https://github.com/microsoft/STL/issues/4730)).
 - **`CRITICAL_SECTION` là đệ quy.** MariaDB dùng nó làm `pthread_mutex_t`, nên phải sửa `trylock` để chủ gọi lại thì nhận `EBUSY` ([`my_winthread.c`, dòng 33-52](https://github.com/MariaDB/server/blob/mariadb-10.11.6/mysys/my_winthread.c#L33-L52)). `lock` thường của chủ vẫn qua, nên lỗi lock lại bị che trên Windows mà trên Linux thì treo. LLVM lại cần đúng tính đệ quy đó: handler Ctrl-C vào critical section rồi gọi `Cleanup()`, và hàm này vào lại lần nữa ([`Signals.inc`, dòng 839-866](https://github.com/llvm/llvm-project/blob/llvmorg-23.1.3/llvm/lib/Support/Windows/Signals.inc#L839-L866)).
 
 GUI Windows của MDD (`mdd-windows/gui/MainApp.h`) dùng named mutex chỉ như một cái tên duy nhất trên toàn hệ thống, để biết đã có một bản GUI đang chạy. Named mutex có note riêng: [named_mutex.md](types/named_mutex/named_mutex.md).

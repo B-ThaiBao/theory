@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="452" viewBox="0 0 1000 452" role="img" aria-label="Năm record trong 41 byte">
+<defs><title>Năm record trong 41 byte</title></defs>
+<rect x="0.5" y="0.5" width="999" height="451" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Năm record trong 41 byte</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Các byte của Sample ở mục 2.2, viết theo hệ 16. Mỗi dòng là một record, và các record nằm liền nhau trong message.</text>
+<text x="36.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="600" dominant-baseline="middle">Offset</text>
+<text x="92.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="600" dominant-baseline="middle">Byte của record</text>
+<text x="500.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="600" dominant-baseline="middle">Bit của tag</text>
+<text x="684.0" y="112.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="600" dominant-baseline="middle">Ý nghĩa</text>
+<text x="40.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">0</text>
+<rect x="92.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="105.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0a</text>
+<rect x="121.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="134.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">08</text>
+<rect x="150.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="163.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">63</text>
+<rect x="179.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="192.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">70</text>
+<rect x="208.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="221.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">75</text>
+<rect x="237.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="250.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">5f</text>
+<rect x="266.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="279.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">74</text>
+<rect x="295.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="308.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">65</text>
+<rect x="324.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="337.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">6d</text>
+<rect x="353.0" y="132.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="366.5" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">70</text>
+<rect x="500.0" y="134.0" width="18.0" height="26.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="509.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="519.0" y="134.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="528.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="538.0" y="134.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="547.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="557.0" y="134.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="566.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="576.0" y="134.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="585.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="595.0" y="134.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="604.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="614.0" y="134.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="623.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="633.0" y="134.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="642.0" y="147.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<text x="684.0" y="138.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">field 1, LEN</text>
+<text x="684.0" y="157.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">name = "cpu_temp"</text>
+<text x="40.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">10</text>
+<rect x="92.0" y="182.0" width="27.0" height="30.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="105.5" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">10</text>
+<rect x="121.0" y="182.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="134.5" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">80</text>
+<rect x="150.0" y="182.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="163.5" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">a0</text>
+<rect x="179.0" y="182.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="192.5" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">fd</text>
+<rect x="208.0" y="182.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="221.5" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">d3</text>
+<rect x="237.0" y="182.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="250.5" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">aa</text>
+<rect x="266.0" y="182.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="279.5" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">34</text>
+<rect x="500.0" y="184.0" width="18.0" height="26.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="509.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="519.0" y="184.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="528.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="538.0" y="184.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="547.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="557.0" y="184.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="566.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="576.0" y="184.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="585.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="595.0" y="184.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="604.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="614.0" y="184.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="623.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="633.0" y="184.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="642.0" y="197.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<text x="684.0" y="188.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">field 2, VARINT</text>
+<text x="684.0" y="207.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">time_ms = 1798156800000</text>
+<text x="40.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">17</text>
+<rect x="92.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="105.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1a</text>
+<rect x="121.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="134.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0b</text>
+<rect x="150.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="163.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0a</text>
+<rect x="179.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="192.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">04</text>
+<rect x="208.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="221.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">68</text>
+<rect x="237.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="250.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">6f</text>
+<rect x="266.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="279.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">73</text>
+<rect x="295.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="308.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">74</text>
+<rect x="324.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="337.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">12</text>
+<rect x="353.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="366.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">03</text>
+<rect x="382.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="395.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">77</text>
+<rect x="411.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="424.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">65</text>
+<rect x="440.0" y="232.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="453.5" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">62</text>
+<rect x="500.0" y="234.0" width="18.0" height="26.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="509.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="519.0" y="234.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="528.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="538.0" y="234.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="547.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="557.0" y="234.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="566.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="576.0" y="234.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="585.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="595.0" y="234.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="604.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="614.0" y="234.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="623.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="633.0" y="234.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="642.0" y="247.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<text x="684.0" y="238.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">field 3, LEN</text>
+<text x="684.0" y="257.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">labels["host"] = "web"</text>
+<path d="M150,266 v7 H320 v-7" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+<path d="M324,266 v7 H467 v-7" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+<text x="235.0" y="286.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">key = "host"</text>
+<text x="394.5" y="286.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">value = "web"</text>
+<text x="40.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">30</text>
+<rect x="92.0" y="308.0" width="27.0" height="30.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="105.5" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">20</text>
+<rect x="121.0" y="308.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="134.5" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">03</text>
+<rect x="500.0" y="310.0" width="18.0" height="26.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="509.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="519.0" y="310.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="528.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="538.0" y="310.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="547.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="557.0" y="310.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="566.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="576.0" y="310.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="585.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="595.0" y="310.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="604.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="614.0" y="310.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="623.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="633.0" y="310.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="642.0" y="323.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<text x="684.0" y="314.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">field 4, VARINT</text>
+<text x="684.0" y="333.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">unit = 3, UNIT_CELSIUS</text>
+<text x="40.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">32</text>
+<rect x="92.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="105.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">29</text>
+<rect x="121.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="134.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">00</text>
+<rect x="150.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="163.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">00</text>
+<rect x="179.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="192.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">00</text>
+<rect x="208.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="221.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">00</text>
+<rect x="237.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="250.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">00</text>
+<rect x="266.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="279.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">c0</text>
+<rect x="295.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="308.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">44</text>
+<rect x="324.0" y="358.0" width="27.0" height="30.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="337.5" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">40</text>
+<rect x="500.0" y="360.0" width="18.0" height="26.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="509.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="519.0" y="360.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="528.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="538.0" y="360.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="547.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="557.0" y="360.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="566.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="576.0" y="360.0" width="18.0" height="26.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="585.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<rect x="595.0" y="360.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="604.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="614.0" y="360.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="623.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0</text>
+<rect x="633.0" y="360.0" width="18.0" height="26.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="642.0" y="373.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1</text>
+<text x="684.0" y="364.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">field 5, I64</text>
+<text x="684.0" y="383.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">gauge = 41.5</text>
+<rect x="155.3" y="413.0" width="18.0" height="18.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="181.3" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">tag, và số hiệu field trong tag</text>
+<rect x="383.0" y="413.0" width="18.0" height="18.0" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="409.0" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">wire type</text>
+<rect x="500.2" y="413.0" width="18.0" height="18.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="526.2" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">độ dài</text>
+<rect x="597.7" y="413.0" width="18.0" height="18.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="623.7" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">giá trị</text>
+<rect x="697.6" y="413.0" width="18.0" height="18.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="723.6" y="422.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bit nối tiếp của varint</text>
+</svg>

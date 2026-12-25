@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="496" viewBox="0 0 1000 496" role="img" aria-label="Pause khi năm worker đang chép">
+<defs><title>Pause khi năm worker đang chép</title></defs>
+<rect x="0.5" y="0.5" width="999" height="495" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Pause khi năm worker đang chép</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Mỗi file được chép trong handler của một request Process. Độ dài các file trong hình chỉ để minh họa.</text>
+<line x1="504.0" y1="108.0" x2="504.0" y2="440.0" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="4 4"/>
+<line x1="732.0" y1="108.0" x2="732.0" y2="440.0" stroke="#059669" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="504.0" y="97.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7c3aed" text-anchor="middle" font-weight="bold" dominant-baseline="middle">thread khác gọi Pause</text>
+<text x="732.0" y="97.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Pause trả về</text>
+<text x="30.0" y="136.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Worker 1</text>
+<rect x="200.0" y="122.0" width="136.8" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="268.4" y="136.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="336.8" y="122.0" width="258.4" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="466.0" y="136.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="595.2" y="122.0" width="364.8" height="28.0" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="777.6" y="136.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chờ</text>
+<text x="30.0" y="172.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Worker 2</text>
+<rect x="200.0" y="158.0" width="228.0" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="314.0" y="172.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="428.0" y="158.0" width="121.6" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="488.8" y="172.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="549.6" y="158.0" width="410.4" height="28.0" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="754.8" y="172.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chờ</text>
+<text x="30.0" y="208.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Worker 3</text>
+<rect x="200.0" y="194.0" width="190.0" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="295.0" y="208.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="390.0" y="194.0" width="296.4" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="538.2" y="208.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="686.4" y="194.0" width="273.6" height="28.0" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="823.2" y="208.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chờ</text>
+<text x="30.0" y="244.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Worker 4</text>
+<rect x="200.0" y="230.0" width="91.2" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="245.6" y="244.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép</text>
+<rect x="291.2" y="230.0" width="349.6" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="466.0" y="244.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="640.8" y="230.0" width="319.2" height="28.0" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="800.4" y="244.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chờ</text>
+<text x="30.0" y="280.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Worker 5</text>
+<rect x="200.0" y="266.0" width="266.0" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="333.0" y="280.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="466.0" y="266.0" width="266.0" height="28.0" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="599.0" y="280.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chép file</text>
+<rect x="732.0" y="266.0" width="228.0" height="28.0" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="846.0" y="280.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chờ</text>
+<text x="30.0" y="334.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">_counter</text>
+<rect x="200.0" y="320.0" width="349.6" height="28.0" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="374.8" y="334.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+<rect x="549.6" y="320.0" width="45.6" height="28.0" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="572.4" y="334.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+<rect x="595.2" y="320.0" width="45.6" height="28.0" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="618.0" y="334.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+<rect x="640.8" y="320.0" width="45.6" height="28.0" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="663.6" y="334.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+<rect x="686.4" y="320.0" width="45.6" height="28.0" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="709.2" y="334.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+<rect x="732.0" y="320.0" width="228.0" height="28.0" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="846.0" y="334.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+<text x="30.0" y="376.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Request Pause</text>
+<rect x="504.0" y="362.0" width="228.0" height="28.0" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="618.0" y="376.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">giữ _lock, chờ _counter về 0</text>
+<text x="30.0" y="418.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">State</text>
+<rect x="200.0" y="404.0" width="532.0" height="28.0" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.4"/>
+<text x="466.0" y="418.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PROCESS_TRANSFER</text>
+<rect x="732.0" y="404.0" width="228.0" height="28.0" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="846.0" y="418.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">PAUSE_TRANSFER</text>
+<rect x="128.0" y="461.0" width="20.0" height="14.0" rx="4" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="156.0" y="468.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">chép file, đã được đếm</text>
+<rect x="315.5" y="461.0" width="20.0" height="14.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="343.5" y="468.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">worker không chép</text>
+<rect x="485.8" y="461.0" width="20.0" height="14.0" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="513.8" y="468.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bộ đếm và request Pause</text>
+<rect x="687.7" y="461.0" width="20.0" height="14.0" rx="4" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="715.7" y="468.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">state cũ</text>
+<rect x="794.6" y="461.0" width="20.0" height="14.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="822.6" y="468.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">state mới</text>
+</svg>

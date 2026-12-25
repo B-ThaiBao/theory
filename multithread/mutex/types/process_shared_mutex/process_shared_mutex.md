@@ -2903,7 +2903,7 @@ Thuộc tính pshared là một bit riêng trong `__kind`, nên ghép được v
 
 | Loại | Ghép với pshared | Ghi chú |
 |:---|:---|:---|
-| [errorcheck](../errorcheck/errorcheck.md), [recursive](../recursive/recursive.md) | Được, nếu cùng PID namespace (mục 8) | Kiểu nằm ở bit thấp: `__kind` là 130 và 129 (mục 4) |
+| [errorcheck_mutex](../errorcheck_mutex/errorcheck_mutex.md), [recursive_mutex](../recursive_mutex/recursive_mutex.md) | Được, nếu cùng PID namespace (mục 8) | Kiểu nằm ở bit thấp: `__kind` là 130 và 129 (mục 4) |
 | [adaptive](../adaptive/adaptive.md) | Được | `__kind` là 131 (mục 4.1 của adaptive.md) |
 | [timed_mutex](../timed_mutex/timed_mutex.md) | Được | Op futex không có cờ private, như lock thường (mục 3.5 của timed_mutex.md) |
 | [priority](../priority/priority.md) | Được, nếu cùng PID namespace (mục 8) | Mục 10 của priority.md |

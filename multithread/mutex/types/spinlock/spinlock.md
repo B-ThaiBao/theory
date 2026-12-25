@@ -888,8 +888,8 @@ Linus Torvalds viết về đúng chủ đề này năm 2020: *"I repeat: do not
 |---|---|
 | [Thường](../../mutex.md) | Cùng ngữ nghĩa: loại trừ lẫn nhau, không đệ quy, không kiểm tra lỗi. Khác ở chỗ chờ: ngủ trên futex thay vì quay |
 | [Thích nghi](../adaptive/adaptive.md) | Lai giữa hai: quay một số vòng giới hạn như spinlock, hết vòng mà chưa lấy được thì ngủ như mutex thường |
-| [Kiểm lỗi](../errorcheck/errorcheck.md) | Biết chủ là ai nên trả `EDEADLK`, `EPERM`; spinlock không lưu chủ nên khóa lại là quay mãi, unlock hộ là thành công (mục 4) |
-| [Đệ quy](../recursive/recursive.md) | Phải biết chủ để đếm số lần lock; spinlock không làm được, tự lock lại là tự deadlock (mục 4.2) |
+| [Kiểm lỗi](../errorcheck_mutex/errorcheck_mutex.md) | Biết chủ là ai nên trả `EDEADLK`, `EPERM`; spinlock không lưu chủ nên khóa lại là quay mãi, unlock hộ là thành công (mục 4) |
+| [Đệ quy](../recursive_mutex/recursive_mutex.md) | Phải biết chủ để đếm số lần lock; spinlock không làm được, tự lock lại là tự deadlock (mục 4.2) |
 | [Có hẹn giờ](../timed_mutex/timed_mutex.md) | Spinlock không có `timedlock`; muốn bỏ cuộc thì tự vòng `trylock` |
 | [Đọc-ghi](../shared_mutex/shared_mutex.md) | POSIX không có spinlock đọc-ghi; `pthread_rwlock_t` ngủ khi phải chờ |
 | [Bền vững](../robust/robust.md) | Chủ chết thì spinlock đóng mãi và ai chờ cũng quay mãi (mục 4.3); robust mutex trả `EOWNERDEAD` |

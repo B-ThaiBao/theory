@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="480" viewBox="0 0 1040 480" role="img" aria-label="Message chờ ở đâu khi handler không đọc">
+<defs><marker id="m_0369a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker><marker id="m_ea580c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><title>Message chờ ở đâu khi handler không đọc</title></defs>
+<rect x="0.5" y="0.5" width="1039" height="479" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="520.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Message chờ ở đâu khi handler không đọc</text>
+<text x="520.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Số liệu của lab với cửa sổ 4 MiB: mỗi message chiếm 16389 byte, handler đang ngủ và chưa gọi Read.</text>
+<rect x="36.0" y="94.0" width="330.0" height="336.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="52.0" y="114.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">laptop</text>
+<text x="103.7" y="114.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">client</text>
+<rect x="674.0" y="94.0" width="330.0" height="336.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="690.0" y="114.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">web</text>
+<text x="725.4" y="114.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="normal" dominant-baseline="middle">server</text>
+<rect x="52.0" y="134.0" width="298.0" height="62.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="201.0" y="155.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Ứng dụng</text>
+<text x="201.0" y="177.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Write thứ 256 đang chờ</text>
+<rect x="52.0" y="240.0" width="298.0" height="62.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="201.0" y="261.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chttp2, buffer của stream</text>
+<text x="201.0" y="283.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">1280 byte của message 256</text>
+<rect x="52.0" y="346.0" width="298.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="201.0" y="367.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Kernel, send buffer của socket</text>
+<text x="201.0" y="389.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0 byte</text>
+<rect x="690.0" y="134.0" width="298.0" height="62.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="839.0" y="155.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Handler</text>
+<text x="839.0" y="177.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">đang ngủ, chưa gọi Read</text>
+<rect x="690.0" y="240.0" width="298.0" height="62.0" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.5"/>
+<text x="839.0" y="261.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">chttp2, buffer của stream</text>
+<text x="839.0" y="283.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">4194304 byte chưa đọc</text>
+<rect x="690.0" y="346.0" width="298.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="839.0" y="367.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Kernel, receive buffer của socket</text>
+<text x="839.0" y="389.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0 byte</text>
+<line x1="201.0" y1="196.0" x2="201.0" y2="238.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<text x="213.0" y="217.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="start" font-weight="normal" dominant-baseline="middle">Write</text>
+<line x1="201.0" y1="302.0" x2="201.0" y2="344.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<text x="213.0" y="323.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="start" font-weight="normal" dominant-baseline="middle">chỉ khi còn cửa sổ</text>
+<line x1="839.0" y1="346.0" x2="839.0" y2="304.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<text x="851.0" y="325.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="start" font-weight="normal" dominant-baseline="middle">đọc socket ngay</text>
+<line x1="839.0" y1="240.0" x2="839.0" y2="198.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<text x="851.0" y="219.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="start" font-weight="normal" dominant-baseline="middle">chỉ khi gọi Read</text>
+<line x1="350.0" y1="377.0" x2="688.0" y2="377.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<rect x="482.2" y="369.0" width="75.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="520.0" y="377.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="normal" dominant-baseline="middle">DATA, 10 ms</text>
+<line x1="690.0" y1="254.0" x2="352.0" y2="254.0" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#m_ea580c)"/>
+<text x="520.0" y="243.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">WINDOW_UPDATE của stream</text>
+<text x="520.0" y="267.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">sau khi handler gọi Read</text>
+<line x1="690.0" y1="302.0" x2="352.0" y2="302.0" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#m_ea580c)"/>
+<text x="520.0" y="291.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold" dominant-baseline="middle">WINDOW_UPDATE của kết nối</text>
+<text x="520.0" y="315.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không chờ Read</text>
+<line x1="350.8" y1="456.0" x2="382.8" y2="456.0" stroke="#0369a1" stroke-width="2" marker-end="url(#m_0369a1)"/>
+<text x="392.8" y="456.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Đường đi của message</text>
+<line x1="547.4" y1="456.0" x2="579.4" y2="456.0" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#m_ea580c)"/>
+<text x="589.4" y="456.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">Cửa sổ được trả lại</text>
+</svg>

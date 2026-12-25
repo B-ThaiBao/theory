@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="466" viewBox="0 0 1000 466" role="img" aria-label="Hai lượt serialize một Sample 70 byte">
+<defs><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="m_ea580c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><title>Hai lượt serialize một Sample 70 byte</title></defs>
+<rect x="0.5" y="0.5" width="999" height="465" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Hai lượt serialize một Sample 70 byte</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Lượt 1 tính kích thước từ trong ra ngoài và lưu lại. Lượt 2 ghi byte từ trái sang phải.</text>
+<text x="52.0" y="104.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Lượt 1, ByteSizeLong()</text>
+<rect x="52.0" y="128.0" width="252.0" height="104.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="66.0" y="149.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Sample</text>
+<text x="66.0" y="173.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">36 byte của bốn field đầu</text>
+<text x="66.0" y="192.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 + 32 byte của histogram</text>
+<rect x="212.0" y="202.0" width="80.0" height="22.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="252.0" y="213.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">lưu 70</text>
+<rect x="374.0" y="128.0" width="252.0" height="104.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="388.0" y="149.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">histogram</text>
+<text x="388.0" y="173.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 + 24 byte của bounds</text>
+<text x="388.0" y="192.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">2 + 4 byte của counts</text>
+<rect x="534.0" y="202.0" width="80.0" height="22.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="574.0" y="213.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">lưu 32</text>
+<rect x="696.0" y="128.0" width="252.0" height="104.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="710.0" y="149.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">counts</text>
+<text x="710.0" y="173.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bốn varint</text>
+<text x="710.0" y="192.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">mỗi varint một byte</text>
+<rect x="856.0" y="202.0" width="80.0" height="22.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="896.0" y="213.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">lưu 4</text>
+<line x1="374.0" y1="158.0" x2="307.0" y2="158.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<line x1="696.0" y1="158.0" x2="629.0" y2="158.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<text x="52.0" y="294.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">Lượt 2, ghi byte</text>
+<rect x="52.0" y="340.0" width="230.0" height="34.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="167.0" y="357.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">36 byte của bốn field đầu</text>
+<rect x="286.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="303.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">3a</text>
+<rect x="324.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="341.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">20</text>
+<rect x="362.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="379.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">0a</text>
+<rect x="400.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="417.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">18</text>
+<rect x="438.0" y="340.0" width="282.0" height="34.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="579.0" y="357.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">24 byte của bounds</text>
+<rect x="724.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="741.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">12</text>
+<rect x="762.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="779.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">04</text>
+<rect x="800.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="817.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">78</text>
+<rect x="838.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="855.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">23</text>
+<rect x="876.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="893.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">04</text>
+<rect x="914.0" y="340.0" width="34.0" height="34.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="931.0" y="357.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">01</text>
+<path d="M362,380 v7 H948 v-7" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="655.0" y="402.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">32 byte của histogram, bằng 0x20</text>
+<path d="M574,224 V270 H341.0 V336" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#m_ea580c)"/>
+<path d="M896,224 V270 H779.0 V336" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#m_ea580c)"/>
+<rect x="213.4" y="427.0" width="18.0" height="18.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="239.4" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">độ dài, hay kích thước đã lưu</text>
+<rect x="434.5" y="427.0" width="18.0" height="18.0" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="460.5" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">tag</text>
+<rect x="517.2" y="427.0" width="18.0" height="18.0" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+<text x="543.2" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">giá trị</text>
+<rect x="617.1" y="427.0" width="18.0" height="18.0" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="643.1" y="436.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">các field trước histogram</text>
+</svg>

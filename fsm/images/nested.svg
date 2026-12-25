@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="Entry của failed xin event reset">
+<defs><title>Entry của failed xin event reset</title></defs>
+<rect x="0.5" y="0.5" width="999" height="549" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Entry của failed xin event reset</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Cùng một entry action, ba cách giao event reset. Thời gian đi từ trái sang phải.</text>
+<text x="908.0" y="98.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state cuối</text>
+<rect x="255.0" y="92.0" width="567.0" height="66.0" rx="10" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="265.0" y="105.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">entry của failed</text>
+<text x="30.0" y="114.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">(a) Gọi đệ quy</text>
+<text x="30.0" y="136.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">gán state sau entry</text>
+<rect x="262.0" y="118.0" width="124.0" height="32.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="324.0" y="134.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">viết báo cáo</text>
+<rect x="405.0" y="118.0" width="124.0" height="32.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="467.0" y="134.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">xin reset</text>
+<rect x="548.0" y="118.0" width="124.0" height="32.0" rx="7" fill="#fff1f2" stroke="#be123c" stroke-width="1.4"/>
+<text x="610.0" y="134.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">reset bị từ chối</text>
+<rect x="691.0" y="118.0" width="124.0" height="32.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="753.0" y="134.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hiện lỗi</text>
+<text x="248.0" y="178.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">now</text>
+<rect x="262.0" y="167.0" width="553.0" height="22.0" rx="6" fill="#eff6ff" stroke="#0369a1" stroke-width="1.2"/>
+<text x="538.5" y="178.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">running</text>
+<rect x="846.0" y="118.0" width="124.0" height="32.0" rx="7" fill="#fff1f2" stroke="#be123c" stroke-width="1.6"/>
+<text x="908.0" y="134.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">failed</text>
+<text x="262.0" y="206.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">reset tới khi now còn là running, nên không có dòng nào khớp và event mất</text>
+<rect x="255.0" y="232.0" width="567.0" height="66.0" rx="10" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="265.0" y="245.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">entry của failed</text>
+<text x="30.0" y="254.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">(b) Gọi đệ quy</text>
+<text x="30.0" y="276.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">gán state trước entry</text>
+<rect x="262.0" y="258.0" width="124.0" height="32.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="324.0" y="274.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">viết báo cáo</text>
+<rect x="405.0" y="258.0" width="124.0" height="32.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="467.0" y="274.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">xin reset</text>
+<rect x="548.0" y="258.0" width="124.0" height="32.0" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="610.0" y="274.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">entry của idle</text>
+<rect x="691.0" y="258.0" width="124.0" height="32.0" rx="7" fill="#fff1f2" stroke="#be123c" stroke-width="1.4"/>
+<text x="753.0" y="274.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hiện lỗi</text>
+<text x="248.0" y="318.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">now</text>
+<rect x="262.0" y="307.0" width="267.0" height="22.0" rx="6" fill="#eff6ff" stroke="#0369a1" stroke-width="1.2"/>
+<text x="395.5" y="318.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">failed</text>
+<rect x="548.0" y="307.0" width="267.0" height="22.0" rx="6" fill="#eff6ff" stroke="#0369a1" stroke-width="1.2"/>
+<text x="681.5" y="318.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">idle</text>
+<rect x="846.0" y="258.0" width="124.0" height="32.0" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="908.0" y="274.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">idle</text>
+<text x="262.0" y="346.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#be123c" text-anchor="start" font-weight="bold" dominant-baseline="middle">state cuối đúng, nhưng màn hình hiện lỗi khi máy đã ở idle</text>
+<rect x="255.0" y="372.0" width="424.0" height="66.0" rx="10" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="265.0" y="385.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">entry của failed</text>
+<text x="30.0" y="394.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">(c) Qua hàng đợi</text>
+<text x="30.0" y="416.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">reset chờ tới khi</text>
+<text x="30.0" y="433.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="start" font-weight="normal" dominant-baseline="middle">entry của failed xong</text>
+<rect x="262.0" y="398.0" width="124.0" height="32.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="324.0" y="414.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">viết báo cáo</text>
+<rect x="405.0" y="398.0" width="124.0" height="32.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="467.0" y="414.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">xin reset</text>
+<rect x="548.0" y="398.0" width="124.0" height="32.0" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="610.0" y="414.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">hiện lỗi</text>
+<rect x="691.0" y="398.0" width="124.0" height="32.0" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="753.0" y="414.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">entry của idle</text>
+<text x="248.0" y="458.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#64748b" text-anchor="end" font-weight="normal" dominant-baseline="middle">now</text>
+<rect x="262.0" y="447.0" width="410.0" height="22.0" rx="6" fill="#eff6ff" stroke="#0369a1" stroke-width="1.2"/>
+<text x="467.0" y="458.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">failed</text>
+<rect x="691.0" y="447.0" width="124.0" height="22.0" rx="6" fill="#eff6ff" stroke="#0369a1" stroke-width="1.2"/>
+<text x="753.0" y="458.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">idle</text>
+<rect x="846.0" y="398.0" width="124.0" height="32.0" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="908.0" y="414.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">idle</text>
+<text x="262.0" y="486.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" dominant-baseline="middle">mỗi entry chạy trọn trong đúng state của nó</text>
+<rect x="210.0" y="515.0" width="20.0" height="14.0" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="238.0" y="522.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">action đúng lúc</text>
+<rect x="364.2" y="515.0" width="20.0" height="14.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="392.2" y="522.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">state mới, đúng</text>
+<rect x="519.2" y="515.0" width="20.0" height="14.0" rx="4" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="547.2" y="522.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">mất hay sai lúc</text>
+<rect x="669.2" y="515.0" width="20.0" height="14.0" rx="4" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="697.2" y="522.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">giá trị của now</text>
+</svg>

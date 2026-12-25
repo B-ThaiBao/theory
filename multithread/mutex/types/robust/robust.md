@@ -716,8 +716,8 @@ Robust là một thuộc tính, không phải một type, nên câu hỏi với 
 | Loại | Ghép với robust | Ghi chú |
 |---|---|---|
 | [Thường](../../mutex.md) | Được, là type mặc định khi chỉ bật robust | Chủ lock lại vẫn tự khóa chết; nhưng unlock sai chủ thành `EPERM` thay vì undefined behavior (mục 4) |
-| [Kiểm lỗi](../errorcheck/errorcheck.md) | Được | Chủ lock lại trả `EDEADLK` (mục 4) |
-| [Đệ quy](../recursive/recursive.md) | Được | Chủ lock lại trả `0`. Sau `EOWNERDEAD`, bộ đếm khóa đặt lại về 1 (`nptl/pthread_mutex_lock.c` dòng 243), không kế thừa số lần lock của chủ cũ: unlock một lần là nhả (mục 4) |
+| [Kiểm lỗi](../errorcheck_mutex/errorcheck_mutex.md) | Được | Chủ lock lại trả `EDEADLK` (mục 4) |
+| [Đệ quy](../recursive_mutex/recursive_mutex.md) | Được | Chủ lock lại trả `0`. Sau `EOWNERDEAD`, bộ đếm khóa đặt lại về 1 (`nptl/pthread_mutex_lock.c` dòng 243), không kế thừa số lần lock của chủ cũ: unlock một lần là nhả (mục 4) |
 | [Có hẹn giờ](../timed_mutex/timed_mutex.md) | Được | `pthread_mutex_timedlock` cũng trả `EOWNERDEAD` (mục 4); `std::timed_mutex` thì không có robust |
 | [Đọc-ghi](../shared_mutex/shared_mutex.md) | Không | `pthread_rwlockattr_t` chỉ có `setpshared` và `setkind_np` (`/usr/include/pthread.h` dòng 1078-1103): rwlock trong bộ nhớ dùng chung mà chủ chết là treo |
 | [Dùng chung giữa process](../process_shared_mutex/process_shared_mutex.md) | Được, và là chỗ robust có ý nghĩa nhất | Mục 6.4; robust mutex vốn đã dùng futex shared (mục 5.5) |

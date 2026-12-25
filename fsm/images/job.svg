@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="594" viewBox="0 0 1000 594" role="img" aria-label="Job chép file">
+<defs><marker id="m_0f172a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="m_ea580c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><title>Job chép file</title></defs>
+<rect x="0.5" y="0.5" width="999" height="593" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Job chép file</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5 state, 7 event, 10 cạnh. Cặp (state, event) nào không có mũi tên thì event bị từ chối.</text>
+<circle cx="36" cy="290" r="7" fill="#0f172a"/>
+<line x1="43.0" y1="290.0" x2="72.0" y2="290.0" stroke="#0f172a" stroke-width="2" marker-end="url(#m_0f172a)"/>
+<line x1="225.0" y1="277.0" x2="422.0" y2="277.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="298.7" y="254.0" width="48.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="323.0" y="262.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">start</text>
+<line x1="425.0" y1="303.0" x2="228.0" y2="303.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="294.6" y="311.0" width="56.8" height="16.0" rx="3" fill="#ffffff"/>
+<text x="323.0" y="319.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cancel</text>
+<line x1="485.0" y1="262.0" x2="485.0" y2="161.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="431.4" y="204.0" width="48.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="476.0" y="212.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="end" font-weight="normal" dominant-baseline="middle">pause</text>
+<line x1="515.0" y1="158.0" x2="515.0" y2="259.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="522.0" y="204.0" width="56.8" height="16.0" rx="3" fill="#ffffff"/>
+<text x="526.0" y="212.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">resume</text>
+<line x1="485.0" y1="318.0" x2="485.0" y2="419.0" stroke="#ea580c" stroke-width="2" marker-end="url(#m_ea580c)"/>
+<rect x="439.5" y="362.0" width="40.5" height="16.0" rx="3" fill="#ffffff"/>
+<text x="476.0" y="370.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#ea580c" text-anchor="end" font-weight="normal" dominant-baseline="middle">fail</text>
+<line x1="515.0" y1="422.0" x2="515.0" y2="321.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="522.0" y="362.0" width="48.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="526.0" y="370.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">start</text>
+<line x1="575.0" y1="290.0" x2="772.0" y2="290.0" stroke="#ea580c" stroke-width="2" marker-end="url(#m_ea580c)"/>
+<rect x="644.6" y="267.0" width="56.8" height="16.0" rx="3" fill="#ffffff"/>
+<text x="673.0" y="275.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#ea580c" text-anchor="middle" font-weight="normal" dominant-baseline="middle">finish</text>
+<path d="M425,130 L168,130 Q150,130 150,148 L150,259" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="251.6" y="122.0" width="56.8" height="16.0" rx="3" fill="#ffffff"/>
+<text x="280.0" y="130.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cancel</text>
+<path d="M425,450 L193,450 Q175,450 175,432 L175,321" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="265.7" y="442.0" width="48.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="290.0" y="450.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">reset</text>
+<path d="M850,318 L850,502 Q850,520 832,520 L143,520 Q125,520 125,502 L125,321" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="475.7" y="512.0" width="48.6" height="16.0" rx="3" fill="#ffffff"/>
+<text x="500.0" y="520.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">reset</text>
+<rect x="75.0" y="262.0" width="150.0" height="56.0" rx="12" fill="#eff6ff" stroke="#0369a1" stroke-width="2"/>
+<text x="150.0" y="291.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">idle</text>
+<rect x="425.0" y="262.0" width="150.0" height="56.0" rx="12" fill="#eff6ff" stroke="#0369a1" stroke-width="2"/>
+<text x="500.0" y="291.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">running</text>
+<rect x="425.0" y="102.0" width="150.0" height="56.0" rx="12" fill="#eff6ff" stroke="#0369a1" stroke-width="2"/>
+<text x="500.0" y="131.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">paused</text>
+<rect x="775.0" y="262.0" width="150.0" height="56.0" rx="12" fill="#eff6ff" stroke="#0369a1" stroke-width="2"/>
+<text x="850.0" y="291.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">done</text>
+<rect x="425.0" y="422.0" width="150.0" height="56.0" rx="12" fill="#eff6ff" stroke="#0369a1" stroke-width="2"/>
+<text x="500.0" y="451.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">failed</text>
+<line x1="190.0" y1="566.0" x2="236.0" y2="566.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<text x="246.0" y="566.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">event của người dùng</text>
+<line x1="430.0" y1="566.0" x2="476.0" y2="566.0" stroke="#ea580c" stroke-width="2" marker-end="url(#m_ea580c)"/>
+<text x="486.0" y="566.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">event của thread chép file</text>
+<circle cx="708" cy="566" r="6" fill="#0f172a"/>
+<text x="722.0" y="566.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">state ban đầu</text>
+</svg>

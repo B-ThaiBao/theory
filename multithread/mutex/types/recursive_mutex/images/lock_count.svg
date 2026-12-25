@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Bộ đếm của mutex đệ quy">
+<title>Bộ đếm của mutex đệ quy</title>
+<defs>
+<marker id="head_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="head_b45309" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500.0" y="34.0" fill="#0f172a" text-anchor="middle" font-weight="700" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21.0">Bộ đếm của mutex đệ quy</tspan></text>
+<text x="500.0" y="62.0" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.0">Thread T là chủ: mỗi lần lock thêm một cấp, mỗi lần unlock bớt một cấp. Thread U chờ tới khi bộ đếm về 0.</tspan></text>
+<rect x="60" y="150" width="230" height="96" rx="12" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="175.0" y="188.0" fill="#14532d" text-anchor="middle" font-weight="700" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.0">Bộ đếm = 0</tspan></text>
+<text x="175.0" y="208.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.0">tự do, không có chủ</tspan></text>
+<rect x="385" y="150" width="230" height="96" rx="12" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="500.0" y="188.0" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.0">Bộ đếm = 1</tspan></text>
+<text x="500.0" y="208.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.0">chủ là T</tspan></text>
+<rect x="710" y="150" width="230" height="96" rx="12" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="825.0" y="188.0" fill="#1e3a8a" text-anchor="middle" font-weight="700" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.0">Bộ đếm = 2</tspan></text>
+<text x="825.0" y="208.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14.0">chủ là T</tspan></text>
+<path d="M240,147 C280,112 395,112 435,147" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="337.5" y="106.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">T lock</tspan></text>
+<path d="M435,249 C395,284 280,284 240,249" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="337.5" y="292.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">T unlock</tspan></text>
+<path d="M565,147 C605,112 720,112 760,147" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="662.5" y="106.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">T lock</tspan></text>
+<path d="M760,249 C720,284 605,284 565,249" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="662.5" y="292.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">T unlock</tspan></text>
+<path d="M890,147 C896,110 936,110 922,147" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#head_334155)"/>
+<text x="906.0" y="102.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">T lock thêm: 3, 4, ...</tspan></text>
+<rect x="385" y="322" width="230" height="56" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="500.0" y="340.0" fill="#78350f" text-anchor="middle" font-weight="700" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5">Thread U gọi lock</tspan></text>
+<text x="500.0" y="360.0" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">ngủ, chờ bộ đếm về 0</tspan></text>
+<path d="M383,350 C240,350 175,320 175,250" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#head_b45309)"/>
+<text x="150.0" y="330.0" fill="#b45309" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">lấy được mutex</tspan></text>
+<rect x="322.9" y="404.0" width="20" height="16" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="350.9" y="412.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">tự do</tspan></text>
+<rect x="413.8" y="404.0" width="20" height="16" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="441.8" y="412.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">T đang giữ</tspan></text>
+<rect x="533.5" y="404.0" width="20" height="16" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="561.5" y="412.0" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve"><tspan font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">thread khác phải chờ</tspan></text>
+</svg>

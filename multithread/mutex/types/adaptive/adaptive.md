@@ -713,7 +713,7 @@ Bảng đầy đủ mọi loại mutex ở mục 7 của [mutex.md](../../mutex.
 | Loại | So với mutex thích nghi |
 |---|---|
 | [normal](../../mutex.md) | Cùng ngữ nghĩa, cùng futex word 3 trạng thái, cùng đường unlock; chỉ khác là mutex thường ngủ ngay. Mutex thích nghi với trần 0 không quay vòng nào và chỉ chậm hơn mutex thường chút ít (mục 6.4) |
-| [errorcheck](../errorcheck/errorcheck.md), [recursive](../recursive/recursive.md) | Loại trừ nhau: kiểu mutex là một giá trị duy nhất (mục 3.2) |
+| [errorcheck_mutex](../errorcheck_mutex/errorcheck_mutex.md), [recursive_mutex](../recursive_mutex/recursive_mutex.md) | Loại trừ nhau: kiểu mutex là một giá trị duy nhất (mục 3.2) |
 | [timed_mutex](../timed_mutex/timed_mutex.md) | `pthread_mutex_timedlock()` trên mutex thích nghi cũng quay, nhưng CAS mỗi vòng (mục 5.1, 5.2). `std::timed_mutex` là kiểu 0 nên không quay |
 | [shared_mutex](../shared_mutex/shared_mutex.md) | `pthread_rwlock_t` của glibc 2.35 không quay; source còn ghi `/* TODO Spin first.  */` (`pthread_rwlock_common.c` dòng 317) |
 | [robust](../robust/robust.md), [priority](../priority/priority.md) | Đặt kèm được, nhưng lock đi `__pthread_mutex_lock_full` và không quay (mục 4.2) |

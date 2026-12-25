@@ -658,8 +658,8 @@ Protocol độc lập với type: glibc ghép cờ PI (giá trị 32) với type
 | Loại | Quan hệ với protocol |
 |---|---|
 | [normal](../../mutex.md) | `std::mutex` là NORMAL cộng `PTHREAD_PRIO_NONE`. Mutex PI type NORMAL vẫn deadlock khi tự khóa lại (mục 6.4) |
-| [errorcheck](../errorcheck/errorcheck.md) | Mutex PI type NORMAL đã tự có một phần kiểm tra: unlock của thread không phải chủ trả `EPERM`. Muốn tự khóa lại nhận `EDEADLK` thay vì treo thì vẫn cần ERRORCHECK (mục 6.4) |
-| [recursive](../recursive/recursive.md) | PI cộng RECURSIVE được: bộ đếm nằm ở user space, kernel chỉ thấy lần khóa đầu (`pthread_mutex_lock.c`) |
+| [errorcheck_mutex](../errorcheck_mutex/errorcheck_mutex.md) | Mutex PI type NORMAL đã tự có một phần kiểm tra: unlock của thread không phải chủ trả `EPERM`. Muốn tự khóa lại nhận `EDEADLK` thay vì treo thì vẫn cần ERRORCHECK (mục 6.4) |
+| [recursive_mutex](../recursive_mutex/recursive_mutex.md) | PI cộng RECURSIVE được: bộ đếm nằm ở user space, kernel chỉ thấy lần khóa đầu (`pthread_mutex_lock.c`) |
 | [timed_mutex](../timed_mutex/timed_mutex.md) | `pthread_mutex_timedlock()` trên mutex PI dùng `FUTEX_LOCK_PI` với `CLOCK_REALTIME`; `pthread_mutex_clocklock()` với `CLOCK_MONOTONIC` phải dùng `FUTEX_LOCK_PI2` (Linux 5.14 trở lên) vì `FUTEX_LOCK_PI` không chọn được đồng hồ (`nptl/futex-internal.c`) |
 | [shared_mutex](../shared_mutex/shared_mutex.md) | Không có protocol: PI futex chỉ có một chủ, kernel không có bản PI cho rwlock (tài liệu pi-futex) |
 | [robust](../robust/robust.md) | Robust cộng PI được: kernel nhận cả bốn tổ hợp futex, robust futex, PI futex, robust cộng PI. Robust cộng PROTECT thì glibc trả `ENOTSUP` (mục 7.2) |

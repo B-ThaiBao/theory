@@ -3401,8 +3401,8 @@ Bảng tổng của mọi loại nằm ở mục 7 của [mutex.md](../../mutex.
 | Loại | Quan hệ với mutex đọc-ghi |
 |:---|:---|
 | [Thường](../../mutex.md) | `std::mutex` chỉ có khóa ghi, 40 byte so với 56 byte (mục 3 của mutex.md). Ngang `std::shared_mutex` khi chỉ đọc với vùng đọc vài ns, nhanh hơn khi có ghi và vùng đọc 1-1.5 ns (mục 7) |
-| [Kiểm lỗi](../errorcheck/errorcheck.md) | Rwlock của glibc tự kiểm một phần: writer xin lại thì `EDEADLK`, reader xin ghi thì treo (mục 4.1) |
-| [Đệ quy](../recursive/recursive.md) | Khóa ghi không lồng được (`EDEADLK`). Khóa đọc lồng nhau POSIX cho phép, C++ coi là undefined behavior (mục 4.2) |
+| [Kiểm lỗi](../errorcheck_mutex/errorcheck_mutex.md) | Rwlock của glibc tự kiểm một phần: writer xin lại thì `EDEADLK`, reader xin ghi thì treo (mục 4.1) |
+| [Đệ quy](../recursive_mutex/recursive_mutex.md) | Khóa ghi không lồng được (`EDEADLK`). Khóa đọc lồng nhau POSIX cho phép, C++ coi là undefined behavior (mục 4.2) |
 | [Có hẹn giờ](../timed_mutex/timed_mutex.md) | `std::shared_timed_mutex` là bản có hẹn giờ của `std::shared_mutex`, cùng một `pthread_rwlock_t` (mục 5.1, mục 5.6) |
 | [Bền vững](../robust/robust.md) | Không có rwlock robust. Thread chết khi giữ khóa đọc thì R không bao giờ về 0, writer chờ mãi (mục 5.7) |
 | [Dùng chung giữa process](../process_shared_mutex/process_shared_mutex.md) | Rwlock đặt trong shared memory và khởi tạo với thuộc tính `PTHREAD_PROCESS_SHARED` (`pthread_rwlockattr_setpshared()`) thì dùng chung được giữa các process. `std::shared_mutex` không đặt được thuộc tính này |

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="672" viewBox="0 0 1000 672" role="img" aria-label="Một bước xử lý một event">
+<defs><marker id="m_334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="m_7c3aed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><title>Một bước xử lý một event</title></defs>
+<rect x="0.5" y="0.5" width="999" height="671" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="500.0" y="34.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">Một bước xử lý một event</text>
+<text x="500.0" y="62.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Từ lúc event rời hàng đợi tới lúc engine lấy event kế tiếp</text>
+<rect x="30.0" y="229.0" width="140.0" height="66.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="100.0" y="248.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">hàng đợi event</text>
+<rect x="46.0" y="264.0" width="32.0" height="22.0" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="62.0" y="275.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">e3</text>
+<rect x="84.0" y="264.0" width="32.0" height="22.0" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="100.0" y="275.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">e2</text>
+<rect x="122.0" y="264.0" width="32.0" height="22.0" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="138.0" y="275.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">e1</text>
+<rect x="238.0" y="229.0" width="184.0" height="66.0" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+<text x="330.0" y="252.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">tìm dòng đầu tiên</text>
+<text x="330.0" y="275.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">đúng state, event và guard</text>
+<line x1="170.0" y1="262.0" x2="235.0" y2="262.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<rect x="180.0" y="110.0" width="300.0" height="60.0" rx="10" fill="#fff1f2" stroke="#be123c" stroke-width="1.8"/>
+<text x="330.0" y="130.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">event bị từ chối</text>
+<text x="330.0" y="152.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gọi hàm đã đăng ký, state giữ nguyên</text>
+<line x1="330.0" y1="229.0" x2="330.0" y2="173.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<text x="342.0" y="200.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">không dòng nào khớp</text>
+<rect x="180.0" y="354.0" width="300.0" height="60.0" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.8"/>
+<text x="330.0" y="374.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">chỉ transition action</text>
+<text x="330.0" y="396.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không exit, không entry, state giữ nguyên</text>
+<line x1="330.0" y1="295.0" x2="330.0" y2="351.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<text x="342.0" y="323.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">dòng internal</text>
+<line x1="422.0" y1="262.0" x2="481.0" y2="262.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<text x="450.0" y="248.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal" dominant-baseline="middle">external</text>
+<rect x="484.0" y="229.0" width="108.0" height="66.0" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.8"/>
+<text x="538.0" y="252.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">exit</text>
+<text x="538.0" y="275.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">của state cũ</text>
+<rect x="616.0" y="229.0" width="122.0" height="66.0" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.8"/>
+<text x="677.0" y="252.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">transition action</text>
+<text x="677.0" y="275.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">của dòng</text>
+<rect x="762.0" y="229.0" width="88.0" height="66.0" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+<text x="806.0" y="252.0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">now = to</text>
+<text x="806.0" y="275.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">gán state</text>
+<rect x="874.0" y="229.0" width="100.0" height="66.0" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.8"/>
+<text x="924.0" y="252.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="bold" dominant-baseline="middle">entry</text>
+<text x="924.0" y="275.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" dominant-baseline="middle">của state mới</text>
+<line x1="592.0" y1="262.0" x2="613.0" y2="262.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<line x1="738.0" y1="262.0" x2="759.0" y2="262.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<line x1="850.0" y1="262.0" x2="871.0" y2="262.0" stroke="#334155" stroke-width="2" marker-end="url(#m_334155)"/>
+<path d="M924,295 L924,436 Q924,448 912,448 L112,448 Q100,448 100,436 L100,298" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<line x1="330.0" y1="414.0" x2="330.0" y2="448.0" stroke="#7c3aed" stroke-width="2"/>
+<path d="M180,140 L112,140 Q100,140 100,152 L100,226" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#m_7c3aed)"/>
+<rect x="534.5" y="440.0" width="211.0" height="16.0" rx="3" fill="#ffffff"/>
+<text x="640.0" y="448.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7c3aed" text-anchor="middle" font-weight="normal" dominant-baseline="middle">xong event này mới lấy event kế tiếp</text>
+<text x="30.0" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold" dominant-baseline="middle">State hiện tại mà action đọc được</text>
+<text x="538.0" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trong exit</text>
+<text x="677.0" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trong transition action</text>
+<text x="924.0" y="496.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">trong entry</text>
+<text x="30.0" y="526.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Engine ở mục này</text>
+<rect x="484.0" y="513.0" width="108.0" height="26.0" rx="7" fill="#eff6ff" stroke="#0369a1" stroke-width="1.3"/>
+<text x="538.0" y="526.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state cũ</text>
+<rect x="616.0" y="513.0" width="122.0" height="26.0" rx="7" fill="#eff6ff" stroke="#0369a1" stroke-width="1.3"/>
+<text x="677.0" y="526.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state cũ</text>
+<rect x="874.0" y="513.0" width="100.0" height="26.0" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+<text x="924.0" y="526.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state mới</text>
+<text x="30.0" y="560.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">SCXML</text>
+<rect x="484.0" y="547.0" width="108.0" height="26.0" rx="7" fill="#eff6ff" stroke="#0369a1" stroke-width="1.3"/>
+<text x="538.0" y="560.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state cũ</text>
+<rect x="616.0" y="547.0" width="122.0" height="26.0" rx="7" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="677.0" y="560.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">không có</text>
+<rect x="874.0" y="547.0" width="100.0" height="26.0" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+<text x="924.0" y="560.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state mới</text>
+<text x="30.0" y="594.0" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal" dominant-baseline="middle">Boost.MSM 1.74, mặc định</text>
+<rect x="484.0" y="581.0" width="108.0" height="26.0" rx="7" fill="#eff6ff" stroke="#0369a1" stroke-width="1.3"/>
+<text x="538.0" y="594.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state cũ</text>
+<rect x="616.0" y="581.0" width="122.0" height="26.0" rx="7" fill="#eff6ff" stroke="#0369a1" stroke-width="1.3"/>
+<text x="677.0" y="594.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state cũ</text>
+<rect x="874.0" y="581.0" width="100.0" height="26.0" rx="7" fill="#eff6ff" stroke="#0369a1" stroke-width="1.3"/>
+<text x="924.0" y="594.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="normal" dominant-baseline="middle">state cũ</text>
+<rect x="74.0" y="638.0" width="20.0" height="14.0" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="102.0" y="645.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">hàng đợi</text>
+<rect x="193.7" y="638.0" width="20.0" height="14.0" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="221.7" y="645.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">việc của engine</text>
+<rect x="350.3" y="638.0" width="20.0" height="14.0" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="378.3" y="645.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">action</text>
+<rect x="457.4" y="638.0" width="20.0" height="14.0" rx="4" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="485.4" y="645.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">bị từ chối</text>
+<rect x="582.4" y="638.0" width="20.0" height="14.0" rx="4" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="610.4" y="645.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">state cũ</text>
+<rect x="699.3" y="638.0" width="20.0" height="14.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="727.3" y="645.5" font-family="Segoe UI, Roboto, Ubuntu, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#334155" text-anchor="start" font-weight="normal" dominant-baseline="middle">state mới</text>
+</svg>
