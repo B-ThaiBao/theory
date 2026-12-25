@@ -1,0 +1,5 @@
+<svg class="topic-art art-fsm" viewBox="0 0 56 56" aria-hidden="true">
+<path class="l thin" d="M17 32l6-11M33 21l6 11M34 42H23"/><path class="l thin" d="M20.5 21.5l3-1.5.5 3.5M39.5 28.5V32l-3.5-.5M26 39l-3 3 3 3"/>
+<circle class="p" cx="28" cy="13" r="8"/><circle class="p" cx="14" cy="41" r="8"/><circle class="p" cx="43" cy="41" r="8"/>
+<circle class="f ic-state a" cx="28" cy="13" r="4.5"/><circle class="f ic-state b" cx="43" cy="41" r="4.5"/><circle class="f ic-state c" cx="14" cy="41" r="4.5"/>
+</svg>

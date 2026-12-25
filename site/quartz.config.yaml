@@ -63,11 +63,20 @@ plugins:
     options:
       folderClickBehavior: collapse
       mapFn: "(node) => { if (node.isFolder) { node.displayName = node.slugSegment; const f = node.data && node.data.filePath ? node.data.filePath.split('/').pop() : ''; if (f && f !== 'index.md' && !node.children.some((c) => c.noteFile)) { const c = new node.constructor([...node.slugSegments, 'index'], node.data); c.noteFile = true; c.displayName = f; node.children.push(c); } } else if (!node.noteFile) { node.displayName = node.data && node.data.filePath ? node.data.filePath.split('/').pop() : node.slugSegment; } return node }"
-  # Search finds pages by name and title (site/search_index.py). No preview pane: it loaded the
+  # Search finds pages by name and title (site/finish.py). No preview pane: it loaded the
   # whole page, several MB, for each selected result.
   - source: "@quartz-community/search"
     options:
       enablePreview: false
+  # site/prepare.py gives the pages it writes a description, for search engines: no panel to show it.
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
+  # No graph on the home page: it redraws all the time, which would drag the page's animations from the
+  # GPU back to the main thread. The hero takes its room (custom.scss).
+  - source: "@quartz-community/graph"
+    layout:
+      condition: not-index
   - source: "@quartz-community/footer"
     options:
       links:

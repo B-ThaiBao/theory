@@ -1,0 +1,5 @@
+<svg class="topic-art art-languages" viewBox="0 0 56 56" aria-hidden="true">
+<path class="l ic-brace left" d="M20 10c-6 0-7 3-7 7v5c0 3-2 6-5 6 3 0 5 3 5 6v5c0 4 1 7 7 7"/>
+<path class="l ic-brace right" d="M36 10c6 0 7 3 7 7v5c0 3 2 6 5 6-3 0-5 3-5 6v5c0 4-1 7-7 7"/>
+<circle class="f ic-dot e1" cx="21" cy="28" r="2.8"/><circle class="f ic-dot e2" cx="28" cy="28" r="2.8"/><circle class="f ic-dot e3" cx="35" cy="28" r="2.8"/>
+</svg>

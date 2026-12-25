@@ -1,0 +1,6 @@
+<svg class="topic-art art-ds" viewBox="0 0 56 56" aria-hidden="true">
+<path class="l thin" d="M28 11L15 28M28 11L41 28M15 28L8 45M15 28L22 45M41 28L34 45M41 28L48 45"/>
+<circle class="p" cx="28" cy="11" r="5"/><circle class="p" cx="15" cy="28" r="5"/><circle class="p" cx="41" cy="28" r="5"/>
+<circle class="p" cx="8" cy="45" r="4.5"/><circle class="p" cx="22" cy="45" r="4.5"/><circle class="p" cx="34" cy="45" r="4.5"/><circle class="p" cx="48" cy="45" r="4.5"/>
+<circle class="f ic-find" r="5"/><circle class="ic-found" cx="34" cy="45" r="5"/>
+</svg>

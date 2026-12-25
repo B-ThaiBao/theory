@@ -1,0 +1,4 @@
+<svg class="topic-art art-memory" viewBox="0 0 56 56" aria-hidden="true">
+<path class="l" d="M19 11V6M28 11V6M37 11V6M19 50v-5M28 50v-5M37 50v-5M11 19H6M11 28H6M11 37H6M50 19h-5M50 28h-5M50 37h-5"/>
+<rect class="p" x="11" y="11" width="34" height="34" rx="6"/><rect class="ic-cell m0" x="17" y="17" width="6" height="6" rx="1.5"/><rect class="ic-cell m1" x="25" y="17" width="6" height="6" rx="1.5"/><rect class="ic-cell m2" x="33" y="17" width="6" height="6" rx="1.5"/><rect class="ic-cell m3" x="17" y="25" width="6" height="6" rx="1.5"/><rect class="ic-cell m4" x="25" y="25" width="6" height="6" rx="1.5"/><rect class="ic-cell m5" x="33" y="25" width="6" height="6" rx="1.5"/><rect class="ic-cell m6" x="17" y="33" width="6" height="6" rx="1.5"/><rect class="ic-cell m7" x="25" y="33" width="6" height="6" rx="1.5"/><rect class="ic-cell m8" x="33" y="33" width="6" height="6" rx="1.5"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg class="topic-art art-database" viewBox="0 0 56 56" aria-hidden="true">
+<path class="t l ic-disc d3" d="M12 36v7c0 3.3 7.2 6 16 6s16-2.7 16-6v-7"/><ellipse class="p ic-disc d3" cx="28" cy="36" rx="16" ry="6"/>
+<path class="t l ic-disc d2" d="M12 25v7c0 3.3 7.2 6 16 6s16-2.7 16-6v-7"/><ellipse class="p ic-disc d2" cx="28" cy="25" rx="16" ry="6"/>
+<path class="t l ic-disc d1" d="M12 14v7c0 3.3 7.2 6 16 6s16-2.7 16-6v-7"/><ellipse class="p ic-disc d1" cx="28" cy="14" rx="16" ry="6"/>
+<circle class="f ic-row" cx="28" cy="13" r="3"/>
+</svg>

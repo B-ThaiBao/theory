@@ -1,0 +1,66 @@
+<!-- Home page scene, coloured and animated in site/quartz/styles/custom.scss ("Scene").
+     Three threads (spools of thread) take turns in the mutex: one goes in, the padlock closes, the next
+     one sleeps until it opens, and the one that has finished rides back to the queue under the belt.
+     Above them, a TCP three-way handshake. -->
+<svg class="scene" viewBox="0 0 440 358" role="img" aria-label="Ba thread hình cuộn chỉ thay phiên vào nhà mutex, mỗi lần một bạn. Phía trên, laptop và server bắt tay ba bước TCP.">
+  <path class="sc-cloud c1" d="M124 104h50a13 13 0 0 0 2-26 19 19 0 0 0-35-7 16 16 0 0 0-17 33z"/>
+  <path class="sc-cloud c2" d="M338 146h44a11 11 0 0 0 2-22 17 17 0 0 0-31-6 14 14 0 0 0-15 28z"/>
+  <text class="sc-sym y1" x="24" y="142">{ }</text>
+  <text class="sc-sym y2" x="120" y="152">0x2A</text>
+  <text class="sc-sym y3" x="404" y="196">&amp;&amp;</text>
+  <text class="sc-sym y4" x="72" y="184">λ</text>
+  <path class="sc-arc" d="M92 62Q222 2 352 62"/>
+  <g class="sc-laptop"><rect class="body" x="28" y="42" width="56" height="39" rx="6"/><rect class="screen" x="33" y="47" width="46" height="29" rx="3"/>
+    <path class="base" d="M20 85h72l5 6.5a1.5 1.5 0 0 1-1 2.5H16a1.5 1.5 0 0 1-1-2.5z"/>
+    <g class="lp-eyes"><circle cx="49" cy="58" r="2.5"/><circle cx="63" cy="58" r="2.5"/></g><path class="lp-mouth" d="M51 65q5 4.5 10 0"/></g>
+  <g class="sc-server"><rect class="body" x="356" y="34" width="54" height="60" rx="8"/><path class="slot" d="M356 54h54M356 74h54M379 44h21M379 64h21M379 84h21"/>
+    <circle class="led d1" cx="367" cy="44" r="3"/><circle class="led d2" cx="367" cy="64" r="3"/><circle class="led d3" cx="367" cy="84" r="3"/></g>
+  <g class="pk syn"><g class="pk-y"><rect x="-19" y="-9.5" width="38" height="19" rx="6"/><text y="3.2">SYN</text></g></g>
+  <g class="pk synack"><g class="pk-y"><rect x="-30" y="-9.5" width="60" height="19" rx="6"/><text y="3.2">SYN-ACK</text></g></g>
+  <g class="pk ack"><g class="pk-y"><rect x="-19" y="-9.5" width="38" height="19" rx="6"/><text y="3.2">ACK</text></g></g>
+  <rect class="sc-belt" x="39" y="246" width="364" height="62" rx="31"/>
+  <rect class="sc-dash" x="39" y="246" width="364" height="62" rx="31"/>
+  <text class="sc-line lock" x="152" y="281">lock(m);</text><text class="sc-line work" x="213" y="281">n++;</text><text class="sc-line unlock" x="282" y="281">unlock(m);</text>
+  <g class="sc-gear"><path d="M322 96l3 0 1.5 5 4 1.7 4.6-2.5 2.7 2.7-2.5 4.6 1.7 4 5 1.5v4l-5 1.5-1.7 4 2.5 4.6-2.7 2.7-4.6-2.5-4 1.7-1.5 5h-4l-1.5-5-4-1.7-4.6 2.5-2.7-2.7 2.5-4.6-1.7-4-5-1.5v-4l5-1.5 1.7-4-2.5-4.6 2.7-2.7 4.6 2.5 4-1.7 1.5-5z"/><circle cx="322" cy="115" r="5"/></g>
+  <rect class="sc-back" x="222" y="142" width="96" height="104"/>
+  <rect class="sc-lamp" x="222" y="142" width="96" height="104"/>
+  <g class="spool s1"><g class="turn"><g transform="translate(0 -31)"><g class="hop">
+    <path class="sp-tail" d="M13 -19c9 -3 8 8 16 3s4 -9 11 -8"/>
+    <path class="sp-leg" d="M-7 -8V-2h-4"/><path class="sp-leg" d="M7 -8V-2h4"/>
+    <rect class="sp-wood" x="-19" y="-15" width="38" height="8" rx="4"/>
+    <rect class="sp-yarn" x="-15.5" y="-39" width="31" height="25.5" rx="7"/>
+    <path class="sp-wind" d="M-15 -19q15 5 30 0M-15 -33.5q15 5 30 0"/>
+    <rect class="sp-wood" x="-19" y="-46" width="38" height="8" rx="4"/>
+    <g class="sp-eyes"><circle class="eye" cx="-6" cy="-27" r="4.8"/><circle class="eye" cx="6" cy="-27" r="4.8"/>
+      <circle class="pupil" cx="-5" cy="-26.5" r="2.3"/><circle class="pupil" cx="7" cy="-26.5" r="2.3"/></g>
+    <path class="sp-mouth" d="M-3 -19.5q3 2.8 6 0"/>
+  </g><text class="sp-z" x="14" y="-52">zZ</text></g></g></g>
+  <g class="spool s2"><g class="turn"><g transform="translate(0 -31)"><g class="hop">
+    <path class="sp-tail" d="M13 -19c9 -3 8 8 16 3s4 -9 11 -8"/>
+    <path class="sp-leg" d="M-7 -8V-2h-4"/><path class="sp-leg" d="M7 -8V-2h4"/>
+    <rect class="sp-wood" x="-19" y="-15" width="38" height="8" rx="4"/>
+    <rect class="sp-yarn" x="-15.5" y="-39" width="31" height="25.5" rx="7"/>
+    <path class="sp-wind" d="M-15 -19q15 5 30 0M-15 -33.5q15 5 30 0"/>
+    <rect class="sp-wood" x="-19" y="-46" width="38" height="8" rx="4"/>
+    <g class="sp-eyes"><circle class="eye" cx="-6" cy="-27" r="4.8"/><circle class="eye" cx="6" cy="-27" r="4.8"/>
+      <circle class="pupil" cx="-5" cy="-26.5" r="2.3"/><circle class="pupil" cx="7" cy="-26.5" r="2.3"/></g>
+    <path class="sp-mouth" d="M-3 -19.5q3 2.8 6 0"/>
+  </g><text class="sp-z" x="14" y="-52">zZ</text></g></g></g>
+  <g class="spool s3"><g class="turn"><g transform="translate(0 -31)"><g class="hop">
+    <path class="sp-tail" d="M13 -19c9 -3 8 8 16 3s4 -9 11 -8"/>
+    <path class="sp-leg" d="M-7 -8V-2h-4"/><path class="sp-leg" d="M7 -8V-2h4"/>
+    <rect class="sp-wood" x="-19" y="-15" width="38" height="8" rx="4"/>
+    <rect class="sp-yarn" x="-15.5" y="-39" width="31" height="25.5" rx="7"/>
+    <path class="sp-wind" d="M-15 -19q15 5 30 0M-15 -33.5q15 5 30 0"/>
+    <rect class="sp-wood" x="-19" y="-46" width="38" height="8" rx="4"/>
+    <g class="sp-eyes"><circle class="eye" cx="-6" cy="-27" r="4.8"/><circle class="eye" cx="6" cy="-27" r="4.8"/>
+      <circle class="pupil" cx="-5" cy="-26.5" r="2.3"/><circle class="pupil" cx="7" cy="-26.5" r="2.3"/></g>
+    <path class="sp-mouth" d="M-3 -19.5q3 2.8 6 0"/>
+  </g><text class="sp-z" x="14" y="-52">zZ</text></g></g></g>
+  <path class="sc-front" fill-rule="evenodd" d="M218 246V142H322V246ZM238 246V206a32 32 0 0 1 64 0V246Z"/>
+  <g class="sc-lock"><path class="shackle" d="M260 97V85a10 10 0 0 1 20 0V97"/><rect class="lock-body" x="253" y="92" width="34" height="27" rx="7"/><path class="keyhole" d="M270 102v7"/></g>
+  <path class="sc-roof" d="M204 146l19-26a7 7 0 0 1 5.6-3h82.8a7 7 0 0 1 5.6 3l19 26z"/>
+  <rect class="sc-sign" x="239" y="150" width="62" height="19" rx="6"/><text class="sc-name" x="270" y="163.5">mutex</text>
+  <circle class="lamp-stop" cx="229" cy="159" r="4"/><circle class="lamp-go" cx="229" cy="159" r="4"/><circle class="lamp-stop" cx="311" cy="159" r="4"/><circle class="lamp-go" cx="311" cy="159" r="4"/>
+  <text class="sc-plus" x="296" y="92">+1</text>
+</svg>

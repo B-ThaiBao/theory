@@ -34,9 +34,9 @@ jobs:
           quartz-version: 5.6.0
           directory: .
           config: site/quartz.config.yaml
-          upload-pages-artifact: false # published below, once the search index is cut down
-      - name: Search names and titles only
-        run: python3 site/search_index.py "${{ steps.quartz.outputs.output }}"
+          upload-pages-artifact: false # published below, once site/finish.py is done with it
+      - name: Finish the built site
+        run: python3 site/finish.py "${{ steps.quartz.outputs.output }}"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ steps.quartz.outputs.output }}

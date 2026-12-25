@@ -10,6 +10,8 @@
   at the end of its own note (storage/storage.md), or on a new unlisted index.md when it has none.
 - index.md (the home page) is built from site/index.md: a hero with counts taken from the notes,
   one card per topic folder, and the notes changed most recently in git.
+- Drawings are inlined from site/art/: scene.svg and theta.svg on the home page, and <topic>.svg
+  (default.svg when a topic has none) on the topic's card and at the top of its folder's page.
 
 Usage: CI=1 python3 site/prepare.py <repo root>   (needs pygments)
 """
@@ -220,7 +222,7 @@ for d in sorted(note_dirs):
             f.write('\n\n' + folder_cards(entries, f'Trong thư mục <code>{html.escape(name)}/</code>') + '\n')
     else:
         with open(os.path.join(d, 'index.md'), 'w', encoding='utf-8') as f:
-            f.write(f'---\ntitle: {json.dumps(name)}\nunlisted: true\n---\n\n'
+            f.write(f'---\ntitle: {json.dumps(name)}\ndescription: {json.dumps(f"Các note trong thư mục {name}/")}\nunlisted: true\n---\n\n'
                     + folder_cards(entries, f'{len(entries)} mục', index=True) + '\n')
 
 rel_notes = {os.path.relpath(n, ROOT): n for n in notes}
@@ -232,12 +234,23 @@ stats = [
     (sum(len(re.findall(r'<img [^>]*src="[^"]+\.svg"', t)) for t in texts.values()), 'hình vẽ'),
 ]
 
+
+def art(name):
+    """A drawing from site/art/ as one line of HTML: a blank line would end the raw HTML block."""
+    path = os.path.join(ROOT, 'site', 'art', name + '.svg')
+    if not os.path.exists(path):
+        path = os.path.join(ROOT, 'site', 'art', 'default.svg')
+    return re.sub(r'\s*\n\s*', '', re.sub(r'<!--.*?-->', '', read(path), flags=re.S))
+
+
 lead = re.sub(r'^---\n.*?\n---\n', '', read(os.path.join(ROOT, 'site', 'index.md')), flags=re.S).strip()
 hero = (
-    '<div class="home-hero"><p class="home-kicker">Ghi chú kỹ thuật</p><h1 class="home-title">Theory</h1>'
+    '<div class="home-hero"><div class="hero-text"><p class="home-kicker">Ghi chú kỹ thuật</p>'
+    + f'<h1 class="home-title" aria-label="Theory">The{art("theta")}ry</h1>'
     + ''.join(f'<p class="home-lead">{html.escape(p.strip())}</p>' for p in lead.split('\n\n') if p.strip())
     + '<div class="home-actions"><a class="home-button" href="#chu-de" data-no-popover="true">Khám phá chủ đề</a>'
-    + f'<a class="home-button ghost" href="https://github.com/{REPO}">GitHub</a></div>'
+    + f'<a class="home-button ghost" href="https://github.com/{REPO}">GitHub</a></div></div>'
+    + art('scene')
     + '<div class="home-stats">'
     + ''.join(f'<div class="home-stat"><span class="num">{n}</span><span class="label">{label}</span></div>'
               for n, label in stats)
@@ -246,15 +259,23 @@ hero = (
 
 cards = []
 for i, topic in enumerate(topics):
+    look = f'style="--hue: {HUES[i % len(HUES)]}; --i: {i}"'
     members = sorted((r for r in rel_notes if r.startswith(topic + '/')),
                      key=lambda r: (r.count('/'), title_of(rel_notes[r]).lower()))
     samples = ''.join(f'<li>{html.escape(title_of(rel_notes[r]))}</li>' for r in members[:3])
     cards.append(
-        f'<a class="topic-card" href="{topic}/" style="--hue: {HUES[i % len(HUES)]}" data-no-popover="true">'
+        f'<a class="topic-card" href="{topic}/" {look} data-no-popover="true">'
+        f'<span class="topic-stage">{art(topic)}</span>'
         f'<span class="topic-head"><span class="topic-name">{html.escape(topic)}</span>'
         f'<span class="topic-count">{len(members)} note</span></span>'
         f'<ul class="topic-notes">{samples}</ul></a>'
     )
+    page = os.path.join(ROOT, topic, topic + '.md')
+    if page not in note_set:
+        page = os.path.join(ROOT, topic, 'index.md')
+    front, body = re.match(r'(---\n.*?\n---\n)(.*)', read(page), re.S).groups()
+    with open(page, 'w', encoding='utf-8') as f:
+        f.write(f'{front}\n<div class="topic-stage topic-banner" {look}>{art(topic)}</div>\n{body}')
 
 recent, seen, date = [], set(), ''
 for line in git('log', '--format=%x00%cs', '--name-only', '--', '*.md').splitlines():
@@ -273,7 +294,7 @@ recent_items = ''.join(
 )
 
 home = (
-    '---\ntitle: Theory\n---\n\n' + hero + '\n\n'
+    f'---\ntitle: Theory\ndescription: {json.dumps(" ".join(lead.split()))}\n---\n\n' + hero + '\n\n'
     + '<h2 class="home-section" id="chu-de">Chủ đề</h2>\n\n'
     + f'<div class="topic-grid">{"".join(cards)}</div>\n\n'
     + '<h2 class="home-section" id="moi-cap-nhat">Mới cập nhật</h2>\n\n'
