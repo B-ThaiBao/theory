@@ -29,10 +29,17 @@ jobs:
           pip install pygments==2.18.0
           python3 site/prepare.py .
       - uses: quartz-community/action@v1
+        id: quartz
         with:
           quartz-version: 5.6.0
           directory: .
           config: site/quartz.config.yaml
+          upload-pages-artifact: false # published below, once the search index is cut down
+      - name: Search names and titles only
+        run: python3 site/search_index.py "${{ steps.quartz.outputs.output }}"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ steps.quartz.outputs.output }}
   deploy:
     needs: build
     environment:

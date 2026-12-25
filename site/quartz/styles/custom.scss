@@ -629,6 +629,23 @@ article .recent-list {
   }
 }
 
+// Search results: the title, then the page's path. The text behind it (site/search_index.py) goes on
+// with shorter paths that only help matching: the huge word spacing pushes them out of sight.
+.search .search-layout > .results-container .result-card > p.card-description {
+  overflow: hidden;
+  white-space: nowrap;
+  word-spacing: 100vw;
+  font-family: var(--codeFont);
+  font-size: 0.82em;
+  line-height: 1.5;
+  color: var(--darkgray);
+  mask-image: linear-gradient(to right, #000 calc(100% - 1.5rem), transparent);
+}
+
+.search .search-layout > .results-container .result-card .highlight {
+  background: color-mix(in srgb, var(--tertiary) 24%, transparent);
+}
+
 // Files line up with folder names: the arrow is 12px wide with a 5px margin
 .explorer li.nav-file > a {
   margin-left: 17px;
